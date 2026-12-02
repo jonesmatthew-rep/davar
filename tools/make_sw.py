@@ -19,12 +19,13 @@ self.addEventListener("install", e => {{
   e.waitUntil(caches.open(CACHE).then(c => c.addAll(ASSETS)).then(() => self.skipWaiting()));
 }});
 self.addEventListener("activate", e => {{
-  e.waitUntil(caches.keys().then(keys => Promise.all(keys.filter(k => k !== CACHE).map(k => caches.delete(k))))
+  e.waitUntil(caches.keys().then(keys => Promise.all(keys.filter(k => k !== CACHE && !k.startsWith("davar-drive")).map(k => caches.delete(k))))
     .then(() => self.clients.claim()));
 }});
 self.addEventListener("fetch", e => {{
   if (e.request.method !== "GET") return;
   e.respondWith(caches.match(e.request, {{ ignoreSearch: true }}).then(hit => hit || fetch(e.request).then(res => {{
+    // Drive-mode tracks (drive/*.mp3) are streamed, or saved by the app into the davar-drive cache.
     // keep a copy of Google Fonts so text looks right offline
     if (res.ok && /fonts\\.(googleapis|gstatic)\\.com/.test(e.request.url)) {{
       const copy = res.clone(); caches.open(CACHE).then(c => c.put(e.request, copy));

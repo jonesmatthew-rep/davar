@@ -185,6 +185,7 @@
       ${due.length ? `<div class="review-banner"><p><b>${due.length}</b> ${due.length === 1 ? "word is" : "words are"} ready for review.</p><a href="#review"><button class="primary">Review</button></a></div>` : ""}
       ${nextLesson ? `<div class="card"><p class="section-label">Up next</p><div class="word">${nextLesson.heb}</div><h2>Lesson ${nextLesson.id} · ${esc(nextLesson.title)}</h2><a href="#lesson-${nextLesson.id}"><button class="primary">Start lesson</button></a></div>`
         : `<div class="card"><h2>All lessons done</h2><p class="sub">More lessons are on the way. Keep your words fresh with review.</p></div>`}
+      <a class="drive-link" href="#drive"><span class="drive-ico" aria-hidden="true">🚗</span><span><b>Drive mode</b><span>Learn by ear, hands-free</span></span><span class="state">Listen</span></a>
       ${UNITS.map(u => {
         const ls = LESSONS.filter(l => (l.unit || 1) === u.id);
         if (!ls.length) return "";
@@ -709,9 +710,129 @@
     if (location.hash === "#tutor") { tutor(); if (speakReplies) speakText(answer); }
   }
 
+
+  /* ---------- drive mode (audio only) ---------- */
+  // One prebuilt track per lesson: hear each word with its meaning, then say it in Hebrew before
+  // you hear it, then hear the Hebrew and say the meaning. Works with the screen locked, and from
+  // the steering wheel / lock screen via the Media Session API.
+  const DRIVE_LEN = {"1": 189, "2": 189, "3": 190, "4": 282, "5": 257, "6": 259, "7": 321, "8": 224, "9": 224, "10": 251, "11": 263, "12": 226, "13": 251, "14": 294, "15": 228}; // seconds per lesson track
+  const DRIVE_CACHE = "davar-drive-v1";
+  let drv = { audio: null, id: store.get("driveLesson", 1), auto: store.get("driveAuto", true), url: null };
+  const driveSrc = id => "drive/lesson-" + id + ".mp3";
+  const mmss = s => { s = Math.max(0, Math.floor(s || 0)); return Math.floor(s / 60) + ":" + String(s % 60).padStart(2, "0"); };
+  async function driveCached(id) {
+    try { if (!("caches" in window)) return null; const c = await caches.open(DRIVE_CACHE); return await c.match(driveSrc(id)); } catch (e) { return null; }
+  }
+  function driveAudio() {
+    if (drv.audio) return drv.audio;
+    const a = drv.audio = new Audio();
+    a.preload = "auto";
+    a.addEventListener("timeupdate", driveTick);
+    a.addEventListener("play", driveTick); a.addEventListener("pause", driveTick);
+    a.addEventListener("ended", () => {
+      store.set("drivePos", { id: drv.id, t: 0 });
+      if (drv.auto && drv.id < LESSONS.length) driveLoad(drv.id + 1, true); else driveTick();
+    });
+    a.addEventListener("error", () => { const m = $("#driveMsg"); if (m) m.textContent = "Couldn't load this lesson. Check your signal, or save lessons for offline below."; });
+    if ("mediaSession" in navigator) {
+      const ms = navigator.mediaSession, set = (k, f) => { try { ms.setActionHandler(k, f); } catch (e) {} };
+      set("play", () => a.play()); set("pause", () => a.pause());
+      set("previoustrack", () => driveSkipLesson(-1)); set("nexttrack", () => driveSkipLesson(1));
+      set("seekbackward", d => driveSeek(-((d && d.seekOffset) || 10))); set("seekforward", d => driveSeek((d && d.seekOffset) || 10));
+    }
+    return a;
+  }
+  async function driveLoad(id, autoplay, at) {
+    const L = LESSONS.find(l => l.id === id); if (!L) return;
+    const a = driveAudio();
+    drv.id = id; store.set("driveLesson", id);
+    if (drv.url) { URL.revokeObjectURL(drv.url); drv.url = null; }
+    const hit = await driveCached(id);
+    if (hit) { drv.url = URL.createObjectURL(await hit.blob()); a.src = drv.url; } else a.src = driveSrc(id);
+    if (at) { const seek = () => { try { a.currentTime = at; } catch (e) {} a.removeEventListener("loadedmetadata", seek); }; a.addEventListener("loadedmetadata", seek); }
+    if ("mediaSession" in navigator && window.MediaMetadata) {
+      navigator.mediaSession.metadata = new MediaMetadata({ title: "Lesson " + L.id + " · " + L.title, artist: "Davar", album: "Drive mode",
+        artwork: [{ src: "icons/icon-512.png", sizes: "512x512", type: "image/png" }] });
+    }
+    if (autoplay) { const p = a.play(); if (p && p.catch) p.catch(() => {}); }
+    driveTick(true);
+  }
+  function driveSeek(d) { const a = drv.audio; if (!a) return; a.currentTime = Math.max(0, Math.min((a.duration || 1e9) - 0.2, a.currentTime + d)); }
+  function driveSkipLesson(d) {
+    const a = drv.audio;
+    if (d < 0 && a && a.currentTime > 5) { a.currentTime = 0; return; }
+    const n = drv.id + d; if (n >= 1 && n <= LESSONS.length) driveLoad(n, !a || !a.paused || d !== 0);
+  }
+  let lastSave = 0;
+  function driveTick(full) {
+    const a = drv.audio, playing = a && !a.paused;
+    if (a && Date.now() - lastSave > 3000) { lastSave = Date.now(); store.set("drivePos", { id: drv.id, t: a.currentTime || 0 }); }
+    if (location.hash !== "#drive") return;
+    if (full === true) return drive();
+    const t = a ? a.currentTime : 0, dur = (a && isFinite(a.duration) && a.duration) || DRIVE_LEN[drv.id] || 0;
+    const bar = $("#dBar"), pp = $("#dPlay");
+    if (bar) bar.style.width = (dur ? 100 * t / dur : 0) + "%";
+    if ($("#dTime")) $("#dTime").textContent = mmss(t) + " / " + mmss(dur);
+    if (pp) { pp.textContent = playing ? "❚❚" : "▶"; pp.setAttribute("aria-label", playing ? "Pause" : "Play"); }
+    if ("mediaSession" in navigator) navigator.mediaSession.playbackState = playing ? "playing" : "paused";
+  }
+  function drive() {
+    const L = LESSONS.find(l => l.id === drv.id) || LESSONS[0];
+    view().innerHTML = `<h2>Drive mode</h2><p class="sub">Audio only. Pick a lesson and press play before you pull out. After that, use your steering-wheel or lock-screen controls.</p>
+      <div class="card drive-now">
+        <p class="section-label">Lesson ${L.id} of ${LESSONS.length}</p>
+        <div class="word">${L.heb}</div><h2>${esc(L.title)}</h2>
+        <div class="drive-track"><div class="drive-bar" id="dBar"></div></div>
+        <div class="drive-time" id="dTime">0:00 / ${mmss(DRIVE_LEN[L.id])}</div>
+        <div class="drive-controls">
+          <button id="dPrev" aria-label="Previous lesson">⏮</button>
+          <button id="dBack" aria-label="Back 10 seconds">↺10</button>
+          <button id="dPlay" class="primary drive-play" aria-label="Play">▶</button>
+          <button id="dFwd" aria-label="Forward 10 seconds">10↻</button>
+          <button id="dNext" aria-label="Next lesson">⏭</button>
+        </div>
+        <label class="toggle"><input type="checkbox" id="dAuto" ${drv.auto ? "checked" : ""}> Go on to the next lesson automatically</label>
+        <div class="feedback" id="driveMsg" aria-live="polite"></div>
+      </div>
+      <div class="tip drive-how"><b>How each lesson goes</b><br>1. Hear each word, then its meaning.<br>2. Hear the English and say the Hebrew out loud, before Davar says it.<br>3. Hear the Hebrew and say what it means.</div>
+      <p class="section-label">Lessons</p>
+      <ul class="lessons">${LESSONS.map(l => `<li><button class="lesson drive-pick ${l.id === drv.id ? "current" : ""}" data-id="${l.id}">
+        <span class="num">${l.id === drv.id ? "♪" : l.id}</span><span class="meta"><b>${esc(l.title)}</b><span>${l.heb}</span></span>
+        <span class="state">${Math.round(DRIVE_LEN[l.id] / 60)} min${isDone(l.id) ? " · ✓" : ""}</span></button></li>`).join("")}</ul>
+      <div class="card drive-offline"><p><b>No signal on your route?</b> Save every lesson on this phone first (about 30 MB, best on Wi-Fi).</p>
+        <button id="dSave">Save lessons for offline</button><div class="feedback" id="dSaveMsg" aria-live="polite"></div></div>`;
+    const a = driveAudio();
+    if (!a.src) { const pos = store.get("drivePos", null); driveLoad(drv.id, false, pos && pos.id === drv.id ? pos.t : 0); return; }
+    $("#dPlay").onclick = () => { if (a.paused) { const p = a.play(); if (p && p.catch) p.catch(() => {}); } else a.pause(); };
+    $("#dBack").onclick = () => driveSeek(-10); $("#dFwd").onclick = () => driveSeek(10);
+    $("#dPrev").onclick = () => driveSkipLesson(-1); $("#dNext").onclick = () => driveSkipLesson(1);
+    $("#dAuto").onchange = e => { drv.auto = e.target.checked; store.set("driveAuto", drv.auto); };
+    view().querySelectorAll(".drive-pick").forEach(b => b.onclick = () => driveLoad(+b.dataset.id, true));
+    $("#dSave").onclick = driveSaveAll;
+    (async () => { let n = 0; for (const l of LESSONS) if (await driveCached(l.id)) n++;
+      const m = $("#dSaveMsg"); if (m && n) { m.className = "feedback good"; m.textContent = n === LESSONS.length ? "All lessons are saved on this phone." : n + " of " + LESSONS.length + " lessons saved."; } })();
+    driveTick();
+  }
+  async function driveSaveAll() {
+    const m = $("#dSaveMsg"), b = $("#dSave");
+    if (!("caches" in window)) { m.textContent = "This browser can't save lessons. They'll stream instead."; return; }
+    b.disabled = true;
+    try {
+      const c = await caches.open(DRIVE_CACHE);
+      for (const l of LESSONS) {
+        if (!(await c.match(driveSrc(l.id)))) { const r = await fetch(driveSrc(l.id)); if (!r.ok) throw new Error(r.status); await c.put(driveSrc(l.id), r); }
+        if (location.hash === "#drive") { m.className = "feedback"; m.textContent = "Saving… " + l.id + " of " + LESSONS.length; }
+      }
+      if (navigator.storage && navigator.storage.persist) navigator.storage.persist().catch(() => {});
+      m.className = "feedback good"; m.textContent = "All lessons are saved on this phone.";
+    } catch (e) { m.className = "feedback bad"; m.textContent = "Saving stopped. Check your connection and try again."; }
+    b.disabled = false;
+  }
+
   /* ---------- router ---------- */
   function route() {
     if (player) player.pause();
+    if (drv.audio && location.hash !== "#drive") drv.audio.pause();
     if (activeRec) { try { activeRec.abort(); } catch (e) {} activeRec = null; }
     stopSpeaking();
     const h = location.hash.replace("#", "") || "home";
@@ -727,12 +848,13 @@
     else if (h === "speak") speak();
     else if (h === "tutor") tutor();
     else if (h === "share") share();
+    else if (h === "drive") drive();
     else if (h === "read") read();
     else home();
     window.scrollTo(0, 0);
   }
   window.addEventListener("hashchange", route);
-  window.__davarTest = { checkSpeech, glyphBox, scoreAll, judge, loadFont, LETTERS };
+  window.__davarTest = { drive: () => drv, checkSpeech, glyphBox, scoreAll, judge, loadFont, LETTERS };
   updateStat(); route();
 
   if ("serviceWorker" in navigator && (location.protocol === "https:" || location.hostname === "localhost") &&!location.hostname.endsWith("claude.ai") && !location.hostname.includes("claudeusercontent")) {

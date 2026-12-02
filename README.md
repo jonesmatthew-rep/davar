@@ -47,3 +47,8 @@ Any static host works. Two good options:
 
 - Audio is a placeholder ElevenLabs voice in modern pronunciation, to be replaced with recordings.
 - Illustrations are made with OpenArt (Nano Banana 2) in one clay style, using a single reference image so the set stays consistent. Full-size originals are kept outside the repo in `D:\Dev\_davar_art`.
+
+## Drive mode
+`#drive` plays one prebuilt MP3 per lesson from `drive/` (hands-free, works with the screen locked and from steering-wheel or lock-screen controls through the Media Session API). The tracks aren't precached. They stream, or the app saves them into the `davar-drive-v1` cache when someone taps "Save lessons for offline."
+Each track has three parts: hear the Hebrew then the English; hear the English, pause, then the Hebrew; hear the Hebrew, pause, then the English.
+To rebuild after adding a lesson, record the English lines with ElevenLabs, split them on silence, and concatenate them with the Hebrew clips from `audio/` (the scripts used for this live in the working notes). Then update `DRIVE_LEN` in app.js.

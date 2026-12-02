@@ -166,3 +166,20 @@ nav a .ic{font-family:var(--f-heb);font-size:1.3rem;line-height:1}
 nav a[aria-current="page"]{color:var(--accent);font-weight:700}
 nav a:focus-visible{outline:3px solid var(--accent)}
 @media (prefers-reduced-motion:no-preference){.card{animation:in .22s ease}@keyframes in{from{transform:translateY(6px);opacity:.6}to{transform:none;opacity:1}}}
+/* Drive mode: big, glanceable controls */
+.drive-link{display:flex;align-items:center;gap:14px;padding:12px 14px;border-radius:14px;background:var(--surface);border:1px solid var(--line);color:var(--ink);text-decoration:none;margin-bottom:8px}
+.drive-link .drive-ico{font-size:1.5rem;width:2rem;text-align:center;flex:none}
+.drive-link > span:nth-child(2){flex:1;min-width:0}
+.drive-link b{display:block}.drive-link span span{color:var(--muted);font-size:.9rem}
+.drive-link .state{font-size:.8rem;color:var(--accent);font-weight:700}
+.drive-now{gap:10px}
+.drive-track{width:100%;height:8px;background:var(--soft);border-radius:4px;overflow:hidden}
+.drive-bar{height:100%;width:0;background:var(--accent);transition:width .25s linear}
+.drive-time{font-variant-numeric:tabular-nums;color:var(--muted);font-size:.9rem}
+.drive-controls{display:flex;align-items:center;justify-content:center;gap:10px;width:100%}
+.drive-controls button{min-width:56px;min-height:56px;font-size:1.15rem;padding:0 10px;border-radius:50%}
+.drive-controls .drive-play{min-width:84px;min-height:84px;font-size:1.9rem}
+.drive-how{margin:12px 0;line-height:1.6}
+.lesson.current .num{background:var(--accent);color:var(--accent-ink)}
+.drive-offline{margin-top:16px;align-items:stretch;text-align:left}
+.drive-offline p{margin:0}
