@@ -858,6 +858,15 @@
   updateStat(); route();
 
   if ("serviceWorker" in navigator && (location.protocol === "https:" || location.hostname === "localhost") &&!location.hostname.endsWith("claude.ai") && !location.hostname.includes("claudeusercontent")) {
-    navigator.serviceWorker.register("sw.js").catch(() => {});
+    // When a new version finishes downloading, switch to it right away (unless something is playing).
+    const hadController = !!navigator.serviceWorker.controller;
+    let reloading = false;
+    navigator.serviceWorker.addEventListener("controllerchange", () => {
+      if (!hadController || reloading) return;
+      if (drv.audio && !drv.audio.paused) return; // don't cut off a Drive lesson; it updates next time
+      reloading = true; location.reload();
+    });
+    navigator.serviceWorker.register("sw.js").then(r => r.update()).catch(() => {});
+    document.addEventListener("visibilitychange", () => { if (!document.hidden) navigator.serviceWorker.getRegistration().then(r => r && r.update()).catch(() => {}); });
   }
 })();
