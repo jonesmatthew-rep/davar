@@ -14,6 +14,10 @@ ALIAS = {
     "s-hu-av": "av", "s-hi-em": "em", "gam": "s-gam-hi-yaldah",
     "s3-elohim-amar": "elohim", "s3-elohim-bara": "bara",
     "hayah": "s3-yeled-hayah-babayit", "et": "s3-yeled-raah-et-sus",
+    "s4-yom-echad": "yom", "yehi": "s4-yehi-or", "vayehi": "or", "vayomer": "amar", "vayar": "raah", "ki": "tov",
+    "s4-vayomer-ish-tov": "s3-ish-amar-tov", "s4-vayehi-erev": "erev", "penei": "tehom", "hayetah": "tohu",
+    "s4-arets-tohu": "tohu", "bein": "vayavdel", "vayikra": "qara", "s4-bein-or-choshekh": "vayavdel",
+    "gen1-3": "s4-yehi-or", "gen1-4": "vayavdel",
 }
 
 src = sys.argv[1]

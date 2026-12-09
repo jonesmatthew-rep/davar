@@ -3,7 +3,7 @@
 Goal of the first 20 lessons: read Genesis 1:1–5 with understanding.
 Method: picture + audio first, meaning from context, English only behind a "Show meaning" tap.
 Each lesson: 4–6 new items, a listen-and-tap quiz, then the items join spaced review.
-Pronunciation: placeholder modern voice (ElevenLabs); to be replaced with recordings later.
+Pronunciation: modern Hebrew (ElevenLabs voice). English verse text follows the ESV.
 
 ## Unit 1 — Things you can point at (Lessons 1–5) — built
 
@@ -35,12 +35,12 @@ Pronunciation: placeholder modern voice (ElevenLabs); to be replaced with record
 | 14 | Created and made | בָּרָא created, עָשָׂה made, הָיָה was, רֵאשִׁית beginning, אֵת | Object marker אֵת |
 | 15 | The dog and the bread | — | Seven-line story using Unit 3 verbs |
 
-## Unit 4 — Reading Genesis 1 (Lessons 16–20)
+## Unit 4 — Reading Genesis 1 (Lessons 16–20) — built
 
 | # | Title | New words | New grammar |
 |---|-------|-----------|-------------|
-| 16 | Day and night | יוֹם day, לַיְלָה night, עֶרֶב evening, בֹּקֶר morning | Numbers one–three |
-| 17 | And God said | וַיֹּאמֶר and he said, וַיְהִי and there was, יְהִי let there be | The "and he did" storytelling form |
-| 18 | Genesis 1:1–2 | תֹהוּ formless, בֹהוּ empty, רוּחַ spirit/wind, פְּנֵי face of, תְהוֹם deep | Construct ("face of the deep") |
-| 19 | Genesis 1:3–5 | וַיַּרְא and he saw, כִּי that, וַיַּבְדֵּל and he separated, בֵּין between | Reading a full passage |
-| 20 | Read it yourself | — | Genesis 1:1–5 read-through with audio and tap-to-gloss |
+| 16 | Day and night | יוֹם day, לַיְלָה night, עֶרֶב evening, בֹּקֶר morning, אֶחָד one | בַּ / בָּ "in the" with time words |
+| 17 | And God said | וַיֹּאמֶר and he said, יְהִי let there be, וַיְהִי and there was, וַיַּרְא and he saw, כִּי that | The "and he did" storytelling form |
+| 18 | Genesis 1:1–2 | תֹהוּ וָבֹהוּ without form and void, תְּהוֹם deep, רוּחַ spirit/wind, מְרַחֶפֶת hovering, פְּנֵי face of, הָיְתָה was (f) | Construct ("face of the deep"); verses 1–2 |
+| 19 | Genesis 1:3–5 | וַיַּבְדֵּל and he separated, בֵּין between, וַיִּקְרָא and he called | לְ "to/for"; verses 3–5 |
+| 20 | Read it yourself | — | Genesis 1:1–5 verse by verse with tap-to-gloss, then a unit-wide practice quiz |

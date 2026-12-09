@@ -181,10 +181,10 @@
   function home() {
     const due = dueList();
     const nextLesson = LESSONS.find(l => !isDone(l.id));
-    view().innerHTML = `<div class="home">
+    view().innerHTML = `<div class="home">${welcomeHTML()}
       ${due.length ? `<div class="review-banner"><p><b>${due.length}</b> ${due.length === 1 ? "word is" : "words are"} ready for review.</p><a href="#review"><button class="primary">Review</button></a></div>` : ""}
       ${nextLesson ? `<div class="card"><p class="section-label">Up next</p><div class="word">${nextLesson.heb}</div><h2>Lesson ${nextLesson.id} · ${esc(nextLesson.title)}</h2><a href="#lesson-${nextLesson.id}"><button class="primary">Start lesson</button></a></div>`
-        : `<div class="card"><h2>All lessons done</h2><p class="sub">More lessons are on the way. Keep your words fresh with review.</p></div>`}
+        : `<div class="card"><p class="section-label">All ${LESSONS.length} lessons done</p><div class="word">בְּרֵאשִׁית</div><h2>You can read Genesis 1:1–5</h2><p class="sub">Keep your words fresh with review, and read the passage again any time. More lessons are on the way.</p><div class="row"><a href="#read"><button class="primary">Read Genesis 1</button></a><a href="#review"><button>Review</button></a></div></div>`}
       <a class="drive-link" href="#drive"><span class="drive-ico" aria-hidden="true">🚗</span><span><b>Drive mode</b><span>Learn by ear, hands-free</span></span><span class="state">Listen</span></a>
       ${UNITS.map(u => {
         const ls = LESSONS.filter(l => (l.unit || 1) === u.id);
@@ -197,13 +197,16 @@
           <span class="meta"><b>${esc(l.title)}</b><span>${l.heb}</span></span>
           <span class="state">${done ? "Done" : open ? "Start" : "Locked"}</span></button></li>`;
       }).join("")}</ul>`;
-      }).join("")}</div>`;
+      }).join("")}
+      <p class="home-links"><a href="#about">About Davar</a> · <a href="#support">Support</a> · <a href="#share">Share</a></p></div>`;
     view().querySelectorAll(".lesson").forEach(b => b.onclick = () => { location.hash = "lesson-" + b.dataset.id; });
+    wireWelcome();
   }
 
   function lesson(id) {
     const L = LESSONS.find(l => l.id === id);
     if (!L || !unlocked(id)) return home();
+    if (L.reading) return readingLesson(L);
     let i = 0;
     function step() {
       const it = L.items[i];
@@ -237,6 +240,34 @@
         view().innerHTML = `<div class="card"><p class="section-label">Lesson ${L.id} complete</p><p class="big-num">${right}/${total}</p>
           <p class="sub">These words will come back in review so they stick.</p>${supportNudge(L.id)}
           <div class="row"><a href="#home"><button>Home</button></a>${nextL ? `<a href="#lesson-${nextL.id}"><button class="primary">Next lesson</button></a>` : ""}</div></div>`;
+      }});
+    }
+    step();
+  }
+
+  // The capstone lesson: read the whole passage verse by verse, then a mixed quiz over the unit.
+  function readingLesson(L) {
+    let v = 0;
+    function step() {
+      const R = READINGS[v];
+      view().innerHTML = `<h2>Lesson ${L.id} · ${esc(L.title)}</h2><p class="sub">Verse ${v + 1} of ${READINGS.length}. Read it on your own first.</p>
+        ${v === 0 ? `<div class="tip">${hebPhrases(L.tip)}</div>` : ""}
+        ${verseHTML(R, { hint: "Stuck on a word? Tap it." })}
+        <div class="row lesson-nav"><button id="back" ${v ? "" : "disabled"}>Back</button><button id="next" class="primary">${v === READINGS.length - 1 ? "Practice" : "Next verse"}</button></div>`;
+      wireVerse(R);
+      $("#back").onclick = () => { v--; step(); };
+      $("#next").onclick = () => { if (v === READINGS.length - 1) practice(); else { v++; step(); window.scrollTo(0, 0); } };
+    }
+    function practice() {
+      const pool = LESSONS.filter(l => l.unit === L.unit && !l.reading).flatMap(l => l.items).filter(quizzable);
+      const qs = shuffle(buildQuestions(pool)).slice(0, 12);
+      runQuiz({ questions: qs, pool, title: `Lesson ${L.id} · Practice`, onDone(right, total) {
+        if (!isDone(L.id)) progress.done.push(L.id);
+        save(); updateStat();
+        view().innerHTML = `<div class="card"><p class="section-label">Lesson ${L.id} complete</p><p class="big-num">${right}/${total}</p>
+          <div class="word">בְּרֵאשִׁית בָּרָא אֱלֹהִים</div>
+          <p class="sub">You just read the first five verses of the Bible in Hebrew. Come back to them in the Read tab any time.</p>${supportNudge(L.id)}
+          <div class="row"><a href="#home"><button>Home</button></a><a href="#read"><button class="primary">Read again</button></a></div></div>`;
       }});
     }
     step();
@@ -542,23 +573,38 @@
     });
   }
 
-  function read() {
-    const R = READINGS[0];
-    view().innerHTML = `<h2>Read Scripture</h2><p class="sub">Tap any word to hear it and see its meaning. Hebrew reads right to left.</p>
-      <div class="card"><div class="ref">${R.ref}</div>
+  // One verse: tap a word to hear it and see its meaning; hear the whole verse; reveal the English.
+  function verseHTML(R, opts = {}) {
+    return `<div class="card verse-card"><div class="ref">${R.ref}</div>
       <div class="verse">${R.words.map((w, k) => `<span tabindex="0" role="button" data-i="${k}">${w.h}</span>`).join(" ")}</div>
-      <div class="gloss" id="gl" aria-live="polite"><span class="g-note">Start with the first word on the right.</span></div>
-      <div class="row"><button id="hear">▶ Hear the verse</button><button id="slow">🐢 Slower</button></div></div>`;
+      <div class="gloss" id="gl" aria-live="polite"><span class="g-note">${opts.hint || "Tap any word. Start with the first word on the right."}</span></div>
+      <div class="row"><button id="hear">▶ Hear the verse</button><button id="slow">🐢 Slower</button><button id="vMean" class="ghost">Show meaning</button></div>
+      <p class="verse-en" id="vEn" hidden>${esc(R.en)}</p></div>`;
+  }
+  function wireVerse(R) {
     const show = k => {
       const w = R.words[k];
       if (w.audio) play(w.audio);
       view().querySelectorAll(".verse span").forEach(s => s.classList.toggle("sel", s.dataset.i == k));
-      $("#gl").innerHTML = `<div class="g-heb">${w.h}</div><div class="g-en">${esc(w.en)}</div><div class="g-note">${hebPhrases(w.n)}</div><button class="ask-link" id="gAsk">💬 Ask the tutor about this word</button>`;
+      $("#gl").innerHTML = `<div class="g-heb">${w.h}</div><div class="g-en">${esc(w.en)}</div>${w.n ? `<div class="g-note">${hebPhrases(w.n)}</div>` : ""}<button class="ask-link" id="gAsk">💬 Ask the tutor about this word</button>`;
       $("#gAsk").onclick = () => askAbout(`${R.ref}, the word ${w.h}`, `In ${R.ref}, can you explain the word ${w.h} (${w.en}) more?`);
     };
-    view().querySelectorAll(".verse span").forEach(s => { s.onclick = () => show(s.dataset.i); s.onkeydown = e => { if (e.key === "Enter") show(s.dataset.i); }; });
+    view().querySelectorAll(".verse span").forEach(s => { s.onclick = () => show(s.dataset.i); s.onkeydown = e => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); show(s.dataset.i); } }; });
     $("#hear").onclick = () => play(R.audio);
     $("#slow").onclick = () => play(R.audio, true);
+    $("#vMean").onclick = () => { const e = $("#vEn"); e.hidden = !e.hidden; $("#vMean").textContent = e.hidden ? "Show meaning" : "Hide meaning"; };
+  }
+  let readIdx = 0;
+  function read() {
+    const R = READINGS[readIdx];
+    view().innerHTML = `<h2>Read Scripture</h2><p class="sub">Genesis 1:1–5. Tap any word to hear it and see what it means. Hebrew reads right to left.</p>
+      <div class="verse-tabs" role="tablist" aria-label="Verse">${READINGS.map((r, k) => `<button role="tab" aria-selected="${k === readIdx}" data-k="${k}">${r.ref.replace("Genesis ", "")}</button>`).join("")}</div>
+      ${verseHTML(R)}
+      <div class="row verse-nav"><button id="vPrev" ${readIdx ? "" : "disabled"}>← Previous verse</button><button id="vNext" class="primary" ${readIdx < READINGS.length - 1 ? "" : "disabled"}>Next verse →</button></div>`;
+    wireVerse(R);
+    view().querySelectorAll(".verse-tabs button").forEach(b => b.onclick = () => { readIdx = +b.dataset.k; read(); });
+    $("#vPrev").onclick = () => { readIdx--; read(); window.scrollTo(0, 0); };
+    $("#vNext").onclick = () => { readIdx++; read(); window.scrollTo(0, 0); };
   }
 
   /* ---------- share ---------- */
@@ -594,6 +640,46 @@
   }
 
 
+
+  /* ---------- welcome + about ---------- */
+  let installEvt = null;
+  window.addEventListener("beforeinstallprompt", e => { e.preventDefault(); installEvt = e; const b = $("#wInstall"); if (b) b.hidden = false; });
+  const standalone = () => (window.matchMedia && matchMedia("(display-mode: standalone)").matches) || navigator.standalone;
+  function welcomeHTML() {
+    if (progress.done.length || store.get("welcomed", false)) return "";
+    const ios = /iphone|ipad|ipod/i.test(navigator.userAgent);
+    return `<div class="card welcome" id="welcome">
+      <div class="word">שָׁלוֹם</div><h2>Welcome to Davar</h2>
+      <p>Learn to read the Bible in its original Hebrew, one picture at a time. No account, no ads, free.</p>
+      <ol class="welcome-steps"><li><b>Look and listen.</b> Each word comes with a picture and audio.</li>
+        <li><b>Practice.</b> A quick quiz at the end of each lesson.</li>
+        <li><b>Review.</b> Words come back right before you'd forget them.</li></ol>
+      <p class="sub">In 20 short lessons you'll read Genesis 1:1–5 yourself.</p>
+      ${standalone() ? "" : `<p class="note">${ios ? "Tip: tap the Share button in Safari, then “Add to Home Screen,” to keep Davar like an app." : `Tip: install Davar on your home screen so it works offline. <button class="linkish" id="wInstall" ${installEvt ? "" : "hidden"}>Install now</button>`}</p>`}
+      <div class="row"><a href="#lesson-1"><button class="primary" id="wStart">Start lesson 1</button></a><button id="wClose" class="ghost">Look around first</button></div></div>`;
+  }
+  function wireWelcome() {
+    if (!$("#welcome")) return;
+    const done = () => store.set("welcomed", true);
+    $("#wStart").addEventListener("click", done);
+    $("#wClose").onclick = () => { done(); $("#welcome").remove(); };
+    const ib = $("#wInstall"); if (ib) ib.onclick = async () => { if (!installEvt) return; installEvt.prompt(); try { await installEvt.userChoice; } catch (e) {} installEvt = null; ib.hidden = true; };
+  }
+  function about() {
+    view().innerHTML = `<h2>About Davar</h2><p class="sub">דָּבָר (davar) means “word.” Davar is a free app for learning to read the Hebrew Bible.</p>
+      <div class="card about-card">
+        <p><b>How it teaches.</b> Pictures and sound come first, and English stays behind a tap. You learn a few words at a time, then short sentences, then stories, and by Lesson 20 you read Genesis 1:1–5 on your own.</p>
+        <p><b>What's inside.</b></p>
+        <ul><li>20 lessons in 4 units, each with a practice quiz</li><li>Spaced review that brings words back at the right time</li>
+          <li>A speaking coach that listens to you say each word</li><li>An alphabet guide, plus tracing and writing practice for every letter</li>
+          <li>Genesis 1:1–5 with tap-to-hear, word-by-word meanings</li><li>An AI tutor for your questions</li><li>Drive mode, for learning by ear, hands-free</li></ul>
+        <p><b>Pronunciation.</b> The audio uses modern Hebrew pronunciation, the way Hebrew is read aloud in Israel today. Scholars reconstruct ancient pronunciation in slightly different ways, and modern pronunciation is the common, practical choice.</p>
+        <p><b>Your privacy.</b> There's no account. Your progress stays on this device. Questions you ask the tutor are sent to Google's Gemini AI to be answered. Speaking practice uses your browser's own speech recognition.</p>
+        <p><b>Who made it.</b> Matt Jones, a Sunday school teacher in Ohio, built Davar for his class, his church, and anyone who wants to read Scripture in Hebrew.</p>
+        <div class="row"><a href="#support"><button class="primary">Support Davar</button></a><a href="#share"><button>Share it</button></a></div>
+      </div>`;
+  }
+
   /* ---------- support (gifts) ---------- */
   const GIVE_URL = "https://paypal.me/JonesMatthewS";
   const giveLink = (label, cls) => `<a class="give-link ${cls || ""}" href="${GIVE_URL}" target="_blank" rel="noopener">${label}</a>`;
@@ -608,7 +694,7 @@
           <li>Keeping the app online at davarhebrew.app</li>
         </ul>
         ${giveLink("Give with PayPal", "primary-link")}
-        <p class="note">Any amount helps. Gifts go to Matt personally, not to a registered charity, so they aren't tax-deductible.</p>
+        <p class="note"><a href="#about">About Davar</a></p><p class="note">Any amount helps. Gifts go to Matt personally, not to a registered charity, so they aren't tax-deductible.</p>
       </div>
       <div class="card support-card"><p><b>Can't give right now?</b> Sharing Davar with your church, class, or a friend helps just as much.</p><a href="#share"><button>Share Davar</button></a></div>`;
   }
@@ -744,7 +830,7 @@
   // One prebuilt track per lesson: hear each word with its meaning, then say it in Hebrew before
   // you hear it, then hear the Hebrew and say the meaning. Works with the screen locked, and from
   // the steering wheel / lock screen via the Media Session API.
-  const DRIVE_LEN = {"1": 189, "2": 189, "3": 190, "4": 282, "5": 257, "6": 259, "7": 321, "8": 224, "9": 224, "10": 251, "11": 263, "12": 226, "13": 251, "14": 294, "15": 228}; // seconds per lesson track
+  const DRIVE_LEN = {"1": 189, "2": 189, "3": 190, "4": 282, "5": 257, "6": 259, "7": 321, "8": 224, "9": 224, "10": 251, "11": 263, "12": 226, "13": 251, "14": 294, "15": 228, "16": 275, "17": 288, "18": 363, "19": 307, "20": 153}; // seconds per lesson track
   const DRIVE_CACHE = "davar-drive-v1";
   let drv = { audio: null, id: store.get("driveLesson", 1), auto: store.get("driveAuto", true), url: null };
   const driveSrc = id => "drive/lesson-" + id + ".mp3";
@@ -879,6 +965,7 @@
     else if (h === "share") share();
     else if (h === "drive") drive();
     else if (h === "support") support();
+    else if (h === "about") about();
     else if (h === "read") read();
     else home();
     window.scrollTo(0, 0);

@@ -197,3 +197,21 @@ nav a:focus-visible{outline:3px solid var(--accent)}
 h1{white-space:nowrap}
 .stat{white-space:nowrap}
 .head-right{gap:8px}
+/* Read: verse tabs and English */
+.verse-tabs{display:flex;gap:6px;overflow-x:auto;margin-bottom:12px;padding-bottom:2px}
+.verse-tabs button{flex:none;min-height:40px;padding:6px 14px;border-radius:999px;font-variant-numeric:tabular-nums}
+.verse-tabs button[aria-selected="true"]{background:var(--accent);color:var(--accent-ink);border-color:var(--accent)}
+.verse-en{margin:0;font-family:var(--f-display);font-style:italic;text-align:center;text-wrap:balance}
+.verse-nav{margin-top:12px;justify-content:space-between}
+.lesson-nav{margin-top:12px;justify-content:space-between}
+[hidden]{display:none!important}
+.note a,.home-links a{color:var(--accent);font-weight:600}
+.home-links{text-align:center;margin:20px 0 0;font-size:.9rem;color:var(--muted)}
+.welcome{text-align:left;align-items:stretch;margin-bottom:12px;border-color:var(--accent)}
+.welcome .word,.welcome h2{text-align:center}
+.welcome p{margin:0}
+.welcome-steps{margin:0;padding-left:1.3em;display:flex;flex-direction:column;gap:4px}
+.welcome .row{justify-content:center}
+.linkish{background:none;border:0;padding:0;min-height:0;color:var(--accent);font-weight:700;text-decoration:underline;cursor:pointer;font:inherit}
+.about-card{text-align:left;align-items:stretch}
+.about-card p{margin:0}.about-card ul{margin:0;padding-left:1.2em}

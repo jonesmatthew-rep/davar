@@ -45,7 +45,9 @@ Any static host works. Two good options:
 - The writing checker compares your drawing with every letter. It catches wrong shapes well but can't
   always tell look-alikes apart (ב/כ, ד/ר, ה/ח/ת, ו/ז/ן, ס/ם), so it shows the outline to compare.
 
-- Audio is a placeholder ElevenLabs voice in modern pronunciation, to be replaced with recordings.
+- Audio is an ElevenLabs voice in modern Hebrew pronunciation. Verse English follows the ESV.
+- Support: the ❤ button and #support page link to PayPal (https://paypal.me/JonesMatthewS); a one-time thank-you shows after each unit.
+- #about explains the method, privacy, and who made it; first-time visitors see a welcome card on Home.
 - Illustrations are made with OpenArt (Nano Banana 2) in one clay style, using a single reference image so the set stays consistent. Full-size originals are kept outside the repo in `D:\Dev\_davar_art`.
 
 ## Drive mode

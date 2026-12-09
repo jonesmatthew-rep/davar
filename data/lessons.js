@@ -203,13 +203,79 @@ window.DAVAR_LESSONS = [
       { id: "st3-6", img: "img/st3-6.webp", kind: "sentence", h: "הַיֶּלֶד עָשָׂה לֶחֶם",              t: "hayeled asah lechem",             en: "The boy made bread.",              pic: "👦🍞", audio: "st3-6" },
       { id: "st3-7", img: "img/st3-7.webp", kind: "sentence", h: "וְהַלֶּחֶם הָיָה טוֹב",              t: "vehalechem hayah tov",            en: "And the bread was good.",          pic: "🍞👍", audio: "st3-7" }
     ]
+  },
+  {
+    id: 16, unit: 4, title: "Day and night", heb: "יוֹם וָלַיְלָה",
+    tip: "In the Bible, a day begins at evening. That's why Genesis says “there was evening and there was morning.” בַּ in front of a word means “in the”: בַּבֹּקֶר “in the morning.”",
+    items: [
+      { id: "yom", img: "img/yom.webp", h: "יוֹם", t: "yom", en: "day", pic: "☀️", audio: "yom" },
+      { id: "laylah", img: "img/laylah.webp", h: "לַיְלָה", t: "laylah", en: "night", pic: "🌌", audio: "laylah" },
+      { id: "erev", img: "img/erev.webp", h: "עֶרֶב", t: "erev", en: "evening", pic: "🌇", audio: "erev" },
+      { id: "boker", img: "img/boker.webp", h: "בֹּקֶר", t: "boker", en: "morning", pic: "🌄", audio: "boker" },
+      { id: "echad", img: "img/echad.webp", h: "אֶחָד", t: "echad", en: "one", pic: "1️⃣", audio: "echad" },
+      { id: "s4-yom-echad", img: "img/yom.webp", kind: "sentence", h: "יוֹם אֶחָד", t: "yom echad", en: "One day.", pic: "☀️1️⃣", audio: "s4-yom-echad" },
+      { id: "s4-yareach-balaylah", img: "img/s4-yareach-balaylah.webp", kind: "sentence", h: "הַיָּרֵחַ בַּלַּיְלָה", t: "hayareach balaylah", en: "The moon is in the night.", pic: "🌙🌌", audio: "s4-yareach-balaylah" },
+      { id: "s4-boker-yeled-akhal", img: "img/s4-boker-yeled-akhal.webp", kind: "sentence", h: "בַּבֹּקֶר הַיֶּלֶד אָכַל לֶחֶם", t: "baboker hayeled akhal lechem", en: "In the morning the boy ate bread.", pic: "🌄👦🍞", audio: "s4-boker-yeled-akhal" },
+      { id: "s4-erev-ish-yashav", img: "img/s4-erev-ish-yashav.webp", kind: "sentence", h: "בָּעֶרֶב הָאִישׁ יָשַׁב בַּבַּיִת", t: "ba'erev haish yashav babayit", en: "In the evening the man sat in the house.", pic: "🌇🧔🏠", audio: "s4-erev-ish-yashav" }
+    ]
+  },
+  {
+    id: 17, unit: 4, title: "And God said", heb: "וַיֹּאמֶר אֱלֹהִים",
+    tip: "Bible stories move forward with a special “and he…” verb form. Put וַ in front and the verb tells what happened next: אָמַר “he said” becomes וַיֹּאמֶר “and he said.” This form is everywhere in Genesis.",
+    items: [
+      { id: "vayomer", img: "img/amar.webp", h: "וַיֹּאמֶר", t: "vayomer", en: "and he said", pic: "🗣️", audio: "vayomer" },
+      { id: "yehi", img: "img/s4-yehi-or.webp", h: "יְהִי", t: "yehi", en: "let there be", pic: "✨", audio: "yehi" },
+      { id: "vayehi", img: "img/or.webp", h: "וַיְהִי", t: "vayhi", en: "and there was", pic: "🌟", audio: "vayehi" },
+      { id: "vayar", img: "img/raah.webp", h: "וַיַּרְא", t: "vayar", en: "and he saw", pic: "👀", audio: "vayar" },
+      { id: "ki", img: "img/tov.webp", h: "כִּי", t: "ki", en: "that, because", pic: "➡️", audio: "ki", quiz: false },
+      { id: "s4-vayomer-ish-tov", img: "img/s3-ish-amar-tov.webp", kind: "sentence", h: "וַיֹּאמֶר הָאִישׁ: טוֹב", t: "vayomer haish: tov", en: "And the man said, “Good.”", pic: "🧔👍", audio: "s4-vayomer-ish-tov" },
+      { id: "s4-vayar-yeled-kelev", img: "img/s4-vayar-yeled-kelev.webp", kind: "sentence", h: "וַיַּרְא הַיֶּלֶד אֶת הַכֶּלֶב", t: "vayar hayeled et hakelev", en: "And the boy saw the dog.", pic: "👦👀🐕", audio: "s4-vayar-yeled-kelev" },
+      { id: "s4-yehi-or", img: "img/s4-yehi-or.webp", kind: "sentence", h: "יְהִי אוֹר", t: "yehi or", en: "Let there be light.", pic: "✨💡", audio: "s4-yehi-or" },
+      { id: "s4-vayar-ki-tov", img: "img/s4-vayar-ki-tov.webp", kind: "sentence", h: "וַיַּרְא כִּי טוֹב", t: "vayar ki tov", en: "And he saw that it was good.", pic: "👀👍", audio: "s4-vayar-ki-tov" },
+      { id: "s4-vayehi-erev", img: "img/erev.webp", kind: "sentence", h: "וַיְהִי עֶרֶב", t: "vayhi erev", en: "And there was evening.", pic: "🌇", audio: "s4-vayehi-erev" }
+    ]
+  },
+  {
+    id: 18, unit: 4, title: "Genesis 1:1–2", heb: "בְּרֵאשִׁית",
+    tip: "When two nouns stand together, the first one means “… of”: פְּנֵי תְהוֹם is “the face of the deep.” Verse 2 uses הָיְתָה, the form of “was” for a feminine word like אֶרֶץ.",
+    items: [
+      { id: "tohu", img: "img/tohu.webp", h: "תֹהוּ וָבֹהוּ", t: "tohu vavohu", en: "without form and void", pic: "🌫️", audio: "tohu" },
+      { id: "tehom", img: "img/tehom.webp", h: "תְּהוֹם", t: "tehom", en: "the deep (waters)", pic: "🌊", audio: "tehom" },
+      { id: "ruach", img: "img/ruach.webp", h: "רוּחַ", t: "ruach", en: "spirit, wind", pic: "🌬️", audio: "ruach" },
+      { id: "merachefet", img: "img/merachefet.webp", h: "מְרַחֶפֶת", t: "merachefet", en: "hovering", pic: "🕊️", audio: "merachefet" },
+      { id: "penei", img: "img/tehom.webp", h: "פְּנֵי", t: "penei", en: "the face of, the surface of", pic: "🌊", audio: "penei", quiz: false },
+      { id: "hayetah", img: "img/tohu.webp", h: "הָיְתָה", t: "hayetah", en: "she was, it was (feminine)", pic: "⏳", audio: "hayetah", quiz: false },
+      { id: "s4-arets-tohu", img: "img/tohu.webp", kind: "sentence", h: "הָאָרֶץ הָיְתָה תֹהוּ וָבֹהוּ", t: "haarets hayetah tohu vavohu", en: "The earth was without form and void.", pic: "🌍🌫️", audio: "s4-arets-tohu", quiz: false },
+      { id: "gen1-1", img: "img/gen1-1.webp", kind: "sentence", h: "בְּרֵאשִׁית בָּרָא אֱלֹהִים אֵת הַשָּׁמַיִם וְאֵת הָאָרֶץ", t: "bereshit bara elohim et hashamayim ve'et haarets", en: "In the beginning, God created the heavens and the earth. (Genesis 1:1)", pic: "🌍✨", audio: "gen1-1" },
+      { id: "gen1-2", img: "img/gen1-2.webp", kind: "sentence", h: "וְהָאָרֶץ הָיְתָה תֹהוּ וָבֹהוּ וְחֹשֶׁךְ עַל־פְּנֵי תְהוֹם וְרוּחַ אֱלֹהִים מְרַחֶפֶת עַל־פְּנֵי הַמָּיִם", t: "vehaarets hayetah tohu vavohu, vechoshekh al-penei tehom, veruach elohim merachefet al-penei hamayim", en: "The earth was without form and void, and darkness was over the face of the deep. And the Spirit of God was hovering over the face of the waters. (Genesis 1:2)", pic: "🌊🌬️", audio: "gen1-2" }
+    ]
+  },
+  {
+    id: 19, unit: 4, title: "Genesis 1:3–5", heb: "וַיְהִי אוֹר",
+    tip: "לְ (or לָ) means “to” or “for.” In verse 5, וַיִּקְרָא אֱלֹהִים לָאוֹר יוֹם is “God called the light Day,” word for word “God called to the light: Day.”",
+    items: [
+      { id: "vayavdel", img: "img/vayavdel.webp", h: "וַיַּבְדֵּל", t: "vayavdel", en: "and he separated", pic: "◐", audio: "vayavdel" },
+      { id: "bein", img: "img/vayavdel.webp", h: "בֵּין", t: "bein", en: "between", pic: "↔️", audio: "bein", quiz: false },
+      { id: "vayikra", img: "img/qara.webp", h: "וַיִּקְרָא", t: "vayikra", en: "and he called", pic: "📣", audio: "vayikra" },
+      { id: "s4-bein-or-choshekh", img: "img/vayavdel.webp", kind: "sentence", h: "בֵּין הָאוֹר וּבֵין הַחֹשֶׁךְ", t: "bein haor uvein hachoshekh", en: "Between the light and the darkness.", pic: "◐", audio: "s4-bein-or-choshekh", quiz: false },
+      { id: "gen1-3", img: "img/s4-yehi-or.webp", kind: "sentence", h: "וַיֹּאמֶר אֱלֹהִים יְהִי אוֹר וַיְהִי־אוֹר", t: "vayomer elohim yehi or, vayhi or", en: "And God said, “Let there be light,” and there was light. (Genesis 1:3)", pic: "✨💡", audio: "gen1-3" },
+      { id: "gen1-4", img: "img/vayavdel.webp", kind: "sentence", h: "וַיַּרְא אֱלֹהִים אֶת־הָאוֹר כִּי־טוֹב וַיַּבְדֵּל אֱלֹהִים בֵּין הָאוֹר וּבֵין הַחֹשֶׁךְ", t: "vayar elohim et-haor ki-tov, vayavdel elohim bein haor uvein hachoshekh", en: "And God saw that the light was good. And God separated the light from the darkness. (Genesis 1:4)", pic: "◐👍", audio: "gen1-4" },
+      { id: "gen1-5", img: "img/gen1-5.webp", kind: "sentence", h: "וַיִּקְרָא אֱלֹהִים לָאוֹר יוֹם וְלַחֹשֶׁךְ קָרָא לָיְלָה וַיְהִי־עֶרֶב וַיְהִי־בֹקֶר יוֹם אֶחָד", t: "vayikra elohim laor yom, velachoshekh kara laylah. vayhi erev, vayhi voker, yom echad", en: "God called the light Day, and the darkness he called Night. And there was evening and there was morning, the first day. (Genesis 1:5)", pic: "🌇🌄", audio: "gen1-5" }
+    ]
+  },
+  {
+    id: 20, unit: 4, title: "Read it yourself", heb: "בְּרֵאשִׁית א",
+    tip: "You know every word in Genesis 1:1–5 now. Read each verse on your own first. Tap a word if you get stuck, then check yourself with Show meaning.",
+    reading: "gen1",
+    items: []
   }
 ];
 
 window.DAVAR_UNITS = [
   { id: 1, title: "Things you can point at" },
   { id: 2, title: "Who and where" },
-  { id: 3, title: "Things happen" }
+  { id: 3, title: "Things happen" },
+  { id: 4, title: "Reading Genesis 1" }
 ];
 
 window.DAVAR_LETTERS = [
@@ -223,7 +289,7 @@ window.DAVAR_LETTERS = [
 ];
 
 window.DAVAR_READINGS = [
-  { id: "gen1-1", ref: "Genesis 1:1", audio: "gen1-1", words: [
+  { id: "gen1-1", ref: "Genesis 1:1", audio: "gen1-1", en: "In the beginning, God created the heavens and the earth.", words: [
     { h: "בְּרֵאשִׁית", en: "In the beginning", n: "בְּ (in) + רֵאשִׁית (beginning)", audio: "w-bereshit" },
     { h: "בָּרָא", en: "he created", n: "Verb, completed action", audio: "w-bara" },
     { h: "אֱלֹהִים", en: "God", n: "Plural form, used with a singular verb", audio: "w-elohim" },
@@ -231,5 +297,51 @@ window.DAVAR_READINGS = [
     { h: "הַשָּׁמַיִם", en: "the heavens", n: "הַ (the) + שָׁמַיִם (heavens)", audio: "w-hashamayim" },
     { h: "וְאֵת", en: "and (object marker)", n: "וְ (and) + אֵת", audio: "w-veet" },
     { h: "הָאָרֶץ", en: "the earth", n: "הָ (the) + אֶרֶץ (earth)", audio: "w-haarets" }
+  ]},
+  { id: "gen1-2", ref: "Genesis 1:2", audio: "gen1-2", en: "The earth was without form and void, and darkness was over the face of the deep. And the Spirit of God was hovering over the face of the waters.", words: [
+    { h: "וְהָאָרֶץ", en: "And the earth", n: "וְ (and) + הָ (the) + אֶרֶץ (earth)", audio: "w-vehaarets" },
+    { h: "הָיְתָה", en: "was", n: "הָיָה (was) in its feminine form, because אֶרֶץ is feminine", audio: "hayetah" },
+    { h: "תֹהוּ", en: "without form", n: "Empty, shapeless", audio: "w-tohu" },
+    { h: "וָבֹהוּ", en: "and void", n: "וָ (and) + בֹהוּ (empty). תֹהוּ וָבֹהוּ is a rhyming pair", audio: "w-vavohu" },
+    { h: "וְחֹשֶׁךְ", en: "and darkness", n: "וְ (and) + חֹשֶׁךְ (darkness)", audio: "w-vechoshekh" },
+    { h: "עַל־פְּנֵי", en: "over the face of", n: "עַל (on, over) + פְּנֵי (face of). The little line joins the two words", audio: "w-al-penei" },
+    { h: "תְהוֹם", en: "the deep", n: "The deep waters", audio: "w-tehom" },
+    { h: "וְרוּחַ", en: "and the Spirit", n: "וְ (and) + רוּחַ (spirit, wind, breath)", audio: "w-veruach" },
+    { h: "אֱלֹהִים", en: "of God", n: "After רוּחַ it means “of God”: רוּחַ אֱלֹהִים, the Spirit of God", audio: "w-elohim" },
+    { h: "מְרַחֶפֶת", en: "was hovering", n: "Feminine, to match רוּחַ", audio: "merachefet" },
+    { h: "עַל־פְּנֵי", en: "over the face of", n: "Same as earlier in the verse", audio: "w-al-penei" },
+    { h: "הַמָּיִם", en: "the waters", n: "הַ (the) + מַיִם (water)", audio: "w-hamayim" }
+  ]},
+  { id: "gen1-3", ref: "Genesis 1:3", audio: "gen1-3", en: "And God said, “Let there be light,” and there was light.", words: [
+    { h: "וַיֹּאמֶר", en: "And he said", n: "The storytelling form of אָמַר (he said)", audio: "vayomer" },
+    { h: "אֱלֹהִים", en: "God", n: "The one doing the saying", audio: "w-elohim" },
+    { h: "יְהִי", en: "Let there be", n: "A wish or command form of הָיָה (to be)", audio: "yehi" },
+    { h: "אוֹר", en: "light", n: "", audio: "or" },
+    { h: "וַיְהִי־אוֹר", en: "and there was light", n: "וַיְהִי (and there was) + אוֹר (light)", audio: "w-vayehi-or" }
+  ]},
+  { id: "gen1-4", ref: "Genesis 1:4", audio: "gen1-4", en: "And God saw that the light was good. And God separated the light from the darkness.", words: [
+    { h: "וַיַּרְא", en: "And he saw", n: "The storytelling form of רָאָה (he saw)", audio: "vayar" },
+    { h: "אֱלֹהִים", en: "God", n: "", audio: "w-elohim" },
+    { h: "אֶת־הָאוֹר", en: "the light", n: "אֶת (object marker) + הָ (the) + אוֹר (light)", audio: "w-et-haor" },
+    { h: "כִּי־טוֹב", en: "that it was good", n: "כִּי (that) + טוֹב (good)", audio: "w-ki-tov" },
+    { h: "וַיַּבְדֵּל", en: "and he separated", n: "The storytelling form of “to separate”", audio: "vayavdel" },
+    { h: "אֱלֹהִים", en: "God", n: "", audio: "w-elohim" },
+    { h: "בֵּין", en: "between", n: "", audio: "bein" },
+    { h: "הָאוֹר", en: "the light", n: "הָ (the) + אוֹר (light)", audio: "w-haor" },
+    { h: "וּבֵין", en: "and between", n: "וּ (and) + בֵּין (between). וְ becomes וּ before בּ", audio: "w-uvein" },
+    { h: "הַחֹשֶׁךְ", en: "the darkness", n: "הַ (the) + חֹשֶׁךְ (darkness)", audio: "w-hachoshekh" }
+  ]},
+  { id: "gen1-5", ref: "Genesis 1:5", audio: "gen1-5", en: "God called the light Day, and the darkness he called Night. And there was evening and there was morning, the first day.", words: [
+    { h: "וַיִּקְרָא", en: "And he called", n: "The storytelling form of קָרָא (he called)", audio: "vayikra" },
+    { h: "אֱלֹהִים", en: "God", n: "", audio: "w-elohim" },
+    { h: "לָאוֹר", en: "the light", n: "לָ (to) + אוֹר (light): he called “to the light”", audio: "w-laor" },
+    { h: "יוֹם", en: "Day", n: "", audio: "yom" },
+    { h: "וְלַחֹשֶׁךְ", en: "and the darkness", n: "וְ (and) + לַ (to the) + חֹשֶׁךְ (darkness)", audio: "w-velachoshekh" },
+    { h: "קָרָא", en: "he called", n: "The plain form of the verb, after its object", audio: "qara" },
+    { h: "לָיְלָה", en: "Night", n: "לַיְלָה, with a longer first vowel at the end of a phrase", audio: "w-laylah" },
+    { h: "וַיְהִי־עֶרֶב", en: "and there was evening", n: "וַיְהִי (and there was) + עֶרֶב (evening)", audio: "w-vayehi-erev" },
+    { h: "וַיְהִי־בֹקֶר", en: "and there was morning", n: "וַיְהִי (and there was) + בֹקֶר (morning)", audio: "w-vayehi-voker" },
+    { h: "יוֹם", en: "day", n: "", audio: "yom" },
+    { h: "אֶחָד", en: "one", n: "“Day one,” the first day", audio: "echad" }
   ]}
 ];
