@@ -115,7 +115,7 @@
     c.due = Date.now() + INTERVALS[c.box] * DAY - (ok ? 0 : DAY); // wrong answers come back right away
     cards[it.id] = c; save();
   }
-  function updateStat() { $("#stat").innerHTML = `Words known: <b>${learnedCount()}</b>`; }
+  function updateStat() { $("#stat").innerHTML = `<b>${learnedCount()}</b> <span class="stat-label">words</span>`; }
 
   /* ---------- quiz engine (shared by lessons and review) ---------- */
   // Question types: "listen" = hear it, tap the picture; "read" = read the Hebrew, tap the picture;
@@ -235,7 +235,7 @@
         save(); updateStat();
         const nextL = LESSONS.find(l => l.id === L.id + 1);
         view().innerHTML = `<div class="card"><p class="section-label">Lesson ${L.id} complete</p><p class="big-num">${right}/${total}</p>
-          <p class="sub">These words will come back in review so they stick.</p>
+          <p class="sub">These words will come back in review so they stick.</p>${supportNudge(L.id)}
           <div class="row"><a href="#home"><button>Home</button></a>${nextL ? `<a href="#lesson-${nextL.id}"><button class="primary">Next lesson</button></a>` : ""}</div></div>`;
       }});
     }
@@ -576,7 +576,7 @@
         </div>
         <div class="feedback" id="shareMsg" aria-live="polite"></div>
       </div>
-      <p class="note">Tip: turn your screen brightness up so the code scans easily. On their phone, they can add Davar to the home screen from the Share menu (iPhone) or the ⋮ menu (Android).</p>`;
+      <p class="note">Davar is free. <a href="#support">Ways to support it</a>.</p><p class="note">Tip: turn your screen brightness up so the code scans easily. On their phone, they can add Davar to the home screen from the Share menu (iPhone) or the ⋮ menu (Android).</p>`;
     const msg = $("#shareMsg");
     if (canShare) $("#shareNative").onclick = async () => {
       try { await navigator.share({ title: "Davar", text: SHARE_TEXT, url: SHARE_URL }); }
@@ -591,6 +591,35 @@
         msg.className = "feedback"; msg.textContent = "Press and hold the address above to copy it.";
       }
     };
+  }
+
+
+  /* ---------- support (gifts) ---------- */
+  const GIVE_URL = "https://paypal.me/JonesMatthewS";
+  const giveLink = (label, cls) => `<a class="give-link ${cls || ""}" href="${GIVE_URL}" target="_blank" rel="noopener">${label}</a>`;
+  function support() {
+    view().innerHTML = `<h2>Support Davar</h2><p class="sub">Davar is free, with no ads and no account, and it will stay that way.</p>
+      <div class="card support-card">
+        <div class="word">תּוֹדָה</div><p class="translit">todah · thank you</p>
+        <p>Davar was made by Matt Jones, a Sunday school teacher in Ohio, so anyone can learn to read the Bible in Hebrew. If it has helped you, a gift helps keep it going and growing.</p>
+        <ul class="support-list">
+          <li>The AI tutor that answers your questions</li>
+          <li>Recording new lessons and audio</li>
+          <li>Keeping the app online at davarhebrew.app</li>
+        </ul>
+        ${giveLink("Give with PayPal", "primary-link")}
+        <p class="note">Any amount helps. Gifts go to Matt personally, not to a registered charity, so they aren't tax-deductible.</p>
+      </div>
+      <div class="card support-card"><p><b>Can't give right now?</b> Sharing Davar with your church, class, or a friend helps just as much.</p><a href="#share"><button>Share Davar</button></a></div>`;
+  }
+  // A one-time thank-you after finishing each unit (lessons 5, 10, 15, …).
+  function supportNudge(lessonId) {
+    const UNIT_ENDS = UNITS.map(u => Math.max(...LESSONS.filter(l => (l.unit || 1) === u.id).map(l => l.id)));
+    const seen = store.get("giveAsked", []);
+    if (!UNIT_ENDS.includes(lessonId) || seen.includes(lessonId)) return "";
+    seen.push(lessonId); store.set("giveAsked", seen);
+    return `<div class="tip give-tip"><b>You finished a whole unit!</b> Davar is free and supported by people like you. If it's helping, would you consider a small gift?
+      <div class="row">${giveLink("Support Davar")}<span class="muted-small">or just keep going. Either is great.</span></div></div>`;
   }
 
   /* ---------- AI tutor ---------- */
@@ -849,6 +878,7 @@
     else if (h === "tutor") tutor();
     else if (h === "share") share();
     else if (h === "drive") drive();
+    else if (h === "support") support();
     else if (h === "read") read();
     else home();
     window.scrollTo(0, 0);

@@ -183,3 +183,17 @@ nav a:focus-visible{outline:3px solid var(--accent)}
 .lesson.current .num{background:var(--accent);color:var(--accent-ink)}
 .drive-offline{margin-top:16px;align-items:stretch;text-align:left}
 .drive-offline p{margin:0}
+/* Support */
+.give-btn{padding:6px 10px;color:var(--bad)}
+.support-card{text-align:left;align-items:stretch}
+.support-card .word,.support-card .translit{text-align:center}
+.support-card p{margin:0}
+.support-list{margin:0;padding-left:1.2em}
+.give-link{color:var(--accent);font-weight:700}
+.give-link.primary-link{display:block;text-align:center;background:var(--accent);color:var(--accent-ink);border-radius:12px;padding:14px;text-decoration:none;font-size:1.05rem}
+.support-card + .support-card{margin-top:12px}
+.give-tip .row{margin-top:8px;align-items:center}
+.muted-small{color:var(--muted);font-size:.85rem}
+h1{white-space:nowrap}
+.stat{white-space:nowrap}
+.head-right{gap:8px}
