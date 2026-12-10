@@ -677,6 +677,7 @@
         <p><b>Pronunciation.</b> The audio uses modern Hebrew pronunciation, the way Hebrew is read aloud in Israel today. Scholars reconstruct ancient pronunciation in slightly different ways, and modern pronunciation is the common, practical choice.</p>
         <p><b>Your privacy.</b> There's no account. Your progress stays on this device. Questions you ask the tutor are sent to Google's Gemini AI to be answered. Speaking practice uses your browser's own speech recognition. Visits are counted anonymously, with no cookies, so Matt can see whether Davar is being used.</p>
         <p><b>Who made it.</b> Matt Jones, a Sunday school teacher in Ohio, built Davar for his class, his church, and anyone who wants to read Scripture in Hebrew. His other free Bible apps are at <a href="https://wordandlamp.app" target="_blank" rel="noopener">wordandlamp.app</a>.</p>
+      <video controls playsinline preload="none" poster="https://wordandlamp.app/assets/video/davar-poster.jpg" style="display:block;width:min(260px,70%);aspect-ratio:9/16;margin:14px auto;border-radius:16px;background:#14213A" aria-label="A 45-second tour of Davar"><source src="https://wordandlamp.app/assets/video/davar.mp4" type="video/mp4"></video>
         <div class="row"><a href="#support"><button class="primary">Support Davar</button></a><a href="#share"><button>Share it</button></a></div>
       </div>`;
   }
