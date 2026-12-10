@@ -198,7 +198,8 @@
           <span class="state">${done ? "Done" : open ? "Start" : "Locked"}</span></button></li>`;
       }).join("")}</ul>`;
       }).join("")}
-      <p class="home-links"><a href="#about">About Davar</a> · <a href="#support">Support</a> · <a href="#share">Share</a></p></div>`;
+      <p class="home-links"><a href="#about">About Davar</a> · <a href="#support">Support</a> · <a href="#share">Share</a></p>
+      <p class="home-links"><a href="https://wordandlamp.app" target="_blank" rel="noopener">More free Bible apps</a></p></div>`;
     view().querySelectorAll(".lesson").forEach(b => b.onclick = () => { location.hash = "lesson-" + b.dataset.id; });
     wireWelcome();
   }
@@ -674,8 +675,8 @@
           <li>A speaking coach that listens to you say each word</li><li>An alphabet guide, plus tracing and writing practice for every letter</li>
           <li>Genesis 1:1–5 with tap-to-hear, word-by-word meanings</li><li>An AI tutor for your questions</li><li>Drive mode, for learning by ear, hands-free</li></ul>
         <p><b>Pronunciation.</b> The audio uses modern Hebrew pronunciation, the way Hebrew is read aloud in Israel today. Scholars reconstruct ancient pronunciation in slightly different ways, and modern pronunciation is the common, practical choice.</p>
-        <p><b>Your privacy.</b> There's no account. Your progress stays on this device. Questions you ask the tutor are sent to Google's Gemini AI to be answered. Speaking practice uses your browser's own speech recognition.</p>
-        <p><b>Who made it.</b> Matt Jones, a Sunday school teacher in Ohio, built Davar for his class, his church, and anyone who wants to read Scripture in Hebrew.</p>
+        <p><b>Your privacy.</b> There's no account. Your progress stays on this device. Questions you ask the tutor are sent to Google's Gemini AI to be answered. Speaking practice uses your browser's own speech recognition. Visits are counted anonymously, with no cookies, so Matt can see whether Davar is being used.</p>
+        <p><b>Who made it.</b> Matt Jones, a Sunday school teacher in Ohio, built Davar for his class, his church, and anyone who wants to read Scripture in Hebrew. His other free Bible apps are at <a href="https://wordandlamp.app" target="_blank" rel="noopener">wordandlamp.app</a>.</p>
         <div class="row"><a href="#support"><button class="primary">Support Davar</button></a><a href="#share"><button>Share it</button></a></div>
       </div>`;
   }
@@ -694,7 +695,7 @@
           <li>Keeping the app online at davarhebrew.app</li>
         </ul>
         ${giveLink("Give with PayPal", "primary-link")}
-        <p class="note"><a href="#about">About Davar</a></p><p class="note">Any amount helps. Gifts go to Matt personally, not to a registered charity, so they aren't tax-deductible.</p>
+        <p class="note"><a href="#about">About Davar</a> · <a href="https://wordandlamp.app" target="_blank" rel="noopener">More free Bible apps</a></p><p class="note">Any amount helps. Gifts go to Matt personally, not to a registered charity, so they aren't tax-deductible.</p>
       </div>
       <div class="card support-card"><p><b>Can't give right now?</b> Sharing Davar with your church, class, or a friend helps just as much.</p><a href="#share"><button>Share Davar</button></a></div>`;
   }
