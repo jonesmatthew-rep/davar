@@ -1,6 +1,7 @@
-# Davar — Scope and Sequence (Lessons 1–20)
+# Davar — Scope and Sequence
 
-Goal of the first 20 lessons: read Genesis 1:1–5 with understanding.
+Goal of Lessons 1–20: read Genesis 1:1–5 with understanding.
+Goal of Lessons 21–50: read the whole creation week, Genesis 1:6–2:3, one day of creation per unit.
 Method: picture + audio first, meaning from context, English only behind a "Show meaning" tap.
 Each lesson: 4–6 new items, a listen-and-tap quiz, then the items join spaced review.
 Pronunciation: modern Hebrew (ElevenLabs voice). English verse text follows the ESV.
@@ -44,3 +45,63 @@ Pronunciation: modern Hebrew (ElevenLabs voice). English verse text follows the 
 | 18 | Genesis 1:1–2 | תֹהוּ וָבֹהוּ without form and void, תְּהוֹם deep, רוּחַ spirit/wind, מְרַחֶפֶת hovering, פְּנֵי face of, הָיְתָה was (f) | Construct ("face of the deep"); verses 1–2 |
 | 19 | Genesis 1:3–5 | וַיַּבְדֵּל and he separated, בֵּין between, וַיִּקְרָא and he called | לְ "to/for"; verses 3–5 |
 | 20 | Read it yourself | — | Genesis 1:1–5 verse by verse with tap-to-gloss, then a unit-wide practice quiz |
+
+## Unit 5 — The expanse and the seas, Genesis 1:6–10 (Lessons 21–25) — planned
+
+| # | Title | New words | New grammar |
+|---|-------|-----------|-------------|
+| 21 | Above and below | רָקִיעַ expanse, בְּתוֹךְ in the middle of, מֵעַל above, מִתַּחַת below, מָקוֹם place, אֲשֶׁר which | מִ / מֵ "from" |
+| 22 | And it was so | וַיַּעַשׂ and he made, כֵּן so, שֵׁנִי second | Ordinals; וַיְהִי־כֵן |
+| 23 | Genesis 1:6–8 | וִיהִי and let it be, מַבְדִּיל separating | לָ + רָקִיעַ; verses 6–8 |
+| 24 | Seas and dry land | יַבָּשָׁה dry land, יָם sea, יַמִּים seas, מִקְוֵה gathering of, יִקָּווּ let be gathered, אֶל to | Construct again; verses 9–10 |
+| 25 | Read it yourself | — | Genesis 1:6–10 with tap-to-gloss, then a unit quiz |
+
+## Unit 6 — Plants, Genesis 1:11–13 (Lessons 26–30) — planned
+
+| # | Title | New words | New grammar |
+|---|-------|-----------|-------------|
+| 26 | Seed and fruit | דֶּשֶׁא grass, עֵשֶׂב plant, זֶרַע seed, פְּרִי fruit | עֵץ פְּרִי "fruit tree" |
+| 27 | After its kind | מִין kind, לְמִינוֹ after its kind, בּוֹ in it, זַרְעוֹ its seed, עֹשֶׂה making | Suffix ־וֹ "his, its"; participle |
+| 28 | Genesis 1:11–13 | תַּדְשֵׁא let sprout, מַזְרִיעַ yielding, וַתּוֹצֵא and it brought out, שְׁלִישִׁי third | Feminine storytelling verb |
+| 29 | The garden | — | Seven-line story with Unit 6 words |
+| 30 | Read it yourself | — | Genesis 1:6–13 |
+
+## Unit 7 — Lights, Genesis 1:14–19 (Lessons 31–35) — planned
+
+| # | Title | New words | New grammar |
+|---|-------|-----------|-------------|
+| 31 | Lights in the sky | מָאוֹר light, אוֹת sign, מוֹעֲדִים seasons, יָמִים days, שָׁנִים years | יוֹם → יָמִים |
+| 32 | To shine, to rule | לְהָאִיר to give light, לְהַבְדִּיל to separate, לִמְשֹׁל to rule, מֶמְשֶׁלֶת rule of, הָיוּ they were | לְ + verb (infinitive) |
+| 33 | The great and the small | שְׁנֵי two of, וַיִּתֵּן and he set, אֹתָם them, רְבִיעִי fourth | הַמָּאוֹר הַגָּדֹל |
+| 34 | Genesis 1:14–19 | — | Six verses |
+| 35 | Read it yourself | — | Genesis 1:14–19 |
+
+## Unit 8 — Living creatures, Genesis 1:20–23 (Lessons 36–40) — planned
+
+| # | Title | New words | New grammar |
+|---|-------|-----------|-------------|
+| 36 | Every living thing | נֶפֶשׁ חַיָּה living creature, עוֹף flying things, כָּנָף wing, תַּנִּינִם sea creatures, כָּל all | כָּל־ + noun |
+| 37 | Swarm and fly | יִשְׁרְצוּ let swarm, שֶׁרֶץ swarm, יְעוֹפֵף let fly, רֹמֶשֶׂת moving, וַיִּבְרָא and he created | Storytelling בָּרָא |
+| 38 | Be fruitful | וַיְבָרֶךְ and he blessed, לֵאמֹר saying, פְּרוּ be fruitful, וּרְבוּ multiply, וּמִלְאוּ fill, חֲמִישִׁי fifth | Commands to a group |
+| 39 | Genesis 1:20–23 | — | Four verses |
+| 40 | Read it yourself | — | Genesis 1:14–23 |
+
+## Unit 9 — Humankind, Genesis 1:24–28 (Lessons 41–45) — planned
+
+| # | Title | New words | New grammar |
+|---|-------|-----------|-------------|
+| 41 | Animals of the land | בְּהֵמָה livestock, רֶמֶשׂ creeping things, חַיַּת הָאָרֶץ beasts, אֲדָמָה ground, תּוֹצֵא let bring out | Construct review |
+| 42 | In our image | אָדָם humankind, צֶלֶם image, דְּמוּת likeness, נַעֲשֶׂה let us make | Suffixes ־נוּ, ־וֹ |
+| 43 | Male and female | זָכָר male, נְקֵבָה female, אֹתוֹ him, לָהֶם to them, רְדוּ rule, כִּבְשֻׁהָ subdue it | Object pronouns |
+| 44 | Genesis 1:24–26 | — | Three verses |
+| 45 | Genesis 1:27–28 | — | Two verses, then a unit quiz |
+
+## Unit 10 — Very good, and rest, Genesis 1:29–2:3 (Lessons 46–50) — planned
+
+| # | Title | New words | New grammar |
+|---|-------|-----------|-------------|
+| 46 | Food to eat | הִנֵּה behold, נָתַתִּי I have given, לָכֶם to you, אָכְלָה food, יֶרֶק green | "I did it" form (־תִּי) |
+| 47 | Very good | מְאֹד very, שִׁשִּׁי sixth | Genesis 1:29–31 |
+| 48 | The seventh day | וַיְכֻלּוּ were finished, צָבָא host, שְׁבִיעִי seventh, מְלָאכָה work, וַיִּשְׁבֹּת he rested, וַיְקַדֵּשׁ he made holy | שַׁבָּת |
+| 49 | Genesis 2:1–3 | — | Three verses |
+| 50 | Read the creation week | — | Genesis 1:1–2:3, one day at a time, and a quiz across all units |
