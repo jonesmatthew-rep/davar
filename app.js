@@ -184,7 +184,7 @@
     view().innerHTML = `<div class="home">${welcomeHTML()}
       ${due.length ? `<div class="review-banner"><p><b>${due.length}</b> ${due.length === 1 ? "word is" : "words are"} ready for review.</p><a href="#review"><button class="primary">Review</button></a></div>` : ""}
       ${nextLesson ? `<div class="card"><p class="section-label">Up next</p><div class="word">${nextLesson.heb}</div><h2>Lesson ${nextLesson.id} · ${esc(nextLesson.title)}</h2><a href="#lesson-${nextLesson.id}"><button class="primary">Start lesson</button></a></div>`
-        : `<div class="card"><p class="section-label">All ${LESSONS.length} lessons done</p><div class="word">בְּרֵאשִׁית</div><h2>You can read Genesis 1:1–5</h2><p class="sub">Keep your words fresh with review, and read the passage again any time. More lessons are on the way.</p><div class="row"><a href="#read"><button class="primary">Read Genesis 1</button></a><a href="#review"><button>Review</button></a></div></div>`}
+        : `<div class="card"><p class="section-label">All ${LESSONS.length} lessons done</p><div class="word">בְּרֵאשִׁית</div><h2>You can read Genesis 1:1–5</h2><p class="sub">Keep your words fresh with review, and read the passage again any time.</p><div class="row"><a href="#read"><button class="primary">Read Genesis 1</button></a><a href="#review"><button>Review</button></a></div><a class="ask-link" href="#finish">What to do next →</a></div>`}
       <a class="drive-link" href="#drive"><span class="drive-ico" aria-hidden="true">🚗</span><span><b>Drive mode</b><span>Learn by ear, hands-free</span></span><span class="state">Listen</span></a>
       ${UNITS.map(u => {
         const ls = LESSONS.filter(l => (l.unit || 1) === u.id);
@@ -265,6 +265,7 @@
       runQuiz({ questions: qs, pool, title: `Lesson ${L.id} · Practice`, onDone(right, total) {
         if (!isDone(L.id)) progress.done.push(L.id);
         save(); updateStat();
+        if (L.id === LESSONS[LESSONS.length - 1].id) return courseComplete({ id: L.id, right, total });
         view().innerHTML = `<div class="card"><p class="section-label">Lesson ${L.id} complete</p><p class="big-num">${right}/${total}</p>
           <div class="word">בְּרֵאשִׁית בָּרָא אֱלֹהִים</div>
           <p class="sub">You just read the first five verses of the Bible in Hebrew. Come back to them in the Read tab any time.</p>${supportNudge(L.id)}
@@ -675,7 +676,7 @@
           <li>A speaking coach that listens to you say each word</li><li>An alphabet guide, plus tracing and writing practice for every letter</li>
           <li>Genesis 1:1–5 with tap-to-hear, word-by-word meanings</li><li>An AI tutor for your questions</li><li>Drive mode, for learning by ear, hands-free</li></ul>
         <p><b>Pronunciation.</b> The audio uses modern Hebrew pronunciation, the way Hebrew is read aloud in Israel today. Scholars reconstruct ancient pronunciation in slightly different ways, and modern pronunciation is the common, practical choice.</p>
-        <p><b>Your privacy.</b> There's no account. Your progress stays on this device. Questions you ask the tutor are sent to Google's Gemini AI to be answered. Speaking practice uses your browser's own speech recognition. Visits are counted anonymously, with no cookies, so Matt can see whether Davar is being used.</p>
+        <p><b>Your privacy.</b> There's no account. Your progress stays on this device. Questions you ask the tutor are sent to Google's Gemini AI to be answered. Speaking practice uses your browser's own speech recognition. If you sign up for news after the last lesson, your email goes only to Matt. Visits are counted anonymously, with no cookies, so Matt can see whether Davar is being used.</p>
         <p><b>Who made it.</b> Matt Jones, a Sunday school teacher in Ohio, built Davar for his class, his church, and anyone who wants to read Scripture in Hebrew. His other free Bible apps are at <a href="https://wordandlamp.app" target="_blank" rel="noopener">wordandlamp.app</a>.</p>
       <video controls playsinline preload="none" poster="https://wordandlamp.app/assets/video/davar-poster.jpg" style="display:block;width:min(260px,70%);aspect-ratio:9/16;margin:14px auto;border-radius:16px;background:#14213A" aria-label="A 45-second tour of Davar"><source src="https://wordandlamp.app/assets/video/davar.mp4" type="video/mp4"></video>
         <div class="row"><a href="#support"><button class="primary">Support Davar</button></a><a href="#share"><button>Share it</button></a></div>
@@ -708,6 +709,70 @@
     seen.push(lessonId); store.set("giveAsked", seen);
     return `<div class="tip give-tip"><b>You finished a whole unit!</b> Davar is free and supported by people like you. If it's helping, would you consider a small gift?
       <div class="row">${giveLink("Support Davar")}<span class="muted-small">or just keep going. Either is great.</span></div></div>`;
+  }
+
+  /* ---------- course complete ---------- */
+  // Shown after the last lesson, and at #finish from Home once every lesson is done.
+  const NEWS_URL = window.DAVAR_NEWS_URL || "https://forms.wordandlamp.app/submit";
+  const FINISH_STARTERS = ["What should I read next in Hebrew after Genesis 1:1–5?", "Quiz me on the words from Genesis 1.", "What does בָּרָא tell us about creation?"];
+  function courseComplete(score) {
+    if (!LESSONS.every(l => isDone(l.id))) return home();
+    const shownAt = Date.now(), due = dueList().length, words = new Set(LESSONS.flatMap(l => l.items).filter(i => i.kind !== "sentence").map(i => i.h)).size;
+    const joined = store.get("newsJoined", false);
+    view().innerHTML = `<div class="finish">
+      <div class="card finish-hero">
+        <p class="section-label">${score ? `Lesson ${score.id} complete · ${score.right}/${score.total}` : "Course complete"}</p>
+        <div class="word">כָּל הַכָּבוֹד</div><p class="translit">kol hakavod · well done</p>
+        <h2>You finished all ${LESSONS.length} lessons</h2>
+        <p class="sub">You can read Genesis 1:1–5 in Hebrew, and you've met ${words} Hebrew words along the way. Here's how to keep it.</p>
+      </div>
+      <div class="card next-card">
+        <span class="next-ico" aria-hidden="true">ב</span>
+        <div><h3>Keep reviewing</h3><p>A few minutes a day keeps every word. Review brings each one back right before you'd forget it.</p>
+          <p class="muted">${due ? `<b>${due}</b> ${due === 1 ? "word is" : "words are"} ready now.` : "Nothing is due right now. Check back tomorrow."}</p>
+          <div class="row start"><a href="#review"><button class="primary">${due ? "Review now" : "Open review"}</button></a><a href="#read"><button>Read Genesis 1</button></a><a href="#drive"><button class="ghost">🚗 Drive mode</button></a></div></div>
+      </div>
+      <div class="card next-card">
+        <span class="next-ico" aria-hidden="true">ו</span>
+        <div><h3>Ask the tutor</h3><p>Go deeper into the verses you can now read, or ask anything about Biblical Hebrew.</p>
+          <div class="starters">${FINISH_STARTERS.map((q, k) => `<button class="starter" data-k="${k}">${hebPhrases(esc(q))}</button>`).join("")}</div></div>
+      </div>
+      <div class="card next-card" id="newsCard">
+        <span class="next-ico" aria-hidden="true">✉</span>
+        <div><h3>Hear what's next</h3>
+          ${joined ? `<p class="feedback good">You're on the list. Thanks!</p>` : `<p>Get an occasional email when Davar adds lessons or a new free Bible app comes out. No account, and nothing else.</p>
+          <form id="newsForm" class="news-form" novalidate>
+            <label class="sr-only" for="newsEmail">Email</label>
+            <input id="newsEmail" type="email" inputmode="email" autocomplete="email" placeholder="you@example.com" maxlength="200" required>
+            <input class="hp" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
+            <button class="primary" type="submit">Sign me up</button>
+          </form>
+          <p class="feedback" id="newsMsg" aria-live="polite"></p>
+          <p class="muted-small">Your email goes only to Matt, who made Davar. He won't share it, and you can ask to be taken off any time.</p>`}</div>
+      </div>
+      ${score ? supportNudge(score.id) : ""}
+      <div class="row"><a href="#home"><button>Home</button></a><a href="#share"><button>Share Davar</button></a></div>
+    </div>`;
+    view().querySelectorAll(".starter").forEach(b => b.onclick = () => askAbout("Course complete: Genesis 1:1–5", FINISH_STARTERS[+b.dataset.k]));
+    const f = $("#newsForm");
+    if (f) f.onsubmit = async e => {
+      e.preventDefault();
+      const email = $("#newsEmail").value.trim(), msg = $("#newsMsg"), btn = f.querySelector("button");
+      if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) { msg.className = "feedback bad"; msg.textContent = "That email address doesn't look right. Check for a typo."; return; }
+      if (!navigator.onLine) { msg.className = "feedback bad"; msg.textContent = "Signing up needs an internet connection. Try again when you're back online."; return; }
+      btn.disabled = true; msg.className = "feedback"; msg.textContent = "Signing you up…";
+      try {
+        const r = await fetch(NEWS_URL, { method: "POST", headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({ form: "news", email, app: "Davar", website: f.website.value, elapsed: Date.now() - shownAt, page: location.origin + "/#finish" }) });
+        const data = await r.json().catch(() => ({}));
+        if (!r.ok || !data.ok) throw new Error(data.error || "");
+        store.set("newsJoined", true);
+        $("#newsCard").querySelector("div").innerHTML = `<h3>Hear what's next</h3><p class="feedback good">You're on the list. Thanks!</p>`;
+      } catch (err) {
+        btn.disabled = false; msg.className = "feedback bad";
+        msg.textContent = (err && err.message) || "That didn't go through. Try again in a minute.";
+      }
+    };
   }
 
   /* ---------- AI tutor ---------- */
@@ -953,7 +1018,7 @@
     if (activeRec) { try { activeRec.abort(); } catch (e) {} activeRec = null; }
     stopSpeaking();
     const h = location.hash.replace("#", "") || "home";
-    const tab = h.startsWith("lesson") ? "home" : h.startsWith("letters") ? "letters" : h;
+    const tab = h.startsWith("lesson") || h === "finish" ? "home" : h.startsWith("letters") ? "letters" : h;
     document.querySelectorAll("nav a").forEach(a => a.setAttribute("aria-current", a.dataset.tab === tab ? "page" : "false"));
     const m = h.match(/^lesson-(\d+)$/);
     if (m) lesson(+m[1]);
@@ -968,6 +1033,7 @@
     else if (h === "drive") drive();
     else if (h === "support") support();
     else if (h === "about") about();
+    else if (h === "finish") courseComplete();
     else if (h === "read") read();
     else home();
     window.scrollTo(0, 0);
