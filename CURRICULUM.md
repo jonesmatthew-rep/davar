@@ -66,15 +66,15 @@ Pronunciation: modern Hebrew (ElevenLabs voice). English verse text follows the 
 | 29 | The fruit tree | — | Seven-line story with Unit 6 words |
 | 30 | Read it yourself | — | Genesis 1:11–13 with tap-to-gloss, then a unit quiz |
 
-## Unit 7 — Lights, Genesis 1:14–19 (Lessons 31–35) — planned
+## Unit 7 — Lights, Genesis 1:14–19 (Lessons 31–35) — built
 
 | # | Title | New words | New grammar |
 |---|-------|-----------|-------------|
-| 31 | Lights in the sky | מָאוֹר light, אוֹת sign, מוֹעֲדִים seasons, יָמִים days, שָׁנִים years | יוֹם → יָמִים |
-| 32 | To shine, to rule | לְהָאִיר to give light, לְהַבְדִּיל to separate, לִמְשֹׁל to rule, מֶמְשֶׁלֶת rule of, הָיוּ they were | לְ + verb (infinitive) |
-| 33 | The great and the small | שְׁנֵי two of, וַיִּתֵּן and he set, אֹתָם them, רְבִיעִי fourth | הַמָּאוֹר הַגָּדֹל |
-| 34 | Genesis 1:14–19 | — | Six verses |
-| 35 | Read it yourself | — | Genesis 1:14–19 |
+| 31 | Lights in the sky | מָאוֹר light, מְאֹרֹת lights, אוֹת sign, מוֹעֲדִים seasons, יָמִים days, שָׁנָה year, שָׁנִים years | Plurals; יוֹם → יָמִים (not יַמִּים seas) |
+| 32 | To shine, to rule | לְהָאִיר to give light, לְהַבְדִּיל to separate, לִמְשֹׁל to rule, מֶמְשֶׁלֶת rule of, וְהָיוּ and they will be | לְ + verb (infinitive); verses 14–15 |
+| 33 | The great and the small | שְׁנֵי two of, וַיִּתֵּן and he set, אֹתָם them, רְבִיעִי fourth | הַמָּאוֹר הַגָּדֹל (adjective after noun); verses 16–19 |
+| 34 | The night sky | — | Seven-line story with Unit 7 words |
+| 35 | Read it yourself | — | Genesis 1:14–19 with tap-to-gloss, then a unit quiz |
 
 ## Unit 8 — Living creatures, Genesis 1:20–23 (Lessons 36–40) — planned
 

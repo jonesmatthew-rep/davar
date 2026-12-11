@@ -387,6 +387,70 @@ window.DAVAR_LESSONS = [
     tip: "Genesis 1:11–13 finishes the third day. Read each verse on your own first. Tap a word if you get stuck, then check yourself with Show meaning.",
     reading: "gen1-11-13",
     items: []
+  },
+  {
+    id: 31, unit: 7, title: "Lights in the sky", heb: "מְאֹרֹת",
+    tip: "On the fourth day God made lights to mark time. Watch the endings: ־ִים and ־וֹת make plurals. יוֹם “day” becomes יָמִים “days.” Don’t mix it up with יַמִּים “seas.”",
+    items: [
+      { id: "maor", img: "img/maor.webp", h: "מָאוֹר", t: "ma'or", en: "light, lamp (in the sky)", pic: "💡", audio: "maor" },
+      { id: "meorot", img: "img/maor.webp", h: "מְאֹרֹת", t: "me'orot", en: "lights", pic: "💡💡", audio: "meorot" },
+      { id: "ot", img: "img/ot.webp", h: "אוֹת", t: "ot", en: "sign", pic: "🪧", audio: "ot" },
+      { id: "moadim", img: "img/moadim.webp", h: "מוֹעֲדִים", t: "mo'adim", en: "seasons, set times", pic: "🍂❄️🌸", audio: "moadim" },
+      { id: "yamim-d", img: "img/yom.webp", h: "יָמִים", t: "yamim", en: "days", pic: "☀️☀️", audio: "yamim-d" },
+      { id: "shanah", img: "img/shanim.webp", h: "שָׁנָה", t: "shanah", en: "year", pic: "📅", audio: "shanah" },
+      { id: "shanim", img: "img/shanim.webp", h: "שָׁנִים", t: "shanim", en: "years", pic: "📅📅", audio: "shanim" },
+      { id: "s7-hashemesh-maor-gadol", img: "img/shemesh.webp", kind: "sentence", h: "הַשֶּׁמֶשׁ מָאוֹר גָּדוֹל", t: "hashemesh ma'or gadol", en: "The sun is a big light.", pic: "☀️💡", audio: "s7-hashemesh-maor-gadol" },
+      { id: "s7-hayareach-maor-katon", img: "img/yareach.webp", kind: "sentence", h: "הַיָּרֵחַ מָאוֹר קָטֹן", t: "hayareach ma'or katon", en: "The moon is a small light.", pic: "🌙💡", audio: "s7-hayareach-maor-katon" },
+      { id: "s7-yamim-veshanim", img: "img/shanim.webp", kind: "sentence", h: "יָמִים וְשָׁנִים", t: "yamim veshanim", en: "Days and years.", pic: "☀️📅", audio: "s7-yamim-veshanim" }
+    ]
+  },
+  {
+    id: 32, unit: 7, title: "To shine, to rule", heb: "לְהָאִיר",
+    tip: "לְ in front of a verb means “to”: לְהָאִיר “to give light,” לְהַבְדִּיל “to separate,” לִמְשֹׁל “to rule.” You met לְהַבְדִּיל’s cousin וַיַּבְדֵּל “and he separated” in verse 4.",
+    items: [
+      { id: "lehair", img: "img/lehair.webp", h: "לְהָאִיר", t: "leha'ir", en: "to give light", pic: "☀️⬇️", audio: "lehair" },
+      { id: "lehavdil", img: "img/vayavdel.webp", h: "לְהַבְדִּיל", t: "lehavdil", en: "to separate", pic: "↔️", audio: "lehavdil" },
+      { id: "limshol", img: "img/limshol.webp", h: "לִמְשֹׁל", t: "limshol", en: "to rule", pic: "👑", audio: "limshol" },
+      { id: "memshelet", img: "img/limshol.webp", h: "מֶמְשֶׁלֶת", t: "memshelet", en: "rule of, ruling", pic: "👑", audio: "memshelet", quiz: false },
+      { id: "vehayu", img: "img/gen1-14.webp", h: "וְהָיוּ", t: "vehayu", en: "and they will be", pic: "✨", audio: "vehayu", quiz: false },
+      { id: "gen1-14", img: "img/gen1-14.webp", kind: "sentence", h: "וַיֹּאמֶר אֱלֹהִים יְהִי מְאֹרֹת בִּרְקִיעַ הַשָּׁמַיִם לְהַבְדִּיל בֵּין הַיּוֹם וּבֵין הַלָּיְלָה וְהָיוּ לְאֹתֹת וּלְמוֹעֲדִים וּלְיָמִים וְשָׁנִים", t: "vayomer elohim yehi me'orot birkia hashamayim lehavdil bein hayom uvein halaylah, vehayu le'otot ulemo'adim uleyamim veshanim", en: "And God said, “Let there be lights in the expanse of the heavens to separate the day from the night. And let them be for signs and for seasons, and for days and years, (Genesis 1:14)", pic: "☀️🌙⭐", audio: "gen1-14" },
+      { id: "gen1-15", img: "img/lehair.webp", kind: "sentence", h: "וְהָיוּ לִמְאוֹרֹת בִּרְקִיעַ הַשָּׁמַיִם לְהָאִיר עַל־הָאָרֶץ וַיְהִי־כֵן", t: "vehayu lim'orot birkia hashamayim leha'ir al-ha'arets. vayhi khen", en: "and let them be lights in the expanse of the heavens to give light upon the earth.” And it was so. (Genesis 1:15)", pic: "☀️⬇️🌍", audio: "gen1-15" }
+    ]
+  },
+  {
+    id: 33, unit: 7, title: "The great and the small", heb: "הַמָּאוֹר הַגָּדֹל",
+    tip: "In Hebrew the describing word comes after the noun, and both get הַ: הַמָּאוֹר הַגָּדֹל is “the light, the great one,” the greater light. שְׁנֵי means “two of.”",
+    items: [
+      { id: "shnei", img: "img/yeladim.webp", h: "שְׁנֵי", t: "shnei", en: "two (of)", pic: "2️⃣", audio: "shnei" },
+      { id: "vayiten", img: "img/vayiten.webp", h: "וַיִּתֵּן", t: "vayiten", en: "and he set, and he gave", pic: "🤲⭐", audio: "vayiten" },
+      { id: "otam", img: "img/kochavim.webp", h: "אֹתָם", t: "otam", en: "them", pic: "👉👉", audio: "otam", quiz: false },
+      { id: "revii", img: "img/revii.webp", h: "רְבִיעִי", t: "revi'i", en: "fourth", pic: "4️⃣", audio: "revii" },
+      { id: "s7-hamaor-hagadol-layom", img: "img/shemesh.webp", kind: "sentence", h: "הַמָּאוֹר הַגָּדוֹל לַיּוֹם", t: "hama'or hagadol layom", en: "The big light is for the day.", pic: "☀️", audio: "s7-hamaor-hagadol-layom" },
+      { id: "s7-shnei-yeladim", img: "img/yeladim.webp", kind: "sentence", h: "שְׁנֵי יְלָדִים", t: "shnei yeladim", en: "Two boys.", pic: "👦👦", audio: "s7-shnei-yeladim" },
+      { id: "gen1-16", img: "img/gen1-16.webp", kind: "sentence", h: "וַיַּעַשׂ אֱלֹהִים אֶת־שְׁנֵי הַמְּאֹרֹת הַגְּדֹלִים אֶת־הַמָּאוֹר הַגָּדֹל לְמֶמְשֶׁלֶת הַיּוֹם וְאֶת־הַמָּאוֹר הַקָּטֹן לְמֶמְשֶׁלֶת הַלַּיְלָה וְאֵת הַכּוֹכָבִים", t: "vaya'as elohim et-shnei hame'orot hagedolim, et-hama'or hagadol lememshelet hayom, ve'et-hama'or hakaton lememshelet halaylah, ve'et hakochavim", en: "And God made the two great lights—the greater light to rule the day and the lesser light to rule the night—and the stars. (Genesis 1:16)", pic: "☀️🌙⭐", audio: "gen1-16" },
+      { id: "gen1-17", img: "img/vayiten.webp", kind: "sentence", h: "וַיִּתֵּן אֹתָם אֱלֹהִים בִּרְקִיעַ הַשָּׁמָיִם לְהָאִיר עַל־הָאָרֶץ", t: "vayiten otam elohim birkia hashamayim leha'ir al-ha'arets", en: "And God set them in the expanse of the heavens to give light on the earth, (Genesis 1:17)", pic: "🤲⭐🌍", audio: "gen1-17" },
+      { id: "gen1-18", img: "img/vayavdel.webp", kind: "sentence", h: "וְלִמְשֹׁל בַּיּוֹם וּבַלַּיְלָה וּלְהַבְדִּיל בֵּין הָאוֹר וּבֵין הַחֹשֶׁךְ וַיַּרְא אֱלֹהִים כִּי־טוֹב", t: "velimshol bayom uvalaylah, ulehavdil bein ha'or uvein hachoshekh. vayar elohim ki-tov", en: "to rule over the day and over the night, and to separate the light from the darkness. And God saw that it was good. (Genesis 1:18)", pic: "👑☀️🌙", audio: "gen1-18" },
+      { id: "gen1-19", img: "img/revii.webp", kind: "sentence", h: "וַיְהִי־עֶרֶב וַיְהִי־בֹקֶר יוֹם רְבִיעִי", t: "vayhi erev, vayhi voker, yom revi'i", en: "And there was evening and there was morning, the fourth day. (Genesis 1:19)", pic: "🌇🌄4️⃣", audio: "gen1-19" }
+    ]
+  },
+  {
+    id: 34, unit: 7, title: "The night sky", heb: "הַיָּרֵחַ וְהַכּוֹכָבִים",
+    tip: "A short story using only words you know. Read each line and see if you understand it before you check.",
+    items: [
+      { id: "st7-1", img: "img/st7-1.webp", kind: "sentence", h: "בָּעֶרֶב הַיֶּלֶד יָשַׁב עַל הָאָרֶץ", t: "ba'erev hayeled yashav al ha'arets", en: "In the evening the boy sat on the ground.", pic: "🌇👦", audio: "st7-1" },
+      { id: "st7-2", img: "img/st7-2.webp", kind: "sentence", h: "הַיֶּלֶד רָאָה אֶת הַיָּרֵחַ", t: "hayeled ra'ah et hayareach", en: "The boy saw the moon.", pic: "👦🌙", audio: "st7-2" },
+      { id: "st7-3", img: "img/yareach.webp", kind: "sentence", h: "הַיָּרֵחַ מָאוֹר קָטֹן", t: "hayareach ma'or katon", en: "The moon is a small light.", pic: "🌙💡", audio: "st7-3" },
+      { id: "st7-4", img: "img/kochavim.webp", kind: "sentence", h: "וְהַיֶּלֶד רָאָה כּוֹכָבִים", t: "vehayeled ra'ah kochavim", en: "And the boy saw stars.", pic: "👦⭐⭐", audio: "st7-4" },
+      { id: "st7-5", img: "img/st7-5.webp", kind: "sentence", h: "הָאָב אָמַר: אֱלֹהִים עָשָׂה אֹתָם", t: "ha'av amar: elohim asah otam", en: "The father said, “God made them.”", pic: "🧔🗣️⭐", audio: "st7-5" },
+      { id: "st7-6", img: "img/s3-shemesh-bashamayim.webp", kind: "sentence", h: "בַּבֹּקֶר הַשֶּׁמֶשׁ בַּשָּׁמַיִם", t: "baboker hashemesh bashamayim", en: "In the morning the sun is in the sky.", pic: "🌄☀️", audio: "st7-6" },
+      { id: "st7-7", img: "img/st7-7.webp", kind: "sentence", h: "הַיֶּלֶד אָמַר: טוֹב", t: "hayeled amar: tov", en: "The boy said, “Good!”", pic: "👦😊", audio: "st7-7" }
+    ]
+  },
+  {
+    id: 35, unit: 7, title: "Read it yourself", heb: "יוֹם רְבִיעִי",
+    tip: "Genesis 1:14–19 is the fourth day. Read each verse on your own first. Tap a word if you get stuck, then check yourself with Show meaning.",
+    reading: "gen1-14-19",
+    items: []
   }
 ];
 
@@ -396,7 +460,8 @@ window.DAVAR_UNITS = [
   { id: 3, title: "Things happen" },
   { id: 4, title: "Reading Genesis 1" },
   { id: 5, title: "The expanse and the seas" },
-  { id: 6, title: "Plants" }
+  { id: 6, title: "Plants" },
+  { id: 7, title: "Lights" }
 ];
 
 window.DAVAR_LETTERS = [
@@ -412,14 +477,16 @@ window.DAVAR_LETTERS = [
 // Each reading lesson (reading: "<passage id>") walks one passage; the Read tab lists every passage
 // whose lesson the learner has reached. "reads" is what the whole course reaches, used in the welcome,
 // About, and course-complete text: update it when a unit adds verses.
-window.DAVAR_COURSE = { reads: "Genesis 1:1–13" };
+window.DAVAR_COURSE = { reads: "Genesis 1:1–19" };
 window.DAVAR_PASSAGES = [
   { id: "gen1-1-5", ref: "Genesis 1:1–5", title: "Verses 1–5", lesson: 20, heb: "בְּרֵאשִׁית בָּרָא אֱלֹהִים",
     done: "You just read the first five verses of the Bible in Hebrew. Come back to them in the Read tab any time." },
   { id: "gen1-6-10", ref: "Genesis 1:6–10", title: "Verses 6–10", lesson: 25, heb: "וַיְהִי־כֵן",
     done: "You just read the second day of creation, and the seas and dry land of the third, in Hebrew. Come back to them in the Read tab any time." },
   { id: "gen1-11-13", ref: "Genesis 1:11–13", title: "Verses 11–13", lesson: 30, heb: "עֵץ פְּרִי עֹשֶׂה פְּרִי",
-    done: "You just read the third day of creation in Hebrew. Come back to it in the Read tab any time." }
+    done: "You just read the third day of creation in Hebrew. Come back to it in the Read tab any time." },
+  { id: "gen1-14-19", ref: "Genesis 1:14–19", title: "Verses 14–19", lesson: 35, heb: "הַמָּאוֹר הַגָּדֹל",
+    done: "You just read the fourth day of creation in Hebrew. Come back to it in the Read tab any time." }
 ];
 
 window.DAVAR_READINGS = [
@@ -585,5 +652,77 @@ window.DAVAR_READINGS = [
     { h: "וַיְהִי־בֹקֶר", en: "and there was morning", n: "", audio: "w-vayehi-voker" },
     { h: "יוֹם", en: "day", n: "", audio: "yom" },
     { h: "שְׁלִישִׁי", en: "third", n: "", audio: "shelishi" }
+  ]},
+  { id: "gen1-14", passage: "gen1-14-19", ref: "Genesis 1:14", audio: "gen1-14", en: "And God said, “Let there be lights in the expanse of the heavens to separate the day from the night. And let them be for signs and for seasons, and for days and years,", words: [
+    { h: "וַיֹּאמֶר", en: "And he said", n: "", audio: "vayomer" },
+    { h: "אֱלֹהִים", en: "God", n: "", audio: "w-elohim" },
+    { h: "יְהִי", en: "let there be", n: "", audio: "yehi" },
+    { h: "מְאֹרֹת", en: "lights", n: "Plural of מָאוֹר", audio: "meorot" },
+    { h: "בִּרְקִיעַ", en: "in the expanse of", n: "בְּ (in) + רְקִיעַ", audio: "w-birkia" },
+    { h: "הַשָּׁמַיִם", en: "the heavens", n: "", audio: "w-hashamayim" },
+    { h: "לְהַבְדִּיל", en: "to separate", n: "לְ + verb: “to …”", audio: "lehavdil" },
+    { h: "בֵּין", en: "between", n: "", audio: "bein" },
+    { h: "הַיּוֹם", en: "the day", n: "", audio: "w-hayom" },
+    { h: "וּבֵין", en: "and between", n: "", audio: "w-uvein" },
+    { h: "הַלָּיְלָה", en: "the night", n: "", audio: "w-halaylah" },
+    { h: "וְהָיוּ", en: "and let them be", n: "וְ + הָיוּ (they were); with וְ it looks ahead", audio: "vehayu" },
+    { h: "לְאֹתֹת", en: "for signs", n: "לְ (for) + אֹתֹת, plural of אוֹת", audio: "w-leotot" },
+    { h: "וּלְמוֹעֲדִים", en: "and for seasons", n: "וּ (and) + לְ (for) + מוֹעֲדִים", audio: "w-ulemoadim" },
+    { h: "וּלְיָמִים", en: "and for days", n: "וּ + לְ + יָמִים (days)", audio: "w-uleyamim" },
+    { h: "וְשָׁנִים", en: "and years", n: "", audio: "w-veshanim" }
+  ]},
+  { id: "gen1-15", passage: "gen1-14-19", ref: "Genesis 1:15", audio: "gen1-15", en: "and let them be lights in the expanse of the heavens to give light upon the earth.” And it was so.", words: [
+    { h: "וְהָיוּ", en: "and let them be", n: "", audio: "vehayu" },
+    { h: "לִמְאוֹרֹת", en: "for lights", n: "לְ (for) + מְאוֹרֹת", audio: "w-limeorot" },
+    { h: "בִּרְקִיעַ", en: "in the expanse of", n: "", audio: "w-birkia" },
+    { h: "הַשָּׁמַיִם", en: "the heavens", n: "", audio: "w-hashamayim" },
+    { h: "לְהָאִיר", en: "to give light", n: "", audio: "lehair" },
+    { h: "עַל־הָאָרֶץ", en: "upon the earth", n: "", audio: "w-al-haarets" },
+    { h: "וַיְהִי־כֵן", en: "and it was so", n: "", audio: "s5-vayehi-khen" }
+  ]},
+  { id: "gen1-16", passage: "gen1-14-19", ref: "Genesis 1:16", audio: "gen1-16", en: "And God made the two great lights—the greater light to rule the day and the lesser light to rule the night—and the stars.", words: [
+    { h: "וַיַּעַשׂ", en: "And he made", n: "", audio: "vayaas" },
+    { h: "אֱלֹהִים", en: "God", n: "", audio: "w-elohim" },
+    { h: "אֶת־שְׁנֵי", en: "the two of", n: "אֶת (object marker) + שְׁנֵי (two of)", audio: "w-et-shnei" },
+    { h: "הַמְּאֹרֹת", en: "the lights", n: "", audio: "w-hameorot" },
+    { h: "הַגְּדֹלִים", en: "the great", n: "Plural of גָּדוֹל, with הַ to match", audio: "w-hagedolim" },
+    { h: "אֶת־הַמָּאוֹר", en: "the light", n: "", audio: "w-et-hamaor" },
+    { h: "הַגָּדֹל", en: "the greater", n: "“The light, the great one”", audio: "w-hagadol" },
+    { h: "לְמֶמְשֶׁלֶת", en: "to rule", n: "לְ + מֶמְשֶׁלֶת (rule of)", audio: "w-lememshelet" },
+    { h: "הַיּוֹם", en: "the day", n: "", audio: "w-hayom" },
+    { h: "וְאֶת־הַמָּאוֹר", en: "and the light", n: "", audio: "w-veet-hamaor" },
+    { h: "הַקָּטֹן", en: "the lesser", n: "הַ + קָטֹן (small)", audio: "w-hakaton" },
+    { h: "לְמֶמְשֶׁלֶת", en: "to rule", n: "", audio: "w-lememshelet" },
+    { h: "הַלַּיְלָה", en: "the night", n: "", audio: "w-halaylah" },
+    { h: "וְאֵת", en: "and", n: "וְ (and) + אֵת (object marker)", audio: "w-veet" },
+    { h: "הַכּוֹכָבִים", en: "the stars", n: "", audio: "w-hakochavim" }
+  ]},
+  { id: "gen1-17", passage: "gen1-14-19", ref: "Genesis 1:17", audio: "gen1-17", en: "And God set them in the expanse of the heavens to give light on the earth,", words: [
+    { h: "וַיִּתֵּן", en: "And he set", n: "", audio: "vayiten" },
+    { h: "אֹתָם", en: "them", n: "אֵת (object marker) + ־ָם (them)", audio: "otam" },
+    { h: "אֱלֹהִים", en: "God", n: "", audio: "w-elohim" },
+    { h: "בִּרְקִיעַ", en: "in the expanse of", n: "", audio: "w-birkia" },
+    { h: "הַשָּׁמָיִם", en: "the heavens", n: "A longer vowel at the end of a phrase", audio: "w-hashamayim-p" },
+    { h: "לְהָאִיר", en: "to give light", n: "", audio: "lehair" },
+    { h: "עַל־הָאָרֶץ", en: "on the earth", n: "", audio: "w-al-haarets" }
+  ]},
+  { id: "gen1-18", passage: "gen1-14-19", ref: "Genesis 1:18", audio: "gen1-18", en: "to rule over the day and over the night, and to separate the light from the darkness. And God saw that it was good.", words: [
+    { h: "וְלִמְשֹׁל", en: "and to rule", n: "וְ (and) + לִמְשֹׁל", audio: "w-velimshol" },
+    { h: "בַּיּוֹם", en: "over the day", n: "בַּ (in, over the) + יוֹם", audio: "w-bayom" },
+    { h: "וּבַלַּיְלָה", en: "and over the night", n: "וּ + בַּ + לַיְלָה", audio: "w-uvalaylah" },
+    { h: "וּלְהַבְדִּיל", en: "and to separate", n: "", audio: "w-ulehavdil" },
+    { h: "בֵּין", en: "between", n: "", audio: "bein" },
+    { h: "הָאוֹר", en: "the light", n: "", audio: "w-haor" },
+    { h: "וּבֵין", en: "and between", n: "", audio: "w-uvein" },
+    { h: "הַחֹשֶׁךְ", en: "the darkness", n: "", audio: "w-hachoshekh" },
+    { h: "וַיַּרְא", en: "And he saw", n: "", audio: "vayar" },
+    { h: "אֱלֹהִים", en: "God", n: "", audio: "w-elohim" },
+    { h: "כִּי־טוֹב", en: "that it was good", n: "", audio: "w-ki-tov" }
+  ]},
+  { id: "gen1-19", passage: "gen1-14-19", ref: "Genesis 1:19", audio: "gen1-19", en: "And there was evening and there was morning, the fourth day.", words: [
+    { h: "וַיְהִי־עֶרֶב", en: "And there was evening", n: "", audio: "w-vayehi-erev" },
+    { h: "וַיְהִי־בֹקֶר", en: "and there was morning", n: "", audio: "w-vayehi-voker" },
+    { h: "יוֹם", en: "day", n: "", audio: "yom" },
+    { h: "רְבִיעִי", en: "fourth", n: "", audio: "revii" }
   ]}
 ];
