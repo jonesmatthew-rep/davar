@@ -451,6 +451,69 @@ window.DAVAR_LESSONS = [
     tip: "Genesis 1:14–19 is the fourth day. Read each verse on your own first. Tap a word if you get stuck, then check yourself with Show meaning.",
     reading: "gen1-14-19",
     items: []
+  },
+  {
+    id: 36, unit: 8, title: "Every living thing", heb: "נֶפֶשׁ חַיָּה",
+    tip: "On the fifth day God filled the seas and the sky. נֶפֶשׁ חַיָּה is “a living soul,” a living creature. כָּל in front of a noun means “all” or “every.”",
+    items: [
+      { id: "nefesh", img: "img/nefesh.webp", h: "נֶפֶשׁ", t: "nefesh", en: "soul, creature", pic: "🐟🐦", audio: "nefesh" },
+      { id: "chayah", img: "img/nefesh.webp", h: "חַיָּה", t: "chayah", en: "living (thing)", pic: "🐾", audio: "chayah" },
+      { id: "of", img: "img/of.webp", h: "עוֹף", t: "of", en: "birds, flying things", pic: "🐦🐦", audio: "of" },
+      { id: "kanaf", img: "img/kanaf.webp", h: "כָּנָף", t: "kanaf", en: "wing", pic: "🪽", audio: "kanaf" },
+      { id: "tanninim", img: "img/tanninim.webp", h: "תַּנִּינִם", t: "taninim", en: "great sea creatures", pic: "🐋", audio: "tanninim" },
+      { id: "kol", img: "img/yeladim.webp", h: "כָּל", t: "kol", en: "all, every", pic: "👨‍👩‍👧‍👦", audio: "kol" },
+      { id: "s8-kol-hayeladim", img: "img/yeladim.webp", kind: "sentence", h: "כָּל הַיְלָדִים", t: "kol hayeladim", en: "All the boys.", pic: "👦👦👦", audio: "s8-kol-hayeladim" },
+      { id: "s8-haof-bashamayim", img: "img/of.webp", kind: "sentence", h: "הָעוֹף בַּשָּׁמַיִם", t: "ha'of bashamayim", en: "The birds are in the sky.", pic: "🐦☁️", audio: "s8-haof-bashamayim" },
+      { id: "s8-hatanninim-bayam", img: "img/tanninim.webp", kind: "sentence", h: "הַתַּנִּינִם בַּיָּם", t: "hataninim bayam", en: "The sea creatures are in the sea.", pic: "🐋🌊", audio: "s8-hatanninim-bayam" }
+    ]
+  },
+  {
+    id: 37, unit: 8, title: "Swarm and fly", heb: "יִשְׁרְצוּ הַמַּיִם",
+    tip: "Hebrew loves to repeat a root: יִשְׁרְצוּ … שֶׁרֶץ is “let them swarm … a swarm,” and עוֹף יְעוֹפֵף is “let flyers fly.” וַיִּבְרָא is the storytelling form of בָּרָא “he created.”",
+    items: [
+      { id: "sherets", img: "img/sherets.webp", h: "שֶׁרֶץ", t: "sherets", en: "swarm, swarming things", pic: "🐟🐟🐟", audio: "sherets" },
+      { id: "yishretsu", img: "img/sherets.webp", h: "יִשְׁרְצוּ", t: "yishretsu", en: "let (them) swarm", pic: "🐟🐟", audio: "yishretsu", quiz: false },
+      { id: "yeofef", img: "img/of.webp", h: "יְעוֹפֵף", t: "ye'ofef", en: "let (it) fly", pic: "🐦➡️", audio: "yeofef", quiz: false },
+      { id: "romeset", img: "img/sherets.webp", h: "רֹמֶשֶׂת", t: "romeset", en: "moving, creeping", pic: "🐛", audio: "romeset" },
+      { id: "vayivra", img: "img/bara.webp", h: "וַיִּבְרָא", t: "vayivra", en: "and he created", pic: "✨", audio: "vayivra" },
+      { id: "gen1-20", img: "img/gen1-20.webp", kind: "sentence", h: "וַיֹּאמֶר אֱלֹהִים יִשְׁרְצוּ הַמַּיִם שֶׁרֶץ נֶפֶשׁ חַיָּה וְעוֹף יְעוֹפֵף עַל־הָאָרֶץ עַל־פְּנֵי רְקִיעַ הַשָּׁמָיִם", t: "vayomer elohim yishretsu hamayim sherets nefesh chayah, ve'of ye'ofef al-ha'arets al-penei rekia hashamayim", en: "And God said, “Let the waters swarm with swarms of living creatures, and let birds fly above the earth across the expanse of the heavens.” (Genesis 1:20)", pic: "🐟🐦🌊", audio: "gen1-20" },
+      { id: "gen1-21", img: "img/tanninim.webp", kind: "sentence", h: "וַיִּבְרָא אֱלֹהִים אֶת־הַתַּנִּינִם הַגְּדֹלִים וְאֵת כָּל־נֶפֶשׁ הַחַיָּה הָרֹמֶשֶׂת אֲשֶׁר שָׁרְצוּ הַמַּיִם לְמִינֵהֶם וְאֵת כָּל־עוֹף כָּנָף לְמִינֵהוּ וַיַּרְא אֱלֹהִים כִּי־טוֹב", t: "vayivra elohim et-hataninim hagedolim, ve'et kol-nefesh hachayah haromeset asher shartsu hamayim leminehem, ve'et kol-of kanaf lemineihu. vayar elohim ki-tov", en: "So God created the great sea creatures and every living creature that moves, with which the waters swarm, according to their kinds, and every winged bird according to its kind. And God saw that it was good. (Genesis 1:21)", pic: "🐋🐦👍", audio: "gen1-21" }
+    ]
+  },
+  {
+    id: 38, unit: 8, title: "Be fruitful", heb: "פְּרוּ וּרְבוּ",
+    tip: "God’s first blessing is a command to a group: פְּרוּ “be fruitful,” וּרְבוּ “and multiply,” וּמִלְאוּ “and fill.” The ־וּ ending means you are talking to more than one.",
+    items: [
+      { id: "vayvarekh", img: "img/vayvarekh.webp", h: "וַיְבָרֶךְ", t: "vayvarekh", en: "and he blessed", pic: "🙌", audio: "vayvarekh" },
+      { id: "lemor", img: "img/amar.webp", h: "לֵאמֹר", t: "lemor", en: "saying", pic: "🗣️", audio: "lemor", quiz: false },
+      { id: "peru", img: "img/peru.webp", h: "פְּרוּ", t: "peru", en: "be fruitful!", pic: "🐣", audio: "peru" },
+      { id: "urevu", img: "img/peru.webp", h: "וּרְבוּ", t: "urevu", en: "and multiply!", pic: "🐣🐣", audio: "urevu" },
+      { id: "umilu", img: "img/umilu.webp", h: "וּמִלְאוּ", t: "umil'u", en: "and fill!", pic: "🌊🐟", audio: "umilu" },
+      { id: "yirev", img: "img/peru.webp", h: "יִרֶב", t: "yirev", en: "let (it) multiply", pic: "🐦🐦", audio: "yirev", quiz: false },
+      { id: "chamishi", img: "img/chamishi.webp", h: "חֲמִישִׁי", t: "chamishi", en: "fifth", pic: "5️⃣", audio: "chamishi" },
+      { id: "s8-peru-urevu", img: "img/peru.webp", kind: "sentence", h: "פְּרוּ וּרְבוּ", t: "peru urevu", en: "Be fruitful and multiply.", pic: "🐣🐣", audio: "s8-peru-urevu" },
+      { id: "gen1-22", img: "img/umilu.webp", kind: "sentence", h: "וַיְבָרֶךְ אֹתָם אֱלֹהִים לֵאמֹר פְּרוּ וּרְבוּ וּמִלְאוּ אֶת־הַמַּיִם בַּיַּמִּים וְהָעוֹף יִרֶב בָּאָרֶץ", t: "vayvarekh otam elohim lemor: peru urevu umil'u et-hamayim bayamim, veha'of yirev ba'arets", en: "And God blessed them, saying, “Be fruitful and multiply and fill the waters in the seas, and let birds multiply on the earth.” (Genesis 1:22)", pic: "🙌🐟🐦", audio: "gen1-22" },
+      { id: "gen1-23", img: "img/chamishi.webp", kind: "sentence", h: "וַיְהִי־עֶרֶב וַיְהִי־בֹקֶר יוֹם חֲמִישִׁי", t: "vayhi erev, vayhi voker, yom chamishi", en: "And there was evening and there was morning, the fifth day. (Genesis 1:23)", pic: "🌇🌄5️⃣", audio: "gen1-23" }
+    ]
+  },
+  {
+    id: 39, unit: 8, title: "By the sea", heb: "אֶל הַיָּם",
+    tip: "A short story using only words you know. Read each line and see if you understand it before you check.",
+    items: [
+      { id: "st8-1", img: "img/st8-1.webp", kind: "sentence", h: "הָאִישׁ הָלַךְ אֶל הַיָּם", t: "haish halakh el hayam", en: "The man walked to the sea.", pic: "🧔🌊", audio: "st8-1" },
+      { id: "st8-2", img: "img/st8-2.webp", kind: "sentence", h: "הוּא רָאָה דָּג גָּדוֹל", t: "hu ra'ah dag gadol", en: "He saw a big fish.", pic: "🧔🐟", audio: "st8-2" },
+      { id: "st8-3", img: "img/of.webp", kind: "sentence", h: "וְהוּא רָאָה עוֹף עַל הַמַּיִם", t: "vehu ra'ah of al hamayim", en: "And he saw birds over the water.", pic: "🐦🌊", audio: "st8-3" },
+      { id: "st8-4", img: "img/dag.webp", kind: "sentence", h: "הַיָּם טוֹב לַדָּג", t: "hayam tov ladag", en: "The sea is good for the fish.", pic: "🌊🐟👍", audio: "st8-4" },
+      { id: "st8-5", img: "img/s4-erev-ish-yashav.webp", kind: "sentence", h: "בָּעֶרֶב הָאִישׁ יָשַׁב בַּבַּיִת", t: "ba'erev haish yashav babayit", en: "In the evening the man sat in the house.", pic: "🌇🧔🏠", audio: "st8-5" },
+      { id: "st8-6", img: "img/nefesh.webp", kind: "sentence", h: "הוּא אָמַר: אֱלֹהִים בָּרָא כָּל נֶפֶשׁ חַיָּה", t: "hu amar: elohim bara kol nefesh chayah", en: "He said, “God created every living creature.”", pic: "🧔🗣️🐟🐦", audio: "st8-6" },
+      { id: "st8-7", img: "img/gen1-5.webp", kind: "sentence", h: "וַיְהִי עֶרֶב וַיְהִי בֹקֶר", t: "vayhi erev, vayhi voker", en: "And there was evening and there was morning.", pic: "🌇🌄", audio: "st6-7" }
+    ]
+  },
+  {
+    id: 40, unit: 8, title: "Read it yourself", heb: "יוֹם חֲמִישִׁי",
+    tip: "Genesis 1:20–23 is the fifth day. Read each verse on your own first. Tap a word if you get stuck, then check yourself with Show meaning.",
+    reading: "gen1-20-23",
+    items: []
   }
 ];
 
@@ -461,7 +524,8 @@ window.DAVAR_UNITS = [
   { id: 4, title: "Reading Genesis 1" },
   { id: 5, title: "The expanse and the seas" },
   { id: 6, title: "Plants" },
-  { id: 7, title: "Lights" }
+  { id: 7, title: "Lights" },
+  { id: 8, title: "Living creatures" }
 ];
 
 window.DAVAR_LETTERS = [
@@ -477,7 +541,7 @@ window.DAVAR_LETTERS = [
 // Each reading lesson (reading: "<passage id>") walks one passage; the Read tab lists every passage
 // whose lesson the learner has reached. "reads" is what the whole course reaches, used in the welcome,
 // About, and course-complete text: update it when a unit adds verses.
-window.DAVAR_COURSE = { reads: "Genesis 1:1–19" };
+window.DAVAR_COURSE = { reads: "Genesis 1:1–23" };
 window.DAVAR_PASSAGES = [
   { id: "gen1-1-5", ref: "Genesis 1:1–5", title: "Verses 1–5", lesson: 20, heb: "בְּרֵאשִׁית בָּרָא אֱלֹהִים",
     done: "You just read the first five verses of the Bible in Hebrew. Come back to them in the Read tab any time." },
@@ -486,7 +550,9 @@ window.DAVAR_PASSAGES = [
   { id: "gen1-11-13", ref: "Genesis 1:11–13", title: "Verses 11–13", lesson: 30, heb: "עֵץ פְּרִי עֹשֶׂה פְּרִי",
     done: "You just read the third day of creation in Hebrew. Come back to it in the Read tab any time." },
   { id: "gen1-14-19", ref: "Genesis 1:14–19", title: "Verses 14–19", lesson: 35, heb: "הַמָּאוֹר הַגָּדֹל",
-    done: "You just read the fourth day of creation in Hebrew. Come back to it in the Read tab any time." }
+    done: "You just read the fourth day of creation in Hebrew. Come back to it in the Read tab any time." },
+  { id: "gen1-20-23", ref: "Genesis 1:20–23", title: "Verses 20–23", lesson: 40, heb: "נֶפֶשׁ חַיָּה",
+    done: "You just read the fifth day of creation in Hebrew. Come back to it in the Read tab any time." }
 ];
 
 window.DAVAR_READINGS = [
@@ -724,5 +790,61 @@ window.DAVAR_READINGS = [
     { h: "וַיְהִי־בֹקֶר", en: "and there was morning", n: "", audio: "w-vayehi-voker" },
     { h: "יוֹם", en: "day", n: "", audio: "yom" },
     { h: "רְבִיעִי", en: "fourth", n: "", audio: "revii" }
+  ]},
+  { id: "gen1-20", passage: "gen1-20-23", ref: "Genesis 1:20", audio: "gen1-20", en: "And God said, “Let the waters swarm with swarms of living creatures, and let birds fly above the earth across the expanse of the heavens.”", words: [
+    { h: "וַיֹּאמֶר", en: "And he said", n: "", audio: "vayomer" },
+    { h: "אֱלֹהִים", en: "God", n: "", audio: "w-elohim" },
+    { h: "יִשְׁרְצוּ", en: "let swarm", n: "A wish form, “let them swarm”", audio: "yishretsu" },
+    { h: "הַמַּיִם", en: "the waters", n: "", audio: "w-hamayim" },
+    { h: "שֶׁרֶץ", en: "with swarms", n: "Same root as יִשְׁרְצוּ", audio: "sherets" },
+    { h: "נֶפֶשׁ", en: "of creatures", n: "", audio: "nefesh" },
+    { h: "חַיָּה", en: "living", n: "נֶפֶשׁ חַיָּה: a living creature", audio: "chayah" },
+    { h: "וְעוֹף", en: "and birds", n: "וְ (and) + עוֹף", audio: "w-veof" },
+    { h: "יְעוֹפֵף", en: "let fly", n: "Same root as עוֹף", audio: "yeofef" },
+    { h: "עַל־הָאָרֶץ", en: "above the earth", n: "", audio: "w-al-haarets" },
+    { h: "עַל־פְּנֵי", en: "across the face of", n: "", audio: "w-al-penei" },
+    { h: "רְקִיעַ", en: "the expanse of", n: "רָקִיעַ with a shorter first vowel: “expanse of”", audio: "w-rekia" },
+    { h: "הַשָּׁמָיִם", en: "the heavens", n: "", audio: "w-hashamayim-p" }
+  ]},
+  { id: "gen1-21", passage: "gen1-20-23", ref: "Genesis 1:21", audio: "gen1-21", en: "So God created the great sea creatures and every living creature that moves, with which the waters swarm, according to their kinds, and every winged bird according to its kind. And God saw that it was good.", words: [
+    { h: "וַיִּבְרָא", en: "And he created", n: "The storytelling form of בָּרָא", audio: "vayivra" },
+    { h: "אֱלֹהִים", en: "God", n: "", audio: "w-elohim" },
+    { h: "אֶת־הַתַּנִּינִם", en: "the sea creatures", n: "", audio: "w-et-hatanninim" },
+    { h: "הַגְּדֹלִים", en: "the great", n: "", audio: "w-hagedolim" },
+    { h: "וְאֵת", en: "and", n: "", audio: "w-veet" },
+    { h: "כָּל־נֶפֶשׁ", en: "every creature", n: "כָּל (every) + נֶפֶשׁ", audio: "w-kol-nefesh" },
+    { h: "הַחַיָּה", en: "living", n: "", audio: "w-hachayah" },
+    { h: "הָרֹמֶשֶׂת", en: "that moves", n: "הָ (the) + רֹמֶשֶׂת (moving)", audio: "w-haromeset" },
+    { h: "אֲשֶׁר", en: "which", n: "", audio: "asher" },
+    { h: "שָׁרְצוּ", en: "swarmed", n: "“They swarmed”", audio: "w-shartsu" },
+    { h: "הַמַּיִם", en: "the waters", n: "", audio: "w-hamayim" },
+    { h: "לְמִינֵהֶם", en: "after their kinds", n: "לְ + מִין + ־הֶם (their)", audio: "w-leminehem" },
+    { h: "וְאֵת", en: "and", n: "", audio: "w-veet" },
+    { h: "כָּל־עוֹף", en: "every bird", n: "", audio: "w-kol-of" },
+    { h: "כָּנָף", en: "of wing", n: "עוֹף כָּנָף: a winged bird", audio: "kanaf" },
+    { h: "לְמִינֵהוּ", en: "after its kind", n: "", audio: "w-lemineihu" },
+    { h: "וַיַּרְא", en: "And he saw", n: "", audio: "vayar" },
+    { h: "אֱלֹהִים", en: "God", n: "", audio: "w-elohim" },
+    { h: "כִּי־טוֹב", en: "that it was good", n: "", audio: "w-ki-tov" }
+  ]},
+  { id: "gen1-22", passage: "gen1-20-23", ref: "Genesis 1:22", audio: "gen1-22", en: "And God blessed them, saying, “Be fruitful and multiply and fill the waters in the seas, and let birds multiply on the earth.”", words: [
+    { h: "וַיְבָרֶךְ", en: "And he blessed", n: "", audio: "vayvarekh" },
+    { h: "אֹתָם", en: "them", n: "", audio: "otam" },
+    { h: "אֱלֹהִים", en: "God", n: "", audio: "w-elohim" },
+    { h: "לֵאמֹר", en: "saying", n: "", audio: "lemor" },
+    { h: "פְּרוּ", en: "Be fruitful", n: "A command to more than one", audio: "peru" },
+    { h: "וּרְבוּ", en: "and multiply", n: "", audio: "urevu" },
+    { h: "וּמִלְאוּ", en: "and fill", n: "", audio: "umilu" },
+    { h: "אֶת־הַמַּיִם", en: "the waters", n: "", audio: "w-et-hamayim" },
+    { h: "בַּיַּמִּים", en: "in the seas", n: "בַּ (in the) + יַמִּים", audio: "w-bayamim" },
+    { h: "וְהָעוֹף", en: "and the birds", n: "", audio: "w-vehaof" },
+    { h: "יִרֶב", en: "let multiply", n: "Same root as וּרְבוּ", audio: "yirev" },
+    { h: "בָּאָרֶץ", en: "on the earth", n: "בָּ (in the) + אֶרֶץ", audio: "w-baarets" }
+  ]},
+  { id: "gen1-23", passage: "gen1-20-23", ref: "Genesis 1:23", audio: "gen1-23", en: "And there was evening and there was morning, the fifth day.", words: [
+    { h: "וַיְהִי־עֶרֶב", en: "And there was evening", n: "", audio: "w-vayehi-erev" },
+    { h: "וַיְהִי־בֹקֶר", en: "and there was morning", n: "", audio: "w-vayehi-voker" },
+    { h: "יוֹם", en: "day", n: "", audio: "yom" },
+    { h: "חֲמִישִׁי", en: "fifth", n: "", audio: "chamishi" }
   ]}
 ];

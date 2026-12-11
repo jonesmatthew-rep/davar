@@ -619,6 +619,10 @@
     wireVerse(R);
     view().querySelectorAll(".passage-tabs button").forEach(b => b.onclick = () => { readPid = b.dataset.p; readIdx = 0; read(); });
     view().querySelectorAll(".verse-tabs:not(.passage-tabs) button").forEach(b => b.onclick = () => { readIdx = +b.dataset.k; read(); });
+    view().querySelectorAll(".verse-tabs").forEach(row => { // keep the selected tab visible when the row scrolls sideways
+      const on = row.querySelector('[aria-selected="true"]');
+      if (on && row.scrollWidth > row.clientWidth) row.scrollLeft = on.offsetLeft - row.offsetLeft - (row.clientWidth - on.offsetWidth) / 2;
+    });
     $("#vPrev").onclick = () => { readIdx--; read(); window.scrollTo(0, 0); };
     $("#vNext").onclick = () => { readIdx++; read(); window.scrollTo(0, 0); };
   }
@@ -911,7 +915,7 @@
   // One prebuilt track per lesson: hear each word with its meaning, then say it in Hebrew before
   // you hear it, then hear the Hebrew and say the meaning. Works with the screen locked, and from
   // the steering wheel / lock screen via the Media Session API.
-  const DRIVE_LEN = {"1": 189, "2": 189, "3": 190, "4": 282, "5": 257, "6": 259, "7": 321, "8": 224, "9": 224, "10": 251, "11": 263, "12": 226, "13": 251, "14": 294, "15": 228, "16": 275, "17": 288, "18": 363, "19": 307, "20": 153, "21": 210, "22": 157, "23": 201, "24": 240, "25": 271, "26": 173, "27": 176, "28": 262, "29": 197, "30": 183, "31": 224, "32": 221, "33": 306, "34": 193, "35": 293}; // seconds per lesson track
+  const DRIVE_LEN = {"1": 189, "2": 189, "3": 190, "4": 282, "5": 257, "6": 259, "7": 321, "8": 224, "9": 224, "10": 251, "11": 263, "12": 226, "13": 251, "14": 294, "15": 228, "16": 275, "17": 288, "18": 363, "19": 307, "20": 153, "21": 210, "22": 157, "23": 201, "24": 240, "25": 271, "26": 173, "27": 176, "28": 262, "29": 197, "30": 183, "31": 224, "32": 221, "33": 306, "34": 193, "35": 293, "36": 204, "37": 247, "38": 253, "39": 195, "40": 228}; // seconds per lesson track
   const DRIVE_CACHE = "davar-drive-v1";
   let drv = { audio: null, id: store.get("driveLesson", 1), auto: store.get("driveAuto", true), url: null };
   const driveSrc = id => "drive/lesson-" + id + ".mp3";

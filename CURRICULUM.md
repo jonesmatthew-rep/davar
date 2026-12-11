@@ -76,15 +76,15 @@ Pronunciation: modern Hebrew (ElevenLabs voice). English verse text follows the 
 | 34 | The night sky | — | Seven-line story with Unit 7 words |
 | 35 | Read it yourself | — | Genesis 1:14–19 with tap-to-gloss, then a unit quiz |
 
-## Unit 8 — Living creatures, Genesis 1:20–23 (Lessons 36–40) — planned
+## Unit 8 — Living creatures, Genesis 1:20–23 (Lessons 36–40) — built
 
 | # | Title | New words | New grammar |
 |---|-------|-----------|-------------|
-| 36 | Every living thing | נֶפֶשׁ חַיָּה living creature, עוֹף flying things, כָּנָף wing, תַּנִּינִם sea creatures, כָּל all | כָּל־ + noun |
-| 37 | Swarm and fly | יִשְׁרְצוּ let swarm, שֶׁרֶץ swarm, יְעוֹפֵף let fly, רֹמֶשֶׂת moving, וַיִּבְרָא and he created | Storytelling בָּרָא |
-| 38 | Be fruitful | וַיְבָרֶךְ and he blessed, לֵאמֹר saying, פְּרוּ be fruitful, וּרְבוּ multiply, וּמִלְאוּ fill, חֲמִישִׁי fifth | Commands to a group |
-| 39 | Genesis 1:20–23 | — | Four verses |
-| 40 | Read it yourself | — | Genesis 1:14–23 |
+| 36 | Every living thing | נֶפֶשׁ soul/creature, חַיָּה living, עוֹף birds, כָּנָף wing, תַּנִּינִם sea creatures, כָּל all | כָּל + noun; נֶפֶשׁ חַיָּה |
+| 37 | Swarm and fly | שֶׁרֶץ swarm, יִשְׁרְצוּ let swarm, יְעוֹפֵף let fly, רֹמֶשֶׂת moving, וַיִּבְרָא and he created | Repeated roots; verses 20–21 |
+| 38 | Be fruitful | וַיְבָרֶךְ and he blessed, לֵאמֹר saying, פְּרוּ be fruitful, וּרְבוּ multiply, וּמִלְאוּ fill, יִרֶב let multiply, חֲמִישִׁי fifth | Commands to a group; verses 22–23 |
+| 39 | By the sea | — | Seven-line story with Unit 8 words |
+| 40 | Read it yourself | — | Genesis 1:20–23 with tap-to-gloss, then a unit quiz |
 
 ## Unit 9 — Humankind, Genesis 1:24–28 (Lessons 41–45) — planned
 
