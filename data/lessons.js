@@ -268,6 +268,65 @@ window.DAVAR_LESSONS = [
     tip: "You know every word in Genesis 1:1–5 now. Read each verse on your own first. Tap a word if you get stuck, then check yourself with Show meaning.",
     reading: "gen1-1-5",
     items: []
+  },
+  {
+    id: 21, unit: 5, title: "Above and below", heb: "מֵעַל וּמִתַּחַת",
+    tip: "מִ or מֵ in front of a word means “from.” You know עַל “on” and תַּחַת “under,” so מֵעַל is “above” and מִתַּחַת is “below.”",
+    items: [
+      { id: "rakia", img: "img/rakia.webp", h: "רָקִיעַ", t: "rakia", en: "expanse, the sky-dome", pic: "🌌", audio: "rakia" },
+      { id: "betokh", img: "img/betokh.webp", h: "בְּתוֹךְ", t: "betokh", en: "in the middle of", pic: "🎯", audio: "betokh" },
+      { id: "meal", img: "img/meal.webp", h: "מֵעַל", t: "me'al", en: "above", pic: "⬆️", audio: "meal" },
+      { id: "mitachat", img: "img/tachat.webp", h: "מִתַּחַת", t: "mitachat", en: "below, under", pic: "⬇️", audio: "mitachat" },
+      { id: "makom", img: "img/makom.webp", h: "מָקוֹם", t: "makom", en: "place", pic: "📍", audio: "makom" },
+      { id: "asher", img: "img/point.webp", h: "אֲשֶׁר", t: "asher", en: "which, who, that", pic: "👉", audio: "asher", quiz: false },
+      { id: "s5-tsippor-meal-bayit", img: "img/meal.webp", kind: "sentence", h: "הַצִּפּוֹר מֵעַל הַבַּיִת", t: "hatsippor me'al habayit", en: "The bird is above the house.", pic: "🐦⬆️🏠", audio: "s5-tsippor-meal-bayit" },
+      { id: "s5-dag-betokh-mayim", img: "img/s-hadag-bamayim.webp", kind: "sentence", h: "הַדָּג בְּתוֹךְ הַמַּיִם", t: "hadag betokh hamayim", en: "The fish is in the middle of the water.", pic: "🐟💧", audio: "s5-dag-betokh-mayim" },
+      { id: "s5-ish-asher-raah", img: "img/s3-yeled-raah-et-sus.webp", kind: "sentence", h: "הָאִישׁ אֲשֶׁר רָאָה אֶת הַסּוּס", t: "haish asher ra'ah et hasus", en: "The man who saw the horse.", pic: "🧔👀🐎", audio: "s5-ish-asher-raah" }
+    ]
+  },
+  {
+    id: 22, unit: 5, title: "And it was so", heb: "וַיְהִי־כֵן",
+    tip: "עָשָׂה “he made” becomes וַיַּעַשׂ “and he made” in a story, just as אָמַר became וַיֹּאמֶר. After day one, days get counting words: יוֹם אֶחָד “day one,” then יוֹם שֵׁנִי “a second day.”",
+    items: [
+      { id: "vayaas", img: "img/asah.webp", h: "וַיַּעַשׂ", t: "vaya'as", en: "and he made", pic: "🛠️", audio: "vayaas" },
+      { id: "ken", img: "img/tov.webp", h: "כֵּן", t: "ken", en: "so, thus", pic: "✔️", audio: "ken", quiz: false },
+      { id: "sheni", img: "img/sheni.webp", h: "שֵׁנִי", t: "sheni", en: "second", pic: "2️⃣", audio: "sheni" },
+      { id: "s5-vayehi-khen", img: "img/or.webp", kind: "sentence", h: "וַיְהִי־כֵן", t: "vayhi khen", en: "And it was so.", pic: "✔️", audio: "s5-vayehi-khen" },
+      { id: "s5-vayaas-ish-lechem", img: "img/s3-ish-asah-lechem.webp", kind: "sentence", h: "וַיַּעַשׂ הָאִישׁ לֶחֶם", t: "vaya'as haish lechem", en: "And the man made bread.", pic: "🧔🍞", audio: "s5-vayaas-ish-lechem" },
+      { id: "s5-yom-sheni", img: "img/sheni.webp", kind: "sentence", h: "יוֹם שֵׁנִי", t: "yom sheni", en: "A second day.", pic: "☀️2️⃣", audio: "s5-yom-sheni" },
+      { id: "s5-vayikra-av-layeled", img: "img/s3-av-qara.webp", kind: "sentence", h: "וַיִּקְרָא הָאָב לַיֶּלֶד", t: "vayikra haav layeled", en: "And the father called to the boy.", pic: "👨📣👦", audio: "s5-vayikra-av-layeled" }
+    ]
+  },
+  {
+    id: 23, unit: 5, title: "Genesis 1:6–8", heb: "יְהִי רָקִיעַ",
+    tip: "לָ “to the” joins רָקִיעַ: לָרָקִיעַ. בֵּין מַיִם לָמָיִם is “between water and water.”",
+    items: [
+      { id: "vihi", img: "img/s4-yehi-or.webp", h: "וִיהִי", t: "vihi", en: "and let it be", pic: "✨", audio: "vihi", quiz: false },
+      { id: "mavdil", img: "img/vayavdel.webp", h: "מַבְדִּיל", t: "mavdil", en: "separating", pic: "◐", audio: "mavdil" },
+      { id: "gen1-6", img: "img/gen1-6.webp", kind: "sentence", h: "וַיֹּאמֶר אֱלֹהִים יְהִי רָקִיעַ בְּתוֹךְ הַמָּיִם וִיהִי מַבְדִּיל בֵּין מַיִם לָמָיִם", t: "vayomer elohim yehi rakia betokh hamayim, vihi mavdil bein mayim lamayim", en: "And God said, “Let there be an expanse in the midst of the waters, and let it separate the waters from the waters.” (Genesis 1:6)", pic: "🌌💧", audio: "gen1-6" },
+      { id: "gen1-7", img: "img/rakia.webp", kind: "sentence", h: "וַיַּעַשׂ אֱלֹהִים אֶת־הָרָקִיעַ וַיַּבְדֵּל בֵּין הַמַּיִם אֲשֶׁר מִתַּחַת לָרָקִיעַ וּבֵין הַמַּיִם אֲשֶׁר מֵעַל לָרָקִיעַ וַיְהִי־כֵן", t: "vaya'as elohim et-harakia, vayavdel bein hamayim asher mitachat larakia uvein hamayim asher me'al larakia, vayhi khen", en: "And God made the expanse and separated the waters that were under the expanse from the waters that were above the expanse. And it was so. (Genesis 1:7)", pic: "🌌⬆️⬇️", audio: "gen1-7" },
+      { id: "gen1-8", img: "img/shamayim.webp", kind: "sentence", h: "וַיִּקְרָא אֱלֹהִים לָרָקִיעַ שָׁמָיִם וַיְהִי־עֶרֶב וַיְהִי־בֹקֶר יוֹם שֵׁנִי", t: "vayikra elohim larakia shamayim. vayhi erev, vayhi voker, yom sheni", en: "And God called the expanse Heaven. And there was evening and there was morning, the second day. (Genesis 1:8)", pic: "🌌🌇🌄", audio: "gen1-8" }
+    ]
+  },
+  {
+    id: 24, unit: 5, title: "Seas and dry land", heb: "יַבָּשָׁה וְיַמִּים",
+    tip: "מִקְוֵה הַמַּיִם is “the gathering of the waters,” the same “of” shape as פְּנֵי תְהוֹם in Lesson 18. יָם is “sea” and יַמִּים is “seas.”",
+    items: [
+      { id: "yabashah", img: "img/yabashah.webp", h: "יַבָּשָׁה", t: "yabashah", en: "dry land", pic: "🏝️", audio: "yabashah" },
+      { id: "yam", img: "img/yam.webp", h: "יָם", t: "yam", en: "sea", pic: "🌊", audio: "yam" },
+      { id: "yamim", img: "img/yam.webp", h: "יַמִּים", t: "yamim", en: "seas", pic: "🌊🌊", audio: "yamim" },
+      { id: "mikveh", img: "img/mikveh.webp", h: "מִקְוֵה", t: "mikveh", en: "gathering of", pic: "💧💧", audio: "mikveh" },
+      { id: "yikavu", img: "img/mikveh.webp", h: "יִקָּווּ", t: "yikavu", en: "let (them) be gathered", pic: "💧➡️", audio: "yikavu", quiz: false },
+      { id: "el", img: "img/halakh.webp", h: "אֶל", t: "el", en: "to, toward", pic: "➡️", audio: "el", quiz: false },
+      { id: "gen1-9", img: "img/yabashah.webp", kind: "sentence", h: "וַיֹּאמֶר אֱלֹהִים יִקָּווּ הַמַּיִם מִתַּחַת הַשָּׁמַיִם אֶל־מָקוֹם אֶחָד וְתֵרָאֶה הַיַּבָּשָׁה וַיְהִי־כֵן", t: "vayomer elohim yikavu hamayim mitachat hashamayim el-makom echad, vetera'eh hayabashah, vayhi khen", en: "And God said, “Let the waters under the heavens be gathered together into one place, and let the dry land appear.” And it was so. (Genesis 1:9)", pic: "💧🏝️", audio: "gen1-9" },
+      { id: "gen1-10", img: "img/yam.webp", kind: "sentence", h: "וַיִּקְרָא אֱלֹהִים לַיַּבָּשָׁה אֶרֶץ וּלְמִקְוֵה הַמַּיִם קָרָא יַמִּים וַיַּרְא אֱלֹהִים כִּי־טוֹב", t: "vayikra elohim layabashah erets, ulemikveh hamayim kara yamim. vayar elohim ki-tov", en: "God called the dry land Earth, and the waters that were gathered together he called Seas. And God saw that it was good. (Genesis 1:10)", pic: "🌍🌊👍", audio: "gen1-10" }
+    ]
+  },
+  {
+    id: 25, unit: 5, title: "Read it yourself", heb: "יוֹם שֵׁנִי",
+    tip: "Genesis 1:6–10 uses only words you know now. Read each verse on your own first. Tap a word if you get stuck, then check yourself with Show meaning.",
+    reading: "gen1-6-10",
+    items: []
   }
 ];
 
@@ -275,7 +334,8 @@ window.DAVAR_UNITS = [
   { id: 1, title: "Things you can point at" },
   { id: 2, title: "Who and where" },
   { id: 3, title: "Things happen" },
-  { id: 4, title: "Reading Genesis 1" }
+  { id: 4, title: "Reading Genesis 1" },
+  { id: 5, title: "The expanse and the seas" }
 ];
 
 window.DAVAR_LETTERS = [
@@ -291,10 +351,12 @@ window.DAVAR_LETTERS = [
 // Each reading lesson (reading: "<passage id>") walks one passage; the Read tab lists every passage
 // whose lesson the learner has reached. "reads" is what the whole course reaches, used in the welcome,
 // About, and course-complete text: update it when a unit adds verses.
-window.DAVAR_COURSE = { reads: "Genesis 1:1–5" };
+window.DAVAR_COURSE = { reads: "Genesis 1:1–10" };
 window.DAVAR_PASSAGES = [
   { id: "gen1-1-5", ref: "Genesis 1:1–5", title: "The first day", lesson: 20, heb: "בְּרֵאשִׁית בָּרָא אֱלֹהִים",
-    done: "You just read the first five verses of the Bible in Hebrew. Come back to them in the Read tab any time." }
+    done: "You just read the first five verses of the Bible in Hebrew. Come back to them in the Read tab any time." },
+  { id: "gen1-6-10", ref: "Genesis 1:6–10", title: "The second day", lesson: 25, heb: "וַיְהִי־כֵן",
+    done: "You just read the second day of creation in Hebrew. Come back to it in the Read tab any time." }
 ];
 
 window.DAVAR_READINGS = [
@@ -352,5 +414,71 @@ window.DAVAR_READINGS = [
     { h: "וַיְהִי־בֹקֶר", en: "and there was morning", n: "וַיְהִי (and there was) + בֹקֶר (morning)", audio: "w-vayehi-voker" },
     { h: "יוֹם", en: "day", n: "", audio: "yom" },
     { h: "אֶחָד", en: "one", n: "“Day one,” the first day", audio: "echad" }
+  ]},
+  { id: "gen1-6", passage: "gen1-6-10", ref: "Genesis 1:6", audio: "gen1-6", en: "And God said, “Let there be an expanse in the midst of the waters, and let it separate the waters from the waters.”", words: [
+    { h: "וַיֹּאמֶר", en: "And he said", n: "", audio: "vayomer" },
+    { h: "אֱלֹהִים", en: "God", n: "", audio: "w-elohim" },
+    { h: "יְהִי", en: "Let there be", n: "", audio: "yehi" },
+    { h: "רָקִיעַ", en: "an expanse", n: "The dome of the sky", audio: "rakia" },
+    { h: "בְּתוֹךְ", en: "in the midst of", n: "בְּ (in) + תּוֹךְ (middle)", audio: "betokh" },
+    { h: "הַמָּיִם", en: "the waters", n: "", audio: "w-hamayim" },
+    { h: "וִיהִי", en: "and let it be", n: "וְ (and) + יְהִי; the two sounds blend into וִי", audio: "vihi" },
+    { h: "מַבְדִּיל", en: "separating", n: "The “doing” form of “to separate”", audio: "mavdil" },
+    { h: "בֵּין", en: "between", n: "", audio: "bein" },
+    { h: "מַיִם", en: "water", n: "", audio: "mayim" },
+    { h: "לָמָיִם", en: "and water", n: "לָ (to) + מַיִם: בֵּין X לְ Y is “between X and Y”", audio: "w-lamayim" }
+  ]},
+  { id: "gen1-7", passage: "gen1-6-10", ref: "Genesis 1:7", audio: "gen1-7", en: "And God made the expanse and separated the waters that were under the expanse from the waters that were above the expanse. And it was so.", words: [
+    { h: "וַיַּעַשׂ", en: "And he made", n: "The storytelling form of עָשָׂה (he made)", audio: "vayaas" },
+    { h: "אֱלֹהִים", en: "God", n: "", audio: "w-elohim" },
+    { h: "אֶת־הָרָקִיעַ", en: "the expanse", n: "אֶת (object marker) + הָ (the) + רָקִיעַ", audio: "w-et-harakia" },
+    { h: "וַיַּבְדֵּל", en: "and he separated", n: "", audio: "vayavdel" },
+    { h: "בֵּין", en: "between", n: "", audio: "bein" },
+    { h: "הַמַּיִם", en: "the waters", n: "", audio: "w-hamayim" },
+    { h: "אֲשֶׁר", en: "which", n: "", audio: "asher" },
+    { h: "מִתַּחַת", en: "were under", n: "מִ (from) + תַּחַת (under)", audio: "mitachat" },
+    { h: "לָרָקִיעַ", en: "the expanse", n: "לָ (to the) + רָקִיעַ", audio: "w-larakia" },
+    { h: "וּבֵין", en: "and between", n: "", audio: "w-uvein" },
+    { h: "הַמַּיִם", en: "the waters", n: "", audio: "w-hamayim" },
+    { h: "אֲשֶׁר", en: "which", n: "", audio: "asher" },
+    { h: "מֵעַל", en: "were above", n: "מֵ (from) + עַל (on)", audio: "meal" },
+    { h: "לָרָקִיעַ", en: "the expanse", n: "", audio: "w-larakia" },
+    { h: "וַיְהִי־כֵן", en: "and it was so", n: "וַיְהִי (and it was) + כֵן (so)", audio: "s5-vayehi-khen" }
+  ]},
+  { id: "gen1-8", passage: "gen1-6-10", ref: "Genesis 1:8", audio: "gen1-8", en: "And God called the expanse Heaven. And there was evening and there was morning, the second day.", words: [
+    { h: "וַיִּקְרָא", en: "And he called", n: "", audio: "vayikra" },
+    { h: "אֱלֹהִים", en: "God", n: "", audio: "w-elohim" },
+    { h: "לָרָקִיעַ", en: "the expanse", n: "לָ (to the) + רָקִיעַ: he called “to the expanse”", audio: "w-larakia" },
+    { h: "שָׁמָיִם", en: "Heaven", n: "שָׁמַיִם, with a longer vowel at the end of a phrase", audio: "w-shamayim-p" },
+    { h: "וַיְהִי־עֶרֶב", en: "and there was evening", n: "", audio: "w-vayehi-erev" },
+    { h: "וַיְהִי־בֹקֶר", en: "and there was morning", n: "", audio: "w-vayehi-voker" },
+    { h: "יוֹם", en: "day", n: "", audio: "yom" },
+    { h: "שֵׁנִי", en: "second", n: "", audio: "sheni" }
+  ]},
+  { id: "gen1-9", passage: "gen1-6-10", ref: "Genesis 1:9", audio: "gen1-9", en: "And God said, “Let the waters under the heavens be gathered together into one place, and let the dry land appear.” And it was so.", words: [
+    { h: "וַיֹּאמֶר", en: "And he said", n: "", audio: "vayomer" },
+    { h: "אֱלֹהִים", en: "God", n: "", audio: "w-elohim" },
+    { h: "יִקָּווּ", en: "Let be gathered", n: "A wish form: “let them be gathered”", audio: "yikavu" },
+    { h: "הַמַּיִם", en: "the waters", n: "", audio: "w-hamayim" },
+    { h: "מִתַּחַת", en: "under", n: "", audio: "mitachat" },
+    { h: "הַשָּׁמַיִם", en: "the heavens", n: "", audio: "w-hashamayim" },
+    { h: "אֶל־מָקוֹם", en: "into a place", n: "אֶל (to) + מָקוֹם (place)", audio: "w-el-makom" },
+    { h: "אֶחָד", en: "one", n: "", audio: "echad" },
+    { h: "וְתֵרָאֶה", en: "and let appear", n: "וְ (and) + a wish form of רָאָה (see): “let it be seen”", audio: "w-veteraeh" },
+    { h: "הַיַּבָּשָׁה", en: "the dry land", n: "הַ (the) + יַבָּשָׁה", audio: "w-hayabashah" },
+    { h: "וַיְהִי־כֵן", en: "and it was so", n: "", audio: "s5-vayehi-khen" }
+  ]},
+  { id: "gen1-10", passage: "gen1-6-10", ref: "Genesis 1:10", audio: "gen1-10", en: "God called the dry land Earth, and the waters that were gathered together he called Seas. And God saw that it was good.", words: [
+    { h: "וַיִּקְרָא", en: "And he called", n: "", audio: "vayikra" },
+    { h: "אֱלֹהִים", en: "God", n: "", audio: "w-elohim" },
+    { h: "לַיַּבָּשָׁה", en: "the dry land", n: "לַ (to the) + יַבָּשָׁה", audio: "w-layabashah" },
+    { h: "אֶרֶץ", en: "Earth", n: "", audio: "erets" },
+    { h: "וּלְמִקְוֵה", en: "and the gathering of", n: "וּ (and) + לְ (to) + מִקְוֵה (gathering of)", audio: "w-ulemikveh" },
+    { h: "הַמַּיִם", en: "the waters", n: "", audio: "w-hamayim" },
+    { h: "קָרָא", en: "he called", n: "", audio: "qara" },
+    { h: "יַמִּים", en: "Seas", n: "", audio: "yamim" },
+    { h: "וַיַּרְא", en: "And he saw", n: "", audio: "vayar" },
+    { h: "אֱלֹהִים", en: "God", n: "", audio: "w-elohim" },
+    { h: "כִּי־טוֹב", en: "that it was good", n: "", audio: "w-ki-tov" }
   ]}
 ];
