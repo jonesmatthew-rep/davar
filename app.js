@@ -676,8 +676,8 @@
           <li>A speaking coach that listens to you say each word</li><li>An alphabet guide, plus tracing and writing practice for every letter</li>
           <li>Genesis 1:1–5 with tap-to-hear, word-by-word meanings</li><li>An AI tutor for your questions</li><li>Drive mode, for learning by ear, hands-free</li></ul>
         <p><b>Pronunciation.</b> The audio uses modern Hebrew pronunciation, the way Hebrew is read aloud in Israel today. Scholars reconstruct ancient pronunciation in slightly different ways, and modern pronunciation is the common, practical choice.</p>
-        <p><b>Your privacy.</b> There's no account. Your progress stays on this device. Questions you ask the tutor are sent to Google's Gemini AI to be answered. Speaking practice uses your browser's own speech recognition. If you sign up for news after the last lesson, your email goes only to Matt. Visits are counted anonymously, with no cookies, so Matt can see whether Davar is being used.</p>
-        <p><b>Who made it.</b> Matt Jones, a Sunday school teacher in Ohio, built Davar for his class, his church, and anyone who wants to read Scripture in Hebrew. His other free Bible apps are at <a href="https://wordandlamp.app" target="_blank" rel="noopener">wordandlamp.app</a>.</p>
+        <p><b>Your privacy.</b> There's no account. Your progress stays on this device. Questions you ask the tutor are sent to Google's Gemini AI to be answered. Speaking practice uses your browser's own speech recognition. If you sign up for news after the last lesson, your email goes only to Davar's maker. Visits are counted anonymously, with no cookies, so its maker can see whether Davar is being used.</p>
+        <p><b>Who made it.</b> A Sunday school teacher in Ohio built Davar for his class, his church, and anyone who wants to read Scripture in Hebrew. More free Bible apps from the same maker are at <a href="https://wordandlamp.app" target="_blank" rel="noopener">wordandlamp.app</a>.</p>
       <video controls playsinline preload="none" poster="https://wordandlamp.app/assets/video/davar-poster.jpg" style="display:block;width:min(260px,70%);aspect-ratio:9/16;margin:14px auto;border-radius:16px;background:#14213A" aria-label="A 45-second tour of Davar"><source src="https://wordandlamp.app/assets/video/davar.mp4" type="video/mp4"></video>
         <div class="row"><a href="#support"><button class="primary">Support Davar</button></a><a href="#share"><button>Share it</button></a></div>
       </div>`;
@@ -690,14 +690,14 @@
     view().innerHTML = `<h2>Support Davar</h2><p class="sub">Davar is free, with no ads and no account, and it will stay that way.</p>
       <div class="card support-card">
         <div class="word">תּוֹדָה</div><p class="translit">todah · thank you</p>
-        <p>Davar was made by Matt Jones, a Sunday school teacher in Ohio, so anyone can learn to read the Bible in Hebrew. If it has helped you, a gift helps keep it going and growing.</p>
+        <p>Davar was made by a Sunday school teacher in Ohio so anyone can learn to read the Bible in Hebrew. If it has helped you, a gift helps keep it going and growing.</p>
         <ul class="support-list">
           <li>The AI tutor that answers your questions</li>
           <li>Recording new lessons and audio</li>
           <li>Keeping the app online at davarhebrew.app</li>
         </ul>
         ${giveLink("Give with PayPal", "primary-link")}
-        <p class="note"><a href="#about">About Davar</a> · <a href="https://wordandlamp.app" target="_blank" rel="noopener">More free Bible apps</a></p><p class="note">Any amount helps. Gifts go to Matt personally, not to a registered charity, so they aren't tax-deductible.</p>
+        <p class="note"><a href="#about">About Davar</a> · <a href="https://wordandlamp.app" target="_blank" rel="noopener">More free Bible apps</a></p><p class="note">Any amount helps. Gifts go to Davar's maker personally, not to a registered charity, so they aren't tax-deductible.</p>
       </div>
       <div class="card support-card"><p><b>Can't give right now?</b> Sharing Davar with your church, class, or a friend helps just as much.</p><a href="#share"><button>Share Davar</button></a></div>`;
   }
@@ -748,7 +748,7 @@
             <button class="primary" type="submit">Sign me up</button>
           </form>
           <p class="feedback" id="newsMsg" aria-live="polite"></p>
-          <p class="muted-small">Your email goes only to Matt, who made Davar. He won't share it, and you can ask to be taken off any time.</p>`}</div>
+          <p class="muted-small">Your email goes only to the person who made Davar. It won't be shared, and you can ask to be taken off any time.</p>`}</div>
       </div>
       ${score ? supportNudge(score.id) : ""}
       <div class="row"><a href="#home"><button>Home</button></a><a href="#share"><button>Share Davar</button></a></div>
