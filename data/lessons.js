@@ -514,6 +514,72 @@ window.DAVAR_LESSONS = [
     tip: "Genesis 1:20–23 is the fifth day. Read each verse on your own first. Tap a word if you get stuck, then check yourself with Show meaning.",
     reading: "gen1-20-23",
     items: []
+  },
+  {
+    id: 41, unit: 9, title: "Animals of the land", heb: "בְּהֵמָה וָרֶמֶשׂ",
+    tip: "On the sixth day the land brings out its animals: בְּהֵמָה (tame animals, livestock), רֶמֶשׂ (creeping things), and חַיַּת הָאָרֶץ (wild animals, “living things of the earth”).",
+    items: [
+      { id: "behemah", img: "img/behemah.webp", h: "בְּהֵמָה", t: "behemah", en: "livestock, animal", pic: "🐄", audio: "behemah" },
+      { id: "remes", img: "img/remes.webp", h: "רֶמֶשׂ", t: "remes", en: "creeping things", pic: "🦎", audio: "remes" },
+      { id: "chayat-haarets", img: "img/chayat-haarets.webp", h: "חַיַּת הָאָרֶץ", t: "chayat ha'arets", en: "wild animals, beasts of the earth", pic: "🦁", audio: "chayat-haarets" },
+      { id: "adamah", img: "img/adamah.webp", h: "אֲדָמָה", t: "adamah", en: "ground, soil", pic: "🟫", audio: "adamah" },
+      { id: "totse", img: "img/gen1-24.webp", h: "תּוֹצֵא", t: "totse", en: "let (it) bring out", pic: "⬆️", audio: "totse", quiz: false },
+      { id: "leminah", img: "img/min.webp", h: "לְמִינָהּ", t: "leminah", en: "after its kind", pic: "🐄🐄", audio: "leminah", quiz: false },
+      { id: "s9-hasus-behemah", img: "img/sus.webp", kind: "sentence", h: "הַסּוּס בְּהֵמָה", t: "hasus behemah", en: "The horse is an animal.", pic: "🐎", audio: "s9-hasus-behemah" },
+      { id: "s9-hanachash-al-haadamah", img: "img/nachash.webp", kind: "sentence", h: "הַנָּחָשׁ עַל הָאֲדָמָה", t: "hanachash al ha'adamah", en: "The snake is on the ground.", pic: "🐍🟫", audio: "s9-hanachash-al-haadamah" },
+      { id: "gen1-24", img: "img/gen1-24.webp", kind: "sentence", h: "וַיֹּאמֶר אֱלֹהִים תּוֹצֵא הָאָרֶץ נֶפֶשׁ חַיָּה לְמִינָהּ בְּהֵמָה וָרֶמֶשׂ וְחַיְתוֹ־אֶרֶץ לְמִינָהּ וַיְהִי־כֵן", t: "vayomer elohim totse ha'arets nefesh chayah leminah, behemah varemes vechayto-erets leminah. vayhi khen", en: "And God said, “Let the earth bring forth living creatures according to their kinds—livestock and creeping things and beasts of the earth according to their kinds.” And it was so. (Genesis 1:24)", pic: "🐄🦎🦁", audio: "gen1-24" },
+      { id: "gen1-25", img: "img/chayat-haarets.webp", kind: "sentence", h: "וַיַּעַשׂ אֱלֹהִים אֶת־חַיַּת הָאָרֶץ לְמִינָהּ וְאֶת־הַבְּהֵמָה לְמִינָהּ וְאֵת כָּל־רֶמֶשׂ הָאֲדָמָה לְמִינֵהוּ וַיַּרְא אֱלֹהִים כִּי־טוֹב", t: "vaya'as elohim et-chayat ha'arets leminah, ve'et-habehemah leminah, ve'et kol-remes ha'adamah lemineihu. vayar elohim ki-tov", en: "And God made the beasts of the earth according to their kinds and the livestock according to their kinds, and everything that creeps on the ground according to its kind. And God saw that it was good. (Genesis 1:25)", pic: "🦁🐄👍", audio: "gen1-25" }
+    ]
+  },
+  {
+    id: 42, unit: 9, title: "In our image", heb: "בְּצַלְמֵנוּ",
+    tip: "God speaks in a new way: נַעֲשֶׂה “let us make.” The ending ־נוּ means “our”: בְּצַלְמֵנוּ “in our image,” כִּדְמוּתֵנוּ “after our likeness.” אָדָם means a human being, or humankind.",
+    items: [
+      { id: "adam", img: "img/adam.webp", h: "אָדָם", t: "adam", en: "human, humankind", pic: "🧑‍🤝‍🧑", audio: "adam" },
+      { id: "tselem", img: "img/tselem.webp", h: "צֶלֶם", t: "tselem", en: "image", pic: "🪞", audio: "tselem" },
+      { id: "demut", img: "img/tselem.webp", h: "דְּמוּת", t: "demut", en: "likeness", pic: "🪞", audio: "demut" },
+      { id: "naaseh", img: "img/asah.webp", h: "נַעֲשֶׂה", t: "na'aseh", en: "let us make", pic: "🛠️", audio: "naaseh" },
+      { id: "betsalmenu", img: "img/tselem.webp", h: "בְּצַלְמֵנוּ", t: "betsalmenu", en: "in our image", pic: "🪞", audio: "betsalmenu", quiz: false },
+      { id: "kidmutenu", img: "img/tselem.webp", h: "כִּדְמוּתֵנוּ", t: "kidmutenu", en: "after our likeness", pic: "🪞", audio: "kidmutenu", quiz: false },
+      { id: "veyirdu", img: "img/limshol.webp", h: "וְיִרְדּוּ", t: "veyirdu", en: "and let them rule", pic: "👑", audio: "veyirdu", quiz: false },
+      { id: "s9-naaseh-lechem", img: "img/s3-ish-asah-lechem.webp", kind: "sentence", h: "נַעֲשֶׂה לֶחֶם", t: "na'aseh lechem", en: "Let us make bread.", pic: "🍞", audio: "s9-naaseh-lechem" },
+      { id: "gen1-26", img: "img/gen1-26.webp", kind: "sentence", h: "וַיֹּאמֶר אֱלֹהִים נַעֲשֶׂה אָדָם בְּצַלְמֵנוּ כִּדְמוּתֵנוּ וְיִרְדּוּ בִדְגַת הַיָּם וּבְעוֹף הַשָּׁמַיִם וּבַבְּהֵמָה וּבְכָל־הָאָרֶץ וּבְכָל־הָרֶמֶשׂ הָרֹמֵשׂ עַל־הָאָרֶץ", t: "vayomer elohim na'aseh adam betsalmenu kidmutenu, veyirdu vidgat hayam uve'of hashamayim uvabehemah uvekhol-ha'arets uvekhol-haremes haromes al-ha'arets", en: "Then God said, “Let us make man in our image, after our likeness. And let them have dominion over the fish of the sea and over the birds of the heavens and over the livestock and over all the earth and over every creeping thing that creeps on the earth.” (Genesis 1:26)", pic: "🧑‍🤝‍🧑🐟🐦🐄", audio: "gen1-26" }
+    ]
+  },
+  {
+    id: 43, unit: 9, title: "Male and female", heb: "זָכָר וּנְקֵבָה",
+    tip: "Small endings stand for people: אֹתוֹ “him,” אֹתָם “them,” לָהֶם “to them.” God blesses the man and woman with the same words he spoke to the fish and birds: פְּרוּ וּרְבוּ.",
+    items: [
+      { id: "zachar", img: "img/ish.webp", h: "זָכָר", t: "zachar", en: "male", pic: "👨", audio: "zachar" },
+      { id: "nekevah", img: "img/ishah.webp", h: "נְקֵבָה", t: "nekevah", en: "female", pic: "👩", audio: "nekevah" },
+      { id: "oto", img: "img/s3-ish-raah.webp", h: "אֹתוֹ", t: "oto", en: "him", pic: "👉👨", audio: "oto" },
+      { id: "lahem", img: "img/s3-hu-amar-lo.webp", h: "לָהֶם", t: "lahem", en: "to them", pic: "🗣️👥", audio: "lahem" },
+      { id: "redu", img: "img/limshol.webp", h: "רְדוּ", t: "redu", en: "rule! (have dominion)", pic: "👑", audio: "redu" },
+      { id: "vechivshuha", img: "img/adamah.webp", h: "וְכִבְשֻׁהָ", t: "vekhivshuha", en: "and subdue it", pic: "🌍", audio: "vechivshuha", quiz: false },
+      { id: "s9-ish-amar-lahem", img: "img/s3-hu-amar-lo.webp", kind: "sentence", h: "הָאִישׁ אָמַר לָהֶם", t: "haish amar lahem", en: "The man said to them.", pic: "🧔🗣️👥", audio: "s9-ish-amar-lahem" },
+      { id: "s9-av-raah-oto", img: "img/s3-ish-raah.webp", kind: "sentence", h: "הָאָב רָאָה אֹתוֹ", t: "ha'av ra'ah oto", en: "The father saw him.", pic: "🧔👀👦", audio: "s9-av-raah-oto" },
+      { id: "gen1-27", img: "img/gen1-27.webp", kind: "sentence", h: "וַיִּבְרָא אֱלֹהִים אֶת־הָאָדָם בְּצַלְמוֹ בְּצֶלֶם אֱלֹהִים בָּרָא אֹתוֹ זָכָר וּנְקֵבָה בָּרָא אֹתָם", t: "vayivra elohim et-ha'adam betsalmo, betselem elohim bara oto, zachar unekevah bara otam", en: "So God created man in his own image, in the image of God he created him; male and female he created them. (Genesis 1:27)", pic: "👨👩✨", audio: "gen1-27" },
+      { id: "gen1-28", img: "img/gen1-26.webp", kind: "sentence", h: "וַיְבָרֶךְ אֹתָם אֱלֹהִים וַיֹּאמֶר לָהֶם אֱלֹהִים פְּרוּ וּרְבוּ וּמִלְאוּ אֶת־הָאָרֶץ וְכִבְשֻׁהָ וּרְדוּ בִּדְגַת הַיָּם וּבְעוֹף הַשָּׁמַיִם וּבְכָל־חַיָּה הָרֹמֶשֶׂת עַל־הָאָרֶץ", t: "vayvarekh otam elohim, vayomer lahem elohim: peru urevu umil'u et-ha'arets vekhivshuha, uredu bidgat hayam uve'of hashamayim uvekhol-chayah haromeset al-ha'arets", en: "And God blessed them. And God said to them, “Be fruitful and multiply and fill the earth and subdue it, and have dominion over the fish of the sea and over the birds of the heavens and over every living thing that moves on the earth.” (Genesis 1:28)", pic: "🙌👨👩🌍", audio: "gen1-28" }
+    ]
+  },
+  {
+    id: 44, unit: 9, title: "In the field", heb: "בְּצֶלֶם אֱלֹהִים",
+    tip: "A short story using only words you know. Read each line and see if you understand it before you check.",
+    items: [
+      { id: "st9-1", img: "img/st9-1.webp", kind: "sentence", h: "בַּבֹּקֶר הָאִישׁ הָלַךְ אֶל הָאֲדָמָה", t: "baboker haish halakh el ha'adamah", en: "In the morning the man walked to the field.", pic: "🌄🧔🟫", audio: "st9-1" },
+      { id: "st9-2", img: "img/behemah.webp", kind: "sentence", h: "הוּא רָאָה בְּהֵמָה וָרֶמֶשׂ", t: "hu ra'ah behemah varemes", en: "He saw animals and creeping things.", pic: "🐄🦎", audio: "st9-2" },
+      { id: "st9-3", img: "img/ishah.webp", kind: "sentence", h: "הָאִשָּׁה בַּבַּיִת", t: "ha'ishah babayit", en: "The woman is in the house.", pic: "👩🏠", audio: "st9-3" },
+      { id: "st9-4", img: "img/akhal.webp", kind: "sentence", h: "הַיֶּלֶד אָכַל לֶחֶם", t: "hayeled akhal lechem", en: "The boy ate bread.", pic: "👦🍞", audio: "st9-4" },
+      { id: "st9-5", img: "img/st9-5.webp", kind: "sentence", h: "בָּעֶרֶב הָאִישׁ אָמַר לָהֶם: אֱלֹהִים בָּרָא אֶת הָאָדָם", t: "ba'erev haish amar lahem: elohim bara et ha'adam", en: "In the evening the man said to them, “God created humankind.”", pic: "🧔🗣️👩👦", audio: "st9-5" },
+      { id: "st9-6", img: "img/tselem.webp", kind: "sentence", h: "בְּצֶלֶם אֱלֹהִים בָּרָא אֹתָם", t: "betselem elohim bara otam", en: "In the image of God he created them.", pic: "✨🧑‍🤝‍🧑", audio: "st9-6" },
+      { id: "st9-7", img: "img/s4-vayar-ki-tov.webp", kind: "sentence", h: "וַיַּרְא כִּי טוֹב", t: "vayar ki tov", en: "And he saw that it was good.", pic: "👀👍", audio: "s4-vayar-ki-tov" }
+    ]
+  },
+  {
+    id: 45, unit: 9, title: "Read it yourself", heb: "נַעֲשֶׂה אָדָם",
+    tip: "Genesis 1:24–28 tells how God made the animals and then people, in his image. Read each verse on your own first. Tap a word if you get stuck, then check yourself with Show meaning.",
+    reading: "gen1-24-28",
+    items: []
   }
 ];
 
@@ -525,7 +591,8 @@ window.DAVAR_UNITS = [
   { id: 5, title: "The expanse and the seas" },
   { id: 6, title: "Plants" },
   { id: 7, title: "Lights" },
-  { id: 8, title: "Living creatures" }
+  { id: 8, title: "Living creatures" },
+  { id: 9, title: "Humankind" }
 ];
 
 window.DAVAR_LETTERS = [
@@ -541,7 +608,7 @@ window.DAVAR_LETTERS = [
 // Each reading lesson (reading: "<passage id>") walks one passage; the Read tab lists every passage
 // whose lesson the learner has reached. "reads" is what the whole course reaches, used in the welcome,
 // About, and course-complete text: update it when a unit adds verses.
-window.DAVAR_COURSE = { reads: "Genesis 1:1–23" };
+window.DAVAR_COURSE = { reads: "Genesis 1:1–28" };
 window.DAVAR_PASSAGES = [
   { id: "gen1-1-5", ref: "Genesis 1:1–5", title: "Verses 1–5", lesson: 20, heb: "בְּרֵאשִׁית בָּרָא אֱלֹהִים",
     done: "You just read the first five verses of the Bible in Hebrew. Come back to them in the Read tab any time." },
@@ -552,7 +619,9 @@ window.DAVAR_PASSAGES = [
   { id: "gen1-14-19", ref: "Genesis 1:14–19", title: "Verses 14–19", lesson: 35, heb: "הַמָּאוֹר הַגָּדֹל",
     done: "You just read the fourth day of creation in Hebrew. Come back to it in the Read tab any time." },
   { id: "gen1-20-23", ref: "Genesis 1:20–23", title: "Verses 20–23", lesson: 40, heb: "נֶפֶשׁ חַיָּה",
-    done: "You just read the fifth day of creation in Hebrew. Come back to it in the Read tab any time." }
+    done: "You just read the fifth day of creation in Hebrew. Come back to it in the Read tab any time." },
+  { id: "gen1-24-28", ref: "Genesis 1:24–28", title: "Verses 24–28", lesson: 45, heb: "בְּצֶלֶם אֱלֹהִים",
+    done: "You just read how God made people in his image, in Hebrew. Come back to it in the Read tab any time." }
 ];
 
 window.DAVAR_READINGS = [
@@ -846,5 +915,88 @@ window.DAVAR_READINGS = [
     { h: "וַיְהִי־בֹקֶר", en: "and there was morning", n: "", audio: "w-vayehi-voker" },
     { h: "יוֹם", en: "day", n: "", audio: "yom" },
     { h: "חֲמִישִׁי", en: "fifth", n: "", audio: "chamishi" }
+  ]},
+  { id: "gen1-24", passage: "gen1-24-28", ref: "Genesis 1:24", audio: "gen1-24", en: "And God said, “Let the earth bring forth living creatures according to their kinds—livestock and creeping things and beasts of the earth according to their kinds.” And it was so.", words: [
+    { h: "וַיֹּאמֶר", en: "And he said", n: "", audio: "vayomer" },
+    { h: "אֱלֹהִים", en: "God", n: "", audio: "w-elohim" },
+    { h: "תּוֹצֵא", en: "let bring forth", n: "A wish form; תּ because אֶרֶץ is feminine", audio: "totse" },
+    { h: "הָאָרֶץ", en: "the earth", n: "", audio: "w-haarets" },
+    { h: "נֶפֶשׁ", en: "creatures", n: "", audio: "nefesh" },
+    { h: "חַיָּה", en: "living", n: "", audio: "chayah" },
+    { h: "לְמִינָהּ", en: "after their kind", n: "לְ + מִין + ־ָהּ (her, its)", audio: "leminah" },
+    { h: "בְּהֵמָה", en: "livestock", n: "", audio: "behemah" },
+    { h: "וָרֶמֶשׂ", en: "and creeping things", n: "וָ (and) + רֶמֶשׂ", audio: "w-varemes" },
+    { h: "וְחַיְתוֹ־אֶרֶץ", en: "and beasts of the earth", n: "An old poetic form of חַיַּת אֶרֶץ", audio: "w-vechayto-erets" },
+    { h: "לְמִינָהּ", en: "after their kind", n: "", audio: "leminah" },
+    { h: "וַיְהִי־כֵן", en: "and it was so", n: "", audio: "s5-vayehi-khen" }
+  ]},
+  { id: "gen1-25", passage: "gen1-24-28", ref: "Genesis 1:25", audio: "gen1-25", en: "And God made the beasts of the earth according to their kinds and the livestock according to their kinds, and everything that creeps on the ground according to its kind. And God saw that it was good.", words: [
+    { h: "וַיַּעַשׂ", en: "And he made", n: "", audio: "vayaas" },
+    { h: "אֱלֹהִים", en: "God", n: "", audio: "w-elohim" },
+    { h: "אֶת־חַיַּת", en: "the beasts of", n: "", audio: "w-et-chayat" },
+    { h: "הָאָרֶץ", en: "the earth", n: "", audio: "w-haarets" },
+    { h: "לְמִינָהּ", en: "after their kind", n: "", audio: "leminah" },
+    { h: "וְאֶת־הַבְּהֵמָה", en: "and the livestock", n: "", audio: "w-veet-habehemah" },
+    { h: "לְמִינָהּ", en: "after their kind", n: "", audio: "leminah" },
+    { h: "וְאֵת", en: "and", n: "", audio: "w-veet" },
+    { h: "כָּל־רֶמֶשׂ", en: "every creeping thing of", n: "", audio: "w-kol-remes" },
+    { h: "הָאֲדָמָה", en: "the ground", n: "", audio: "w-haadamah" },
+    { h: "לְמִינֵהוּ", en: "after its kind", n: "", audio: "w-lemineihu" },
+    { h: "וַיַּרְא", en: "And he saw", n: "", audio: "vayar" },
+    { h: "אֱלֹהִים", en: "God", n: "", audio: "w-elohim" },
+    { h: "כִּי־טוֹב", en: "that it was good", n: "", audio: "w-ki-tov" }
+  ]},
+  { id: "gen1-26", passage: "gen1-24-28", ref: "Genesis 1:26", audio: "gen1-26", en: "Then God said, “Let us make man in our image, after our likeness. And let them have dominion over the fish of the sea and over the birds of the heavens and over the livestock and over all the earth and over every creeping thing that creeps on the earth.”", words: [
+    { h: "וַיֹּאמֶר", en: "And he said", n: "", audio: "vayomer" },
+    { h: "אֱלֹהִים", en: "God", n: "", audio: "w-elohim" },
+    { h: "נַעֲשֶׂה", en: "Let us make", n: "נ at the front means “we”", audio: "naaseh" },
+    { h: "אָדָם", en: "man", n: "Humankind", audio: "adam" },
+    { h: "בְּצַלְמֵנוּ", en: "in our image", n: "בְּ (in) + צֶלֶם + ־נוּ (our)", audio: "betsalmenu" },
+    { h: "כִּדְמוּתֵנוּ", en: "after our likeness", n: "כְּ (like) + דְּמוּת + ־נוּ", audio: "kidmutenu" },
+    { h: "וְיִרְדּוּ", en: "and let them rule", n: "", audio: "veyirdu" },
+    { h: "בִדְגַת", en: "over the fish of", n: "בְּ + דָּגָה (fish)", audio: "w-vidgat" },
+    { h: "הַיָּם", en: "the sea", n: "", audio: "w-hayam" },
+    { h: "וּבְעוֹף", en: "and over the birds of", n: "", audio: "w-uveof" },
+    { h: "הַשָּׁמַיִם", en: "the heavens", n: "", audio: "w-hashamayim" },
+    { h: "וּבַבְּהֵמָה", en: "and over the livestock", n: "", audio: "w-uvabehemah" },
+    { h: "וּבְכָל־הָאָרֶץ", en: "and over all the earth", n: "", audio: "w-uvekhol-haarets" },
+    { h: "וּבְכָל־הָרֶמֶשׂ", en: "and over every creeping thing", n: "", audio: "w-uvekhol-haremes" },
+    { h: "הָרֹמֵשׂ", en: "that creeps", n: "Same root as רֶמֶשׂ", audio: "w-haromes" },
+    { h: "עַל־הָאָרֶץ", en: "on the earth", n: "", audio: "w-al-haarets" }
+  ]},
+  { id: "gen1-27", passage: "gen1-24-28", ref: "Genesis 1:27", audio: "gen1-27", en: "So God created man in his own image, in the image of God he created him; male and female he created them.", words: [
+    { h: "וַיִּבְרָא", en: "And he created", n: "", audio: "vayivra" },
+    { h: "אֱלֹהִים", en: "God", n: "", audio: "w-elohim" },
+    { h: "אֶת־הָאָדָם", en: "man", n: "", audio: "w-et-haadam" },
+    { h: "בְּצַלְמוֹ", en: "in his image", n: "בְּ + צֶלֶם + ־וֹ (his)", audio: "w-betsalmo" },
+    { h: "בְּצֶלֶם", en: "in the image of", n: "", audio: "w-betselem" },
+    { h: "אֱלֹהִים", en: "God", n: "", audio: "w-elohim" },
+    { h: "בָּרָא", en: "he created", n: "", audio: "w-bara" },
+    { h: "אֹתוֹ", en: "him", n: "", audio: "oto" },
+    { h: "זָכָר", en: "male", n: "", audio: "zachar" },
+    { h: "וּנְקֵבָה", en: "and female", n: "", audio: "w-unekevah" },
+    { h: "בָּרָא", en: "he created", n: "", audio: "w-bara" },
+    { h: "אֹתָם", en: "them", n: "", audio: "otam" }
+  ]},
+  { id: "gen1-28", passage: "gen1-24-28", ref: "Genesis 1:28", audio: "gen1-28", en: "And God blessed them. And God said to them, “Be fruitful and multiply and fill the earth and subdue it, and have dominion over the fish of the sea and over the birds of the heavens and over every living thing that moves on the earth.”", words: [
+    { h: "וַיְבָרֶךְ", en: "And he blessed", n: "", audio: "vayvarekh" },
+    { h: "אֹתָם", en: "them", n: "", audio: "otam" },
+    { h: "אֱלֹהִים", en: "God", n: "", audio: "w-elohim" },
+    { h: "וַיֹּאמֶר", en: "and he said", n: "", audio: "vayomer" },
+    { h: "לָהֶם", en: "to them", n: "", audio: "lahem" },
+    { h: "אֱלֹהִים", en: "God", n: "", audio: "w-elohim" },
+    { h: "פְּרוּ", en: "Be fruitful", n: "", audio: "peru" },
+    { h: "וּרְבוּ", en: "and multiply", n: "", audio: "urevu" },
+    { h: "וּמִלְאוּ", en: "and fill", n: "", audio: "umilu" },
+    { h: "אֶת־הָאָרֶץ", en: "the earth", n: "", audio: "w-et-haarets" },
+    { h: "וְכִבְשֻׁהָ", en: "and subdue it", n: "־הָ (it, her) points back to אֶרֶץ", audio: "vechivshuha" },
+    { h: "וּרְדוּ", en: "and rule", n: "", audio: "w-uredu" },
+    { h: "בִּדְגַת", en: "over the fish of", n: "", audio: "w-bidgat" },
+    { h: "הַיָּם", en: "the sea", n: "", audio: "w-hayam" },
+    { h: "וּבְעוֹף", en: "and over the birds of", n: "", audio: "w-uveof" },
+    { h: "הַשָּׁמַיִם", en: "the heavens", n: "", audio: "w-hashamayim" },
+    { h: "וּבְכָל־חַיָּה", en: "and over every living thing", n: "", audio: "w-uvekhol-chayah" },
+    { h: "הָרֹמֶשֶׂת", en: "that moves", n: "", audio: "w-haromeset" },
+    { h: "עַל־הָאָרֶץ", en: "on the earth", n: "", audio: "w-al-haarets" }
   ]}
 ];

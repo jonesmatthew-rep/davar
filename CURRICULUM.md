@@ -86,15 +86,15 @@ Pronunciation: modern Hebrew (ElevenLabs voice). English verse text follows the 
 | 39 | By the sea | — | Seven-line story with Unit 8 words |
 | 40 | Read it yourself | — | Genesis 1:20–23 with tap-to-gloss, then a unit quiz |
 
-## Unit 9 — Humankind, Genesis 1:24–28 (Lessons 41–45) — planned
+## Unit 9 — Humankind, Genesis 1:24–28 (Lessons 41–45) — built
 
 | # | Title | New words | New grammar |
 |---|-------|-----------|-------------|
-| 41 | Animals of the land | בְּהֵמָה livestock, רֶמֶשׂ creeping things, חַיַּת הָאָרֶץ beasts, אֲדָמָה ground, תּוֹצֵא let bring out | Construct review |
-| 42 | In our image | אָדָם humankind, צֶלֶם image, דְּמוּת likeness, נַעֲשֶׂה let us make | Suffixes ־נוּ, ־וֹ |
-| 43 | Male and female | זָכָר male, נְקֵבָה female, אֹתוֹ him, לָהֶם to them, רְדוּ rule, כִּבְשֻׁהָ subdue it | Object pronouns |
-| 44 | Genesis 1:24–26 | — | Three verses |
-| 45 | Genesis 1:27–28 | — | Two verses, then a unit quiz |
+| 41 | Animals of the land | בְּהֵמָה livestock, רֶמֶשׂ creeping things, חַיַּת הָאָרֶץ beasts, אֲדָמָה ground, תּוֹצֵא let bring out, לְמִינָהּ after its kind | Construct review; verses 24–25 |
+| 42 | In our image | אָדָם humankind, צֶלֶם image, דְּמוּת likeness, נַעֲשֶׂה let us make, בְּצַלְמֵנוּ in our image, כִּדְמוּתֵנוּ after our likeness, וְיִרְדּוּ and let them rule | Suffix ־נוּ "our"; verse 26 |
+| 43 | Male and female | זָכָר male, נְקֵבָה female, אֹתוֹ him, לָהֶם to them, רְדוּ rule, וְכִבְשֻׁהָ and subdue it | Object pronouns; verses 27–28 |
+| 44 | In the field | — | Seven-line story with Unit 9 words |
+| 45 | Read it yourself | — | Genesis 1:24–28 with tap-to-gloss, then a unit quiz |
 
 ## Unit 10 — Very good, and rest, Genesis 1:29–2:3 (Lessons 46–50) — planned
 
