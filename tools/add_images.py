@@ -43,6 +43,13 @@ ALIAS = {
     "oto": "s3-ish-raah", "lahem": "s3-hu-amar-lo", "redu": "limshol", "vechivshuha": "adamah",
     "s9-ish-amar-lahem": "s3-hu-amar-lo", "s9-av-raah-oto": "s3-ish-raah", "gen1-28": "gen1-26",
     "st9-2": "behemah", "st9-3": "ishah", "st9-4": "akhal", "st9-6": "tselem", "st9-7": "s4-vayar-ki-tov",
+    "hinneh": "gen1-29", "natati": "gen1-29", "lakhem": "gen1-29", "yerek": "deshe", "zorea": "zera", "yihyeh": "okhlah",
+    "s10-hinneh-lechem": "lechem", "s10-natati-lakhem-lechem": "st10-2", "s10-hapri-leokhlah": "peri",
+    "meod": "gen1-31", "shishi": "gen1-31", "vehinneh": "gen1-31", "romes": "remes", "s10-tov-meod": "s4-vayar-ki-tov",
+    "s10-habayit-gadol-meod": "bayit", "s10-yom-hashishi": "gen1-31",
+    "vaykhulu": "gen2-1", "tsava": "gen2-1", "shevii": "gen2-2", "vayishbot": "shavat", "vaykadesh": "gen2-3",
+    "s10-ish-asah-melakhah": "melakhah", "s10-bayom-hashevii-shavat": "shavat",
+    "st10-1": "melakhah", "st10-3": "akhal", "st10-4": "lechem", "st10-5": "shavat", "st10-6": "bayit", "st10-7": "gen2-3",
 }
 
 src = sys.argv[1]

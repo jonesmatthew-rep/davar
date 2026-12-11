@@ -96,12 +96,12 @@ Pronunciation: modern Hebrew (ElevenLabs voice). English verse text follows the 
 | 44 | In the field | — | Seven-line story with Unit 9 words |
 | 45 | Read it yourself | — | Genesis 1:24–28 with tap-to-gloss, then a unit quiz |
 
-## Unit 10 — Very good, and rest, Genesis 1:29–2:3 (Lessons 46–50) — planned
+## Unit 10 — Very good, and rest, Genesis 1:29–2:3 (Lessons 46–50) — built
 
 | # | Title | New words | New grammar |
 |---|-------|-----------|-------------|
-| 46 | Food to eat | הִנֵּה behold, נָתַתִּי I have given, לָכֶם to you, אָכְלָה food, יֶרֶק green | "I did it" form (־תִּי) |
-| 47 | Very good | מְאֹד very, שִׁשִּׁי sixth | Genesis 1:29–31 |
-| 48 | The seventh day | וַיְכֻלּוּ were finished, צָבָא host, שְׁבִיעִי seventh, מְלָאכָה work, וַיִּשְׁבֹּת he rested, וַיְקַדֵּשׁ he made holy | שַׁבָּת |
-| 49 | Genesis 2:1–3 | — | Three verses |
-| 50 | Read the creation week | — | Genesis 1:1–2:3, one day at a time, and a quiz across all units |
+| 46 | Food to eat | הִנֵּה behold, נָתַתִּי I have given, לָכֶם to you, אָכְלָה food, יֶרֶק green plants, זֹרֵעַ yielding seed, יִהְיֶה it will be | "I did it" ending ־תִּי; verse 29 |
+| 47 | Very good | מְאֹד very, שִׁשִּׁי sixth, וְהִנֵּה and behold, רוֹמֵשׂ creeping | מְאֹד after the word it strengthens; verses 30–31 |
+| 48 | The seventh day | וַיְכֻלּוּ were finished, צָבָא host, שְׁבִיעִי seventh, מְלָאכָה work, וַיִּשְׁבֹּת and he rested, שָׁבַת he rested, וַיְקַדֵּשׁ and he made holy | שָׁבַת and שַׁבָּת; Genesis 2:1–3 |
+| 49 | A week of work and rest | — | Seven-line story with Unit 10 words |
+| 50 | Read it yourself | — | Genesis 1:29–2:3 with tap-to-gloss, then a unit quiz. The Read tab now holds the whole week, Genesis 1:1–2:3, one passage per tab. |

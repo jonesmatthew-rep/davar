@@ -580,6 +580,75 @@ window.DAVAR_LESSONS = [
     tip: "Genesis 1:24–28 tells how God made the animals and then people, in his image. Read each verse on your own first. Tap a word if you get stuck, then check yourself with Show meaning.",
     reading: "gen1-24-28",
     items: []
+  },
+  {
+    id: 46, unit: 10, title: "Food to eat", heb: "הִנֵּה נָתַתִּי לָכֶם",
+    tip: "God speaks to the people he made: הִנֵּה “look!” נָתַתִּי “I have given.” The ending ־תִּי means “I”: נָתַתִּי is “I gave,” where וַיִּתֵּן was “and he gave.” לָכֶם means “to you” (more than one person).",
+    items: [
+      { id: "hinneh", img: "img/gen1-29.webp", h: "הִנֵּה", t: "hinneh", en: "behold, look", pic: "👀", audio: "hinneh" },
+      { id: "natati", img: "img/gen1-29.webp", h: "נָתַתִּי", t: "natati", en: "I have given", pic: "🤲", audio: "natati" },
+      { id: "lakhem", img: "img/gen1-29.webp", h: "לָכֶם", t: "lakhem", en: "to you (plural)", pic: "👉👥", audio: "lakhem" },
+      { id: "okhlah", img: "img/okhlah.webp", h: "אָכְלָה", t: "okhlah", en: "food", pic: "🍎🍞", audio: "okhlah" },
+      { id: "yerek", img: "img/deshe.webp", h: "יֶרֶק", t: "yerek", en: "green plants, greenery", pic: "🥬", audio: "yerek" },
+      { id: "zorea", img: "img/zera.webp", h: "זֹרֵעַ", t: "zorea", en: "yielding seed", pic: "🌱", audio: "zorea", quiz: false },
+      { id: "yihyeh", img: "img/okhlah.webp", h: "יִהְיֶה", t: "yihyeh", en: "it will be", pic: "➡️", audio: "yihyeh", quiz: false },
+      { id: "s10-hinneh-lechem", img: "img/lechem.webp", kind: "sentence", h: "הִנֵּה לֶחֶם", t: "hinneh lechem", en: "Look, here is bread.", pic: "👀🍞", audio: "s10-hinneh-lechem" },
+      { id: "s10-natati-lakhem-lechem", img: "img/st10-2.webp", kind: "sentence", h: "נָתַתִּי לָכֶם לֶחֶם", t: "natati lakhem lechem", en: "I have given you bread.", pic: "🤲🍞", audio: "s10-natati-lakhem-lechem" },
+      { id: "s10-hapri-leokhlah", img: "img/peri.webp", kind: "sentence", h: "הַפְּרִי לְאָכְלָה", t: "hapri le'okhlah", en: "The fruit is for food.", pic: "🍎", audio: "s10-hapri-leokhlah" },
+      { id: "gen1-29", img: "img/gen1-29.webp", kind: "sentence", h: "וַיֹּאמֶר אֱלֹהִים הִנֵּה נָתַתִּי לָכֶם אֶת־כָּל־עֵשֶׂב זֹרֵעַ זֶרַע אֲשֶׁר עַל־פְּנֵי כָל־הָאָרֶץ וְאֶת־כָּל־הָעֵץ אֲשֶׁר־בּוֹ פְרִי־עֵץ זֹרֵעַ זָרַע לָכֶם יִהְיֶה לְאָכְלָה", t: "vayomer elohim: hinneh natati lakhem et-kol-esev zorea zera asher al-penei khol-ha'arets, ve'et-kol-ha'ets asher-bo feri-ets zorea zara, lakhem yihyeh le'okhlah", en: "And God said, “Behold, I have given you every plant yielding seed that is on the face of all the earth, and every tree with seed in its fruit. You shall have them for food. (Genesis 1:29)", pic: "🧑‍🤝‍🧑🌾🍎", audio: "gen1-29" }
+    ]
+  },
+  {
+    id: 47, unit: 10, title: "Very good", heb: "טוֹב מְאֹד",
+    tip: "Every day God saw that it was טוֹב “good.” On the sixth day, when he looked at everything he had made, it was טוֹב מְאֹד “very good.” מְאֹד comes after the word it makes stronger.",
+    items: [
+      { id: "meod", img: "img/gen1-31.webp", h: "מְאֹד", t: "me'od", en: "very", pic: "‼️", audio: "meod" },
+      { id: "shishi", img: "img/gen1-31.webp", h: "שִׁשִּׁי", t: "shishi", en: "sixth", pic: "6️⃣", audio: "shishi" },
+      { id: "vehinneh", img: "img/gen1-31.webp", h: "וְהִנֵּה", t: "vehinneh", en: "and behold", pic: "👀", audio: "vehinneh", quiz: false },
+      { id: "romes", img: "img/remes.webp", h: "רוֹמֵשׂ", t: "romes", en: "creeping, moving", pic: "🦎", audio: "romes", quiz: false },
+      { id: "s10-tov-meod", img: "img/s4-vayar-ki-tov.webp", kind: "sentence", h: "טוֹב מְאֹד", t: "tov me'od", en: "Very good.", pic: "👍👍", audio: "s10-tov-meod" },
+      { id: "s10-habayit-gadol-meod", img: "img/bayit.webp", kind: "sentence", h: "הַבַּיִת גָּדוֹל מְאֹד", t: "habayit gadol me'od", en: "The house is very big.", pic: "🏠⬆️", audio: "s10-habayit-gadol-meod" },
+      { id: "s10-yom-hashishi", img: "img/gen1-31.webp", kind: "sentence", h: "יוֹם הַשִּׁשִּׁי", t: "yom hashishi", en: "the sixth day", pic: "6️⃣☀️", audio: "s10-yom-hashishi" },
+      { id: "gen1-30", img: "img/gen1-30.webp", kind: "sentence", h: "וּלְכָל־חַיַּת הָאָרֶץ וּלְכָל־עוֹף הַשָּׁמַיִם וּלְכֹל רוֹמֵשׂ עַל־הָאָרֶץ אֲשֶׁר־בּוֹ נֶפֶשׁ חַיָּה אֶת־כָּל־יֶרֶק עֵשֶׂב לְאָכְלָה וַיְהִי־כֵן", t: "ulekhol-chayat ha'arets ulekhol-of hashamayim ulekhol romes al-ha'arets asher-bo nefesh chayah, et-kol-yerek esev le'okhlah. vayhi-khen", en: "And to every beast of the earth and to every bird of the heavens and to everything that creeps on the earth, everything that has the breath of life, I have given every green plant for food.” And it was so. (Genesis 1:30)", pic: "🦁🐦🌿", audio: "gen1-30" },
+      { id: "gen1-31", img: "img/gen1-31.webp", kind: "sentence", h: "וַיַּרְא אֱלֹהִים אֶת־כָּל־אֲשֶׁר עָשָׂה וְהִנֵּה־טוֹב מְאֹד וַיְהִי־עֶרֶב וַיְהִי־בֹקֶר יוֹם הַשִּׁשִּׁי", t: "vayar elohim et-kol-asher asah, vehinneh-tov me'od. vayhi-erev vayhi-voker yom hashishi", en: "And God saw everything that he had made, and behold, it was very good. And there was evening and there was morning, the sixth day. (Genesis 1:31)", pic: "🌍✨👍", audio: "gen1-31" }
+    ]
+  },
+  {
+    id: 48, unit: 10, title: "The seventh day", heb: "יוֹם הַשְּׁבִיעִי",
+    tip: "Chapter 2 begins. The heavens and the earth are finished, and on the seventh day God rests. שָׁבַת “he rested” is the root of שַׁבָּת, the Sabbath. וַיְקַדֵּשׁ means “and he made holy,” set apart as special.",
+    items: [
+      { id: "vaykhulu", img: "img/gen2-1.webp", h: "וַיְכֻלּוּ", t: "vaykhulu", en: "and they were finished", pic: "✅", audio: "vaykhulu" },
+      { id: "tsava", img: "img/gen2-1.webp", h: "צָבָא", t: "tsava", en: "host, army (everything in them)", pic: "✨✨✨", audio: "tsava" },
+      { id: "shevii", img: "img/gen2-2.webp", h: "שְׁבִיעִי", t: "shevi'i", en: "seventh", pic: "7️⃣", audio: "shevii" },
+      { id: "melakhah", img: "img/melakhah.webp", h: "מְלָאכָה", t: "melakhah", en: "work", pic: "🔨", audio: "melakhah" },
+      { id: "vayishbot", img: "img/shavat.webp", h: "וַיִּשְׁבֹּת", t: "vayishbot", en: "and he rested", pic: "😌", audio: "vayishbot" },
+      { id: "shavat", img: "img/shavat.webp", h: "שָׁבַת", t: "shavat", en: "he rested", pic: "😌", audio: "shavat" },
+      { id: "vaykadesh", img: "img/gen2-3.webp", h: "וַיְקַדֵּשׁ", t: "vaykadesh", en: "and he made holy", pic: "✨", audio: "vaykadesh" },
+      { id: "s10-ish-asah-melakhah", img: "img/melakhah.webp", kind: "sentence", h: "הָאִישׁ עָשָׂה מְלָאכָה", t: "ha'ish asah melakhah", en: "The man did work.", pic: "🧔🔨", audio: "s10-ish-asah-melakhah" },
+      { id: "s10-bayom-hashevii-shavat", img: "img/shavat.webp", kind: "sentence", h: "בַּיּוֹם הַשְּׁבִיעִי הוּא שָׁבַת", t: "bayom hashevi'i hu shavat", en: "On the seventh day he rested.", pic: "7️⃣😌", audio: "s10-bayom-hashevii-shavat" },
+      { id: "gen2-1", img: "img/gen2-1.webp", kind: "sentence", h: "וַיְכֻלּוּ הַשָּׁמַיִם וְהָאָרֶץ וְכָל־צְבָאָם", t: "vaykhulu hashamayim veha'arets vekhol-tseva'am", en: "Thus the heavens and the earth were finished, and all the host of them. (Genesis 2:1)", pic: "🌌🌍✅", audio: "gen2-1" },
+      { id: "gen2-2", img: "img/gen2-2.webp", kind: "sentence", h: "וַיְכַל אֱלֹהִים בַּיּוֹם הַשְּׁבִיעִי מְלַאכְתּוֹ אֲשֶׁר עָשָׂה וַיִּשְׁבֹּת בַּיּוֹם הַשְּׁבִיעִי מִכָּל־מְלַאכְתּוֹ אֲשֶׁר עָשָׂה", t: "vaykhal elohim bayom hashevi'i melakhto asher asah, vayishbot bayom hashevi'i mikol-melakhto asher asah", en: "And on the seventh day God finished his work that he had done, and he rested on the seventh day from all his work that he had done. (Genesis 2:2)", pic: "7️⃣😌", audio: "gen2-2" },
+      { id: "gen2-3", img: "img/gen2-3.webp", kind: "sentence", h: "וַיְבָרֶךְ אֱלֹהִים אֶת־יוֹם הַשְּׁבִיעִי וַיְקַדֵּשׁ אֹתוֹ כִּי בוֹ שָׁבַת מִכָּל־מְלַאכְתּוֹ אֲשֶׁר־בָּרָא אֱלֹהִים לַעֲשׂוֹת", t: "vayvarekh elohim et-yom hashevi'i vaykadesh oto, ki vo shavat mikol-melakhto asher-bara elohim la'asot", en: "So God blessed the seventh day and made it holy, because on it God rested from all his work that he had done in creation. (Genesis 2:3)", pic: "🙌7️⃣✨", audio: "gen2-3" }
+    ]
+  },
+  {
+    id: 49, unit: 10, title: "A week of work and rest", heb: "מְלָאכָה וְשַׁבָּת",
+    tip: "A short story using only words you know. Read each line and see if you understand it before you look at the English.",
+    items: [
+      { id: "st10-1", img: "img/melakhah.webp", kind: "sentence", h: "בַּבֹּקֶר הָאִישׁ עָשָׂה מְלָאכָה", t: "baboker ha'ish asah melakhah", en: "In the morning the man did work.", pic: "🌅🧔🔨", audio: "st10-1" },
+      { id: "st10-2", img: "img/st10-2.webp", kind: "sentence", h: "הָאָב אָמַר לַיְלָדִים: הִנֵּה לֶחֶם", t: "ha'av amar layeladim: hinneh lechem", en: "The father said to the children, “Look, here is bread.”", pic: "👨🍞👦👧", audio: "st10-2" },
+      { id: "st10-3", img: "img/akhal.webp", kind: "sentence", h: "הַיֶּלֶד אָכַל פְּרִי", t: "hayeled akhal peri", en: "The boy ate fruit.", pic: "👦🍎", audio: "st10-3" },
+      { id: "st10-4", img: "img/lechem.webp", kind: "sentence", h: "הַלֶּחֶם טוֹב מְאֹד", t: "halechem tov me'od", en: "The bread is very good.", pic: "🍞👍", audio: "st10-4" },
+      { id: "st10-5", img: "img/shavat.webp", kind: "sentence", h: "בַּיּוֹם הַשְּׁבִיעִי הָאִישׁ לֹא עָשָׂה מְלָאכָה", t: "bayom hashevi'i ha'ish lo asah melakhah", en: "On the seventh day the man did not do work.", pic: "7️⃣🧔🚫🔨", audio: "st10-5" },
+      { id: "st10-6", img: "img/bayit.webp", kind: "sentence", h: "הוּא יָשַׁב בַּבַּיִת", t: "hu yashav babayit", en: "He sat in the house.", pic: "🧔🏠", audio: "st10-6" },
+      { id: "st10-7", img: "img/gen2-3.webp", kind: "sentence", h: "כִּי בוֹ שָׁבַת אֱלֹהִים", t: "ki vo shavat elohim", en: "Because on it God rested.", pic: "✨😌", audio: "st10-7" }
+    ]
+  },
+  {
+    id: 50, unit: 10, title: "Read it yourself", heb: "טוֹב מְאֹד",
+    tip: "Genesis 1:29–2:3 finishes the story of creation: food for every living thing, a world that is very good, and the seventh day of rest. Read each verse on your own first. Tap a word if you get stuck, then check yourself with Show meaning.",
+    reading: "gen1-29-2-3",
+    items: []
   }
 ];
 
@@ -592,7 +661,8 @@ window.DAVAR_UNITS = [
   { id: 6, title: "Plants" },
   { id: 7, title: "Lights" },
   { id: 8, title: "Living creatures" },
-  { id: 9, title: "Humankind" }
+  { id: 9, title: "Humankind" },
+  { id: 10, title: "Very good, and rest" }
 ];
 
 window.DAVAR_LETTERS = [
@@ -608,7 +678,7 @@ window.DAVAR_LETTERS = [
 // Each reading lesson (reading: "<passage id>") walks one passage; the Read tab lists every passage
 // whose lesson the learner has reached. "reads" is what the whole course reaches, used in the welcome,
 // About, and course-complete text: update it when a unit adds verses.
-window.DAVAR_COURSE = { reads: "Genesis 1:1–28" };
+window.DAVAR_COURSE = { reads: "Genesis 1:1–2:3" };
 window.DAVAR_PASSAGES = [
   { id: "gen1-1-5", ref: "Genesis 1:1–5", title: "Verses 1–5", lesson: 20, heb: "בְּרֵאשִׁית בָּרָא אֱלֹהִים",
     done: "You just read the first five verses of the Bible in Hebrew. Come back to them in the Read tab any time." },
@@ -621,7 +691,9 @@ window.DAVAR_PASSAGES = [
   { id: "gen1-20-23", ref: "Genesis 1:20–23", title: "Verses 20–23", lesson: 40, heb: "נֶפֶשׁ חַיָּה",
     done: "You just read the fifth day of creation in Hebrew. Come back to it in the Read tab any time." },
   { id: "gen1-24-28", ref: "Genesis 1:24–28", title: "Verses 24–28", lesson: 45, heb: "בְּצֶלֶם אֱלֹהִים",
-    done: "You just read how God made people in his image, in Hebrew. Come back to it in the Read tab any time." }
+    done: "You just read how God made people in his image, in Hebrew. Come back to it in the Read tab any time." },
+  { id: "gen1-29-2-3", ref: "Genesis 1:29–2:3", title: "1:29–2:3", lesson: 50, heb: "טוֹב מְאֹד",
+    done: "You just read the end of the creation story, Genesis 1:1 to 2:3, in Hebrew. Every day of the week is waiting for you in the Read tab." }
 ];
 
 window.DAVAR_READINGS = [
@@ -998,5 +1070,90 @@ window.DAVAR_READINGS = [
     { h: "וּבְכָל־חַיָּה", en: "and over every living thing", n: "", audio: "w-uvekhol-chayah" },
     { h: "הָרֹמֶשֶׂת", en: "that moves", n: "", audio: "w-haromeset" },
     { h: "עַל־הָאָרֶץ", en: "on the earth", n: "", audio: "w-al-haarets" }
+  ]},
+  { id: "gen1-29", passage: "gen1-29-2-3", ref: "Genesis 1:29", audio: "gen1-29", en: "And God said, “Behold, I have given you every plant yielding seed that is on the face of all the earth, and every tree with seed in its fruit. You shall have them for food.", words: [
+    { h: "וַיֹּאמֶר", en: "And he said", n: "", audio: "vayomer" },
+    { h: "אֱלֹהִים", en: "God", n: "", audio: "w-elohim" },
+    { h: "הִנֵּה", en: "behold", n: "", audio: "hinneh" },
+    { h: "נָתַתִּי", en: "I have given", n: "־תִּי = I", audio: "natati" },
+    { h: "לָכֶם", en: "to you", n: "לְ + ־כֶם (you, plural)", audio: "lakhem" },
+    { h: "אֶת־כָּל־עֵשֶׂב", en: "every plant", n: "", audio: "w-et-kol-esev" },
+    { h: "זֹרֵעַ", en: "yielding", n: "", audio: "zorea" },
+    { h: "זֶרַע", en: "seed", n: "", audio: "zera" },
+    { h: "אֲשֶׁר", en: "that", n: "", audio: "asher" },
+    { h: "עַל־פְּנֵי", en: "on the face of", n: "", audio: "w-al-penei" },
+    { h: "כָל־הָאָרֶץ", en: "all the earth", n: "", audio: "w-khol-haarets" },
+    { h: "וְאֶת־כָּל־הָעֵץ", en: "and every tree", n: "", audio: "w-veet-kol-haets" },
+    { h: "אֲשֶׁר־בּוֹ", en: "that has in it", n: "", audio: "w-asher-bo" },
+    { h: "פְרִי־עֵץ", en: "tree fruit", n: "", audio: "w-feri-ets" },
+    { h: "זֹרֵעַ", en: "yielding", n: "", audio: "zorea" },
+    { h: "זָרַע", en: "seed", n: "זֶרַע at a pause in the verse", audio: "w-zara" },
+    { h: "לָכֶם", en: "to you", n: "", audio: "lakhem" },
+    { h: "יִהְיֶה", en: "it will be", n: "", audio: "yihyeh" },
+    { h: "לְאָכְלָה", en: "for food", n: "לְ + אָכְלָה", audio: "w-leokhlah" }
+  ]},
+  { id: "gen1-30", passage: "gen1-29-2-3", ref: "Genesis 1:30", audio: "gen1-30", en: "And to every beast of the earth and to every bird of the heavens and to everything that creeps on the earth, everything that has the breath of life, I have given every green plant for food.” And it was so.", words: [
+    { h: "וּלְכָל־חַיַּת", en: "and to every beast of", n: "", audio: "w-ulekhol-chayat" },
+    { h: "הָאָרֶץ", en: "the earth", n: "", audio: "w-haarets" },
+    { h: "וּלְכָל־עוֹף", en: "and to every bird of", n: "", audio: "w-ulekhol-of" },
+    { h: "הַשָּׁמַיִם", en: "the heavens", n: "", audio: "w-hashamayim" },
+    { h: "וּלְכֹל", en: "and to everything", n: "", audio: "w-ulekhol" },
+    { h: "רוֹמֵשׂ", en: "that creeps", n: "", audio: "romes" },
+    { h: "עַל־הָאָרֶץ", en: "on the earth", n: "", audio: "w-al-haarets" },
+    { h: "אֲשֶׁר־בּוֹ", en: "that has in it", n: "", audio: "w-asher-bo" },
+    { h: "נֶפֶשׁ", en: "a soul", n: "", audio: "nefesh" },
+    { h: "חַיָּה", en: "living", n: "", audio: "chayah" },
+    { h: "אֶת־כָּל־יֶרֶק", en: "every green", n: "", audio: "w-et-kol-yerek" },
+    { h: "עֵשֶׂב", en: "plant", n: "", audio: "esev" },
+    { h: "לְאָכְלָה", en: "for food", n: "", audio: "w-leokhlah" },
+    { h: "וַיְהִי־כֵן", en: "and it was so", n: "", audio: "s5-vayehi-khen" }
+  ]},
+  { id: "gen1-31", passage: "gen1-29-2-3", ref: "Genesis 1:31", audio: "gen1-31", en: "And God saw everything that he had made, and behold, it was very good. And there was evening and there was morning, the sixth day.", words: [
+    { h: "וַיַּרְא", en: "And he saw", n: "", audio: "vayar" },
+    { h: "אֱלֹהִים", en: "God", n: "", audio: "w-elohim" },
+    { h: "אֶת־כָּל־אֲשֶׁר", en: "everything that", n: "", audio: "w-et-kol-asher" },
+    { h: "עָשָׂה", en: "he had made", n: "", audio: "asah" },
+    { h: "וְהִנֵּה־טוֹב", en: "and behold, good", n: "", audio: "w-vehinneh-tov" },
+    { h: "מְאֹד", en: "very", n: "", audio: "meod" },
+    { h: "וַיְהִי־עֶרֶב", en: "And there was evening", n: "", audio: "w-vayehi-erev" },
+    { h: "וַיְהִי־בֹקֶר", en: "and there was morning", n: "", audio: "w-vayehi-voker" },
+    { h: "יוֹם", en: "day", n: "", audio: "yom" },
+    { h: "הַשִּׁשִּׁי", en: "the sixth", n: "", audio: "w-hashishi" }
+  ]},
+  { id: "gen2-1", passage: "gen1-29-2-3", ref: "Genesis 2:1", audio: "gen2-1", en: "Thus the heavens and the earth were finished, and all the host of them.", words: [
+    { h: "וַיְכֻלּוּ", en: "And were finished", n: "", audio: "vaykhulu" },
+    { h: "הַשָּׁמַיִם", en: "the heavens", n: "", audio: "w-hashamayim" },
+    { h: "וְהָאָרֶץ", en: "and the earth", n: "", audio: "w-vehaarets" },
+    { h: "וְכָל־צְבָאָם", en: "and all their host", n: "צָבָא + ־ָם (their)", audio: "w-vekhol-tsevaam" }
+  ]},
+  { id: "gen2-2", passage: "gen1-29-2-3", ref: "Genesis 2:2", audio: "gen2-2", en: "And on the seventh day God finished his work that he had done, and he rested on the seventh day from all his work that he had done.", words: [
+    { h: "וַיְכַל", en: "And finished", n: "", audio: "w-vaykhal" },
+    { h: "אֱלֹהִים", en: "God", n: "", audio: "w-elohim" },
+    { h: "בַּיּוֹם", en: "on the day", n: "", audio: "w-bayom" },
+    { h: "הַשְּׁבִיעִי", en: "the seventh", n: "", audio: "w-hashevii" },
+    { h: "מְלַאכְתּוֹ", en: "his work", n: "מְלָאכָה + ־וֹ (his)", audio: "w-melakhto" },
+    { h: "אֲשֶׁר", en: "that", n: "", audio: "asher" },
+    { h: "עָשָׂה", en: "he had done", n: "", audio: "asah" },
+    { h: "וַיִּשְׁבֹּת", en: "and he rested", n: "", audio: "vayishbot" },
+    { h: "בַּיּוֹם", en: "on the day", n: "", audio: "w-bayom" },
+    { h: "הַשְּׁבִיעִי", en: "the seventh", n: "", audio: "w-hashevii" },
+    { h: "מִכָּל־מְלַאכְתּוֹ", en: "from all his work", n: "מִן (from) + כָּל", audio: "w-mikol-melakhto" },
+    { h: "אֲשֶׁר", en: "that", n: "", audio: "asher" },
+    { h: "עָשָׂה", en: "he had done", n: "", audio: "asah" }
+  ]},
+  { id: "gen2-3", passage: "gen1-29-2-3", ref: "Genesis 2:3", audio: "gen2-3", en: "So God blessed the seventh day and made it holy, because on it God rested from all his work that he had done in creation.", words: [
+    { h: "וַיְבָרֶךְ", en: "And he blessed", n: "", audio: "vayvarekh" },
+    { h: "אֱלֹהִים", en: "God", n: "", audio: "w-elohim" },
+    { h: "אֶת־יוֹם", en: "the day", n: "", audio: "w-et-yom" },
+    { h: "הַשְּׁבִיעִי", en: "the seventh", n: "", audio: "w-hashevii" },
+    { h: "וַיְקַדֵּשׁ", en: "and he made holy", n: "", audio: "vaykadesh" },
+    { h: "אֹתוֹ", en: "it", n: "", audio: "oto" },
+    { h: "כִּי", en: "because", n: "", audio: "ki" },
+    { h: "בוֹ", en: "on it", n: "בּוֹ, said “vo” after a vowel", audio: "w-vo" },
+    { h: "שָׁבַת", en: "he rested", n: "", audio: "shavat" },
+    { h: "מִכָּל־מְלַאכְתּוֹ", en: "from all his work", n: "", audio: "w-mikol-melakhto" },
+    { h: "אֲשֶׁר־בָּרָא", en: "that ... created", n: "", audio: "w-asher-bara" },
+    { h: "אֱלֹהִים", en: "God", n: "", audio: "w-elohim" },
+    { h: "לַעֲשׂוֹת", en: "to make", n: "לְ + עָשָׂה (to make)", audio: "w-laasot" }
   ]}
 ];
