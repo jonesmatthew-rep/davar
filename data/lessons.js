@@ -327,6 +327,66 @@ window.DAVAR_LESSONS = [
     tip: "Genesis 1:6–10 uses only words you know now. Read each verse on your own first. Tap a word if you get stuck, then check yourself with Show meaning.",
     reading: "gen1-6-10",
     items: []
+  },
+  {
+    id: 26, unit: 6, title: "Seed and fruit", heb: "זֶרַע וּפְרִי",
+    tip: "Genesis names the plants God made: grass, seed-bearing plants, and fruit trees. עֵץ פְּרִי, “a tree of fruit,” is a fruit tree.",
+    items: [
+      { id: "deshe", img: "img/deshe.webp", h: "דֶּשֶׁא", t: "deshe", en: "grass, green plants", pic: "🌱", audio: "deshe" },
+      { id: "esev", img: "img/esev.webp", h: "עֵשֶׂב", t: "esev", en: "plant", pic: "🌿", audio: "esev" },
+      { id: "zera", img: "img/zera.webp", h: "זֶרַע", t: "zera", en: "seed", pic: "🌰", audio: "zera" },
+      { id: "peri", img: "img/peri.webp", h: "פְּרִי", t: "peri", en: "fruit", pic: "🍎", audio: "peri" },
+      { id: "ets-peri", img: "img/ets-peri.webp", h: "עֵץ פְּרִי", t: "ets peri", en: "fruit tree", pic: "🌳🍎", audio: "ets-peri" },
+      { id: "s6-yeled-akhal-peri", img: "img/peri.webp", kind: "sentence", h: "הַיֶּלֶד אָכַל פְּרִי", t: "hayeled akhal peri", en: "The boy ate fruit.", pic: "👦🍎", audio: "s6-yeled-akhal-peri" },
+      { id: "s6-zera-baarets", img: "img/zera.webp", kind: "sentence", h: "הַזֶּרַע בָּאָרֶץ", t: "hazera ba'arets", en: "The seed is in the ground.", pic: "🌰🌍", audio: "s6-zera-baarets" },
+      { id: "s6-hadeshe-tov", img: "img/deshe.webp", kind: "sentence", h: "הַדֶּשֶׁא טוֹב", t: "hadeshe tov", en: "The grass is good.", pic: "🌱👍", audio: "s6-hadeshe-tov" }
+    ]
+  },
+  {
+    id: 27, unit: 6, title: "After its kind", heb: "לְמִינוֹ",
+    tip: "Add ־וֹ to the end of a word and it means “his” or “its”: זֶרַע “seed,” זַרְעוֹ “its seed.” בְּ “in” + ־וֹ is בּוֹ “in it.” עֹשֶׂה is the “doing” form of עָשָׂה: “making.”",
+    items: [
+      { id: "min", img: "img/min.webp", h: "מִין", t: "min", en: "kind, type", pic: "🌷🌷🌷", audio: "min" },
+      { id: "lemino", img: "img/min.webp", h: "לְמִינוֹ", t: "lemino", en: "after its kind", pic: "🌷🌷", audio: "lemino" },
+      { id: "zaro", img: "img/zera.webp", h: "זַרְעוֹ", t: "zar'o", en: "its seed", pic: "🌰", audio: "zaro" },
+      { id: "bo", img: "img/peri.webp", h: "בּוֹ", t: "bo", en: "in it", pic: "⬇️", audio: "bo", quiz: false },
+      { id: "oseh", img: "img/asah.webp", h: "עֹשֶׂה", t: "oseh", en: "making, doing", pic: "🛠️", audio: "oseh" },
+      { id: "s6-ets-oseh-peri", img: "img/ets-peri.webp", kind: "sentence", h: "עֵץ עֹשֶׂה פְּרִי", t: "ets oseh peri", en: "A tree making fruit.", pic: "🌳🍎", audio: "s6-ets-oseh-peri" },
+      { id: "s6-zaro-bo", img: "img/zera.webp", kind: "sentence", h: "זַרְעוֹ בּוֹ", t: "zar'o bo", en: "Its seed is in it.", pic: "🍎🌰", audio: "s6-zaro-bo" },
+      { id: "s6-ish-oseh-lechem", img: "img/s3-ish-asah-lechem.webp", kind: "sentence", h: "הָאִישׁ עֹשֶׂה לֶחֶם", t: "haish oseh lechem", en: "The man is making bread.", pic: "🧔🍞", audio: "s6-ish-oseh-lechem" }
+    ]
+  },
+  {
+    id: 28, unit: 6, title: "Genesis 1:11–13", heb: "תַּדְשֵׁא הָאָרֶץ",
+    tip: "אֶרֶץ is feminine, so its verbs start with תּ: תַּדְשֵׁא “let it sprout,” וַתּוֹצֵא “and it brought out.” מַזְרִיעַ זֶרַע is “seeding seed,” plants that make seed.",
+    items: [
+      { id: "tadshe", img: "img/deshe.webp", h: "תַּדְשֵׁא", t: "tadshe", en: "let (it) sprout", pic: "🌱", audio: "tadshe", quiz: false },
+      { id: "mazria", img: "img/zera.webp", h: "מַזְרִיעַ", t: "mazria", en: "yielding seed", pic: "🌰", audio: "mazria" },
+      { id: "vatotse", img: "img/gen1-11.webp", h: "וַתּוֹצֵא", t: "vatotse", en: "and it brought out", pic: "🌱⬆️", audio: "vatotse" },
+      { id: "shelishi", img: "img/shelishi.webp", h: "שְׁלִישִׁי", t: "shelishi", en: "third", pic: "3️⃣", audio: "shelishi" },
+      { id: "gen1-11", img: "img/gen1-11.webp", kind: "sentence", h: "וַיֹּאמֶר אֱלֹהִים תַּדְשֵׁא הָאָרֶץ דֶּשֶׁא עֵשֶׂב מַזְרִיעַ זֶרַע עֵץ פְּרִי עֹשֶׂה פְּרִי לְמִינוֹ אֲשֶׁר זַרְעוֹ־בוֹ עַל־הָאָרֶץ וַיְהִי־כֵן", t: "vayomer elohim tadshe ha'arets deshe, esev mazria zera, ets peri oseh peri lemino asher zar'o-vo al-ha'arets. vayhi khen", en: "And God said, “Let the earth sprout vegetation, plants yielding seed, and fruit trees bearing fruit in which is their seed, each according to its kind, on the earth.” And it was so. (Genesis 1:11)", pic: "🌱🌳", audio: "gen1-11" },
+      { id: "gen1-12", img: "img/ets-peri.webp", kind: "sentence", h: "וַתּוֹצֵא הָאָרֶץ דֶּשֶׁא עֵשֶׂב מַזְרִיעַ זֶרַע לְמִינֵהוּ וְעֵץ עֹשֶׂה־פְּרִי אֲשֶׁר זַרְעוֹ־בוֹ לְמִינֵהוּ וַיַּרְא אֱלֹהִים כִּי־טוֹב", t: "vatotse ha'arets deshe, esev mazria zera lemineihu, ve'ets oseh-peri asher zar'o-vo lemineihu. vayar elohim ki-tov", en: "The earth brought forth vegetation, plants yielding seed according to their own kinds, and trees bearing fruit in which is their seed, each according to its kind. And God saw that it was good. (Genesis 1:12)", pic: "🌿🌳👍", audio: "gen1-12" },
+      { id: "gen1-13", img: "img/shelishi.webp", kind: "sentence", h: "וַיְהִי־עֶרֶב וַיְהִי־בֹקֶר יוֹם שְׁלִישִׁי", t: "vayhi erev, vayhi voker, yom shelishi", en: "And there was evening and there was morning, the third day. (Genesis 1:13)", pic: "🌇🌄3️⃣", audio: "gen1-13" }
+    ]
+  },
+  {
+    id: 29, unit: 6, title: "The fruit tree", heb: "עֵץ הַפְּרִי",
+    tip: "A short story using only words you know. Read each line and see if you understand it before you tap Show meaning.",
+    items: [
+      { id: "st6-1", img: "img/st6-1.webp", kind: "sentence", h: "בַּבֹּקֶר הָאִישׁ הָלַךְ אֶל הָעֵץ", t: "baboker haish halakh el haets", en: "In the morning the man walked to the tree.", pic: "🌄🧔🌳", audio: "st6-1" },
+      { id: "st6-2", img: "img/ets-peri.webp", kind: "sentence", h: "הָעֵץ עֹשֶׂה פְּרִי", t: "haets oseh peri", en: "The tree makes fruit.", pic: "🌳🍎", audio: "st6-2" },
+      { id: "st6-3", img: "img/peri.webp", kind: "sentence", h: "הַפְּרִי גָּדוֹל וְטוֹב", t: "haperi gadol vetov", en: "The fruit is big and good.", pic: "🍎👍", audio: "st6-3" },
+      { id: "st6-4", img: "img/st6-4.webp", kind: "sentence", h: "הָאִישׁ אָכַל אֶת הַפְּרִי", t: "haish akhal et haperi", en: "The man ate the fruit.", pic: "🧔🍎😋", audio: "st6-4" },
+      { id: "st6-5", img: "img/st6-5.webp", kind: "sentence", h: "בְּתוֹךְ הַפְּרִי הָיָה זֶרַע", t: "betokh haperi hayah zera", en: "In the middle of the fruit was a seed.", pic: "🍎🌰", audio: "st6-5" },
+      { id: "st6-6", img: "img/st6-6.webp", kind: "sentence", h: "וְהָאִישׁ אָמַר: זַרְעוֹ בוֹ", t: "vehaish amar: zar'o vo", en: "And the man said, “Its seed is in it!”", pic: "🧔🗣️🌰", audio: "st6-6" },
+      { id: "st6-7", img: "img/gen1-5.webp", kind: "sentence", h: "וַיְהִי עֶרֶב וַיְהִי בֹקֶר", t: "vayhi erev, vayhi voker", en: "And there was evening and there was morning.", pic: "🌇🌄", audio: "st6-7" }
+    ]
+  },
+  {
+    id: 30, unit: 6, title: "Read it yourself", heb: "יוֹם שְׁלִישִׁי",
+    tip: "Genesis 1:11–13 finishes the third day. Read each verse on your own first. Tap a word if you get stuck, then check yourself with Show meaning.",
+    reading: "gen1-11-13",
+    items: []
   }
 ];
 
@@ -335,7 +395,8 @@ window.DAVAR_UNITS = [
   { id: 2, title: "Who and where" },
   { id: 3, title: "Things happen" },
   { id: 4, title: "Reading Genesis 1" },
-  { id: 5, title: "The expanse and the seas" }
+  { id: 5, title: "The expanse and the seas" },
+  { id: 6, title: "Plants" }
 ];
 
 window.DAVAR_LETTERS = [
@@ -351,12 +412,14 @@ window.DAVAR_LETTERS = [
 // Each reading lesson (reading: "<passage id>") walks one passage; the Read tab lists every passage
 // whose lesson the learner has reached. "reads" is what the whole course reaches, used in the welcome,
 // About, and course-complete text: update it when a unit adds verses.
-window.DAVAR_COURSE = { reads: "Genesis 1:1–10" };
+window.DAVAR_COURSE = { reads: "Genesis 1:1–13" };
 window.DAVAR_PASSAGES = [
   { id: "gen1-1-5", ref: "Genesis 1:1–5", title: "Verses 1–5", lesson: 20, heb: "בְּרֵאשִׁית בָּרָא אֱלֹהִים",
     done: "You just read the first five verses of the Bible in Hebrew. Come back to them in the Read tab any time." },
   { id: "gen1-6-10", ref: "Genesis 1:6–10", title: "Verses 6–10", lesson: 25, heb: "וַיְהִי־כֵן",
-    done: "You just read the second day of creation, and the seas and dry land of the third, in Hebrew. Come back to them in the Read tab any time." }
+    done: "You just read the second day of creation, and the seas and dry land of the third, in Hebrew. Come back to them in the Read tab any time." },
+  { id: "gen1-11-13", ref: "Genesis 1:11–13", title: "Verses 11–13", lesson: 30, heb: "עֵץ פְּרִי עֹשֶׂה פְּרִי",
+    done: "You just read the third day of creation in Hebrew. Come back to it in the Read tab any time." }
 ];
 
 window.DAVAR_READINGS = [
@@ -480,5 +543,47 @@ window.DAVAR_READINGS = [
     { h: "וַיַּרְא", en: "And he saw", n: "", audio: "vayar" },
     { h: "אֱלֹהִים", en: "God", n: "", audio: "w-elohim" },
     { h: "כִּי־טוֹב", en: "that it was good", n: "", audio: "w-ki-tov" }
+  ]},
+  { id: "gen1-11", passage: "gen1-11-13", ref: "Genesis 1:11", audio: "gen1-11", en: "And God said, “Let the earth sprout vegetation, plants yielding seed, and fruit trees bearing fruit in which is their seed, each according to its kind, on the earth.” And it was so.", words: [
+    { h: "וַיֹּאמֶר", en: "And he said", n: "", audio: "vayomer" },
+    { h: "אֱלֹהִים", en: "God", n: "", audio: "w-elohim" },
+    { h: "תַּדְשֵׁא", en: "Let sprout", n: "A wish form; תּ because אֶרֶץ is feminine", audio: "tadshe" },
+    { h: "הָאָרֶץ", en: "the earth", n: "", audio: "w-haarets" },
+    { h: "דֶּשֶׁא", en: "vegetation", n: "Grass, green plants", audio: "deshe" },
+    { h: "עֵשֶׂב", en: "plants", n: "", audio: "esev" },
+    { h: "מַזְרִיעַ", en: "yielding", n: "“Seeding,” making seed", audio: "mazria" },
+    { h: "זֶרַע", en: "seed", n: "", audio: "zera" },
+    { h: "עֵץ", en: "tree", n: "", audio: "ets" },
+    { h: "פְּרִי", en: "of fruit", n: "עֵץ פְּרִי: a fruit tree", audio: "peri" },
+    { h: "עֹשֶׂה", en: "making", n: "The “doing” form of עָשָׂה", audio: "oseh" },
+    { h: "פְּרִי", en: "fruit", n: "", audio: "peri" },
+    { h: "לְמִינוֹ", en: "after its kind", n: "לְ (to) + מִין (kind) + ־וֹ (its)", audio: "lemino" },
+    { h: "אֲשֶׁר", en: "which", n: "", audio: "asher" },
+    { h: "זַרְעוֹ־בוֹ", en: "its seed is in it", n: "זַרְעוֹ (its seed) + בוֹ (in it)", audio: "w-zaro-vo" },
+    { h: "עַל־הָאָרֶץ", en: "on the earth", n: "", audio: "w-al-haarets" },
+    { h: "וַיְהִי־כֵן", en: "and it was so", n: "", audio: "s5-vayehi-khen" }
+  ]},
+  { id: "gen1-12", passage: "gen1-11-13", ref: "Genesis 1:12", audio: "gen1-12", en: "The earth brought forth vegetation, plants yielding seed according to their own kinds, and trees bearing fruit in which is their seed, each according to its kind. And God saw that it was good.", words: [
+    { h: "וַתּוֹצֵא", en: "And brought forth", n: "The storytelling form of “to bring out,” feminine for אֶרֶץ", audio: "vatotse" },
+    { h: "הָאָרֶץ", en: "the earth", n: "", audio: "w-haarets" },
+    { h: "דֶּשֶׁא", en: "vegetation", n: "", audio: "deshe" },
+    { h: "עֵשֶׂב", en: "plants", n: "", audio: "esev" },
+    { h: "מַזְרִיעַ", en: "yielding", n: "", audio: "mazria" },
+    { h: "זֶרַע", en: "seed", n: "", audio: "zera" },
+    { h: "לְמִינֵהוּ", en: "after its kind", n: "A longer way to write לְמִינוֹ", audio: "w-lemineihu" },
+    { h: "וְעֵץ", en: "and trees", n: "וְ (and) + עֵץ", audio: "w-veets" },
+    { h: "עֹשֶׂה־פְּרִי", en: "bearing fruit", n: "עֹשֶׂה (making) + פְּרִי (fruit)", audio: "w-oseh-peri" },
+    { h: "אֲשֶׁר", en: "which", n: "", audio: "asher" },
+    { h: "זַרְעוֹ־בוֹ", en: "its seed is in it", n: "", audio: "w-zaro-vo" },
+    { h: "לְמִינֵהוּ", en: "after its kind", n: "", audio: "w-lemineihu" },
+    { h: "וַיַּרְא", en: "And he saw", n: "", audio: "vayar" },
+    { h: "אֱלֹהִים", en: "God", n: "", audio: "w-elohim" },
+    { h: "כִּי־טוֹב", en: "that it was good", n: "", audio: "w-ki-tov" }
+  ]},
+  { id: "gen1-13", passage: "gen1-11-13", ref: "Genesis 1:13", audio: "gen1-13", en: "And there was evening and there was morning, the third day.", words: [
+    { h: "וַיְהִי־עֶרֶב", en: "And there was evening", n: "", audio: "w-vayehi-erev" },
+    { h: "וַיְהִי־בֹקֶר", en: "and there was morning", n: "", audio: "w-vayehi-voker" },
+    { h: "יוֹם", en: "day", n: "", audio: "yom" },
+    { h: "שְׁלִישִׁי", en: "third", n: "", audio: "shelishi" }
   ]}
 ];

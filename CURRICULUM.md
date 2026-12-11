@@ -46,7 +46,7 @@ Pronunciation: modern Hebrew (ElevenLabs voice). English verse text follows the 
 | 19 | Genesis 1:3–5 | וַיַּבְדֵּל and he separated, בֵּין between, וַיִּקְרָא and he called | לְ "to/for"; verses 3–5 |
 | 20 | Read it yourself | — | Genesis 1:1–5 verse by verse with tap-to-gloss, then a unit-wide practice quiz |
 
-## Unit 5 — The expanse and the seas, Genesis 1:6–10 (Lessons 21–25) — planned
+## Unit 5 — The expanse and the seas, Genesis 1:6–10 (Lessons 21–25) — built
 
 | # | Title | New words | New grammar |
 |---|-------|-----------|-------------|
@@ -56,15 +56,15 @@ Pronunciation: modern Hebrew (ElevenLabs voice). English verse text follows the 
 | 24 | Seas and dry land | יַבָּשָׁה dry land, יָם sea, יַמִּים seas, מִקְוֵה gathering of, יִקָּווּ let be gathered, אֶל to | Construct again; verses 9–10 |
 | 25 | Read it yourself | — | Genesis 1:6–10 with tap-to-gloss, then a unit quiz |
 
-## Unit 6 — Plants, Genesis 1:11–13 (Lessons 26–30) — planned
+## Unit 6 — Plants, Genesis 1:11–13 (Lessons 26–30) — built
 
 | # | Title | New words | New grammar |
 |---|-------|-----------|-------------|
 | 26 | Seed and fruit | דֶּשֶׁא grass, עֵשֶׂב plant, זֶרַע seed, פְּרִי fruit | עֵץ פְּרִי "fruit tree" |
 | 27 | After its kind | מִין kind, לְמִינוֹ after its kind, בּוֹ in it, זַרְעוֹ its seed, עֹשֶׂה making | Suffix ־וֹ "his, its"; participle |
 | 28 | Genesis 1:11–13 | תַּדְשֵׁא let sprout, מַזְרִיעַ yielding, וַתּוֹצֵא and it brought out, שְׁלִישִׁי third | Feminine storytelling verb |
-| 29 | The garden | — | Seven-line story with Unit 6 words |
-| 30 | Read it yourself | — | Genesis 1:6–13 |
+| 29 | The fruit tree | — | Seven-line story with Unit 6 words |
+| 30 | Read it yourself | — | Genesis 1:11–13 with tap-to-gloss, then a unit quiz |
 
 ## Unit 7 — Lights, Genesis 1:14–19 (Lessons 31–35) — planned
 
