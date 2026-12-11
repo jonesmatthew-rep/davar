@@ -93,7 +93,7 @@ Pronunciation: modern Hebrew (ElevenLabs voice). English verse text follows the 
 | 41 | Animals of the land | בְּהֵמָה livestock, רֶמֶשׂ creeping things, חַיַּת הָאָרֶץ beasts, אֲדָמָה ground, תּוֹצֵא let bring out, לְמִינָהּ after its kind | Construct review; verses 24–25 |
 | 42 | In our image | אָדָם humankind, צֶלֶם image, דְּמוּת likeness, נַעֲשֶׂה let us make, בְּצַלְמֵנוּ in our image, כִּדְמוּתֵנוּ after our likeness, וְיִרְדּוּ and let them rule | Suffix ־נוּ "our"; verse 26 |
 | 43 | Male and female | זָכָר male, נְקֵבָה female, אֹתוֹ him, לָהֶם to them, רְדוּ rule, וְכִבְשֻׁהָ and subdue it | Object pronouns; verses 27–28 |
-| 44 | In the field | — | Seven-line story with Unit 9 words |
+| 44 | Out to the land | — | Seven-line story with Unit 9 words |
 | 45 | Read it yourself | — | Genesis 1:24–28 with tap-to-gloss, then a unit quiz |
 
 ## Unit 10 — Very good, and rest, Genesis 1:29–2:3 (Lessons 46–50) — built

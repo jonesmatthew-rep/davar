@@ -19,7 +19,7 @@ window.DAVAR_LESSONS = [
     items: [
       { id: "shemesh", img: "img/shemesh.webp", h: "שֶׁמֶשׁ", t: "shemesh", en: "sun",          pic: "☀️", audio: "shemesh" },
       { id: "yareach", img: "img/yareach.webp", h: "יָרֵחַ",  t: "yareach", en: "moon",         pic: "🌙", audio: "yareach" },
-      { id: "kochav", img: "img/kochav.webp",  h: "כּוֹכָב", t: "kochav",  en: "star",         pic: "⭐", audio: "kochav" },
+      { id: "kochav", img: "img/kochav.webp",  h: "כּוֹכָב", t: "kokhav",  en: "star",         pic: "⭐", audio: "kochav" },
       { id: "mayim", img: "img/mayim.webp",   h: "מַיִם",   t: "mayim",   en: "water",        pic: "💧", audio: "mayim" },
       { id: "ets", img: "img/ets.webp",     h: "עֵץ",     t: "ets",     en: "tree",         pic: "🌳", audio: "ets" },
       { id: "erets", img: "img/erets.webp",   h: "אֶרֶץ",   t: "erets",   en: "land, earth",  pic: "🌍", audio: "erets" }
@@ -32,7 +32,7 @@ window.DAVAR_LESSONS = [
       { id: "kelev", img: "img/kelev.webp",   h: "כֶּלֶב",  t: "kelev",   en: "dog",     pic: "🐕", audio: "kelev" },
       { id: "gamal", img: "img/gamal.webp",   h: "גָּמָל",  t: "gamal",   en: "camel",   pic: "🐪", audio: "gamal" },
       { id: "nachash", img: "img/nachash.webp", h: "נָחָשׁ",  t: "nachash", en: "serpent", pic: "🐍", audio: "nachash" },
-      { id: "tsippor", img: "img/tsippor.webp", h: "צִפּוֹר", t: "tsippor", en: "bird",    pic: "🐦", audio: "tsippor" },
+      { id: "tsippor", img: "img/tsippor.webp", h: "צִפּוֹר", t: "tsipor", en: "bird",    pic: "🐦", audio: "tsippor" },
       { id: "dag", img: "img/dag.webp",     h: "דָּג",    t: "dag",     en: "fish",    pic: "🐟", audio: "dag" }
     ]
   },
@@ -48,7 +48,7 @@ window.DAVAR_LESSONS = [
       { id: "s-zot-ishah", img: "img/s-zot-ishah.webp",   kind: "sentence", h: "זֹאת אִשָּׁה",  t: "zot ishah",   en: "This is a woman.", pic: "👉👩", audio: "s-zot-ishah" },
       { id: "s-zeh-sus", img: "img/s-zeh-sus.webp",     kind: "sentence", h: "זֶה סוּס",     t: "zeh sus",     en: "This is a horse.", pic: "👉🐎", audio: "s-zeh-sus" },
       { id: "s-zeh-bayit", img: "img/s-zeh-bayit.webp",   kind: "sentence", h: "זֶה בַּיִת",   t: "zeh bayit",   en: "This is a house.", pic: "👉🏠", audio: "s-zeh-bayit" },
-      { id: "s-zot-tsippor", img: "img/s-zot-tsippor.webp", kind: "sentence", h: "זֹאת צִפּוֹר", t: "zot tsippor", en: "This is a bird.",  pic: "👉🐦", audio: "s-zot-tsippor" }
+      { id: "s-zot-tsippor", img: "img/s-zot-tsippor.webp", kind: "sentence", h: "זֹאת צִפּוֹר", t: "zot tsipor", en: "This is a bird.",  pic: "👉🐦", audio: "s-zot-tsippor" }
     ]
   },
   {
@@ -72,7 +72,7 @@ window.DAVAR_LESSONS = [
       { id: "susim", img: "img/susim.webp",    h: "סוּסִים",   t: "susim",    en: "horses",   pic: "🐎🐎🐎", audio: "susim" },
       { id: "kelavim", img: "img/kelavim.webp",  h: "כְּלָבִים",  t: "kelavim",  en: "dogs",     pic: "🐕🐕🐕", audio: "kelavim" },
       { id: "etsim", img: "img/etsim.webp",    h: "עֵצִים",    t: "etsim",    en: "trees",    pic: "🌳🌳🌳", audio: "etsim" },
-      { id: "kochavim", img: "img/kochavim.webp", h: "כּוֹכָבִים", t: "kochavim", en: "stars",    pic: "⭐⭐⭐", audio: "kochavim" },
+      { id: "kochavim", img: "img/kochavim.webp", h: "כּוֹכָבִים", t: "kokhavim", en: "stars",    pic: "⭐⭐⭐", audio: "kochavim" },
       { id: "yeladim", img: "img/yeladim.webp",  h: "יְלָדִים",   t: "yeladim",  en: "boys, children", pic: "👦👦👦", audio: "yeladim" },
       { id: "yeladot", img: "img/yeladot.webp",  h: "יְלָדוֹת",   t: "yeladot",  en: "girls",    pic: "👧👧👧", audio: "yeladot" },
       { id: "anashim", img: "img/anashim.webp",  h: "אֲנָשִׁים",  t: "anashim",  en: "men",      pic: "🧔🧔🧔", audio: "anashim" },
@@ -103,10 +103,10 @@ window.DAVAR_LESSONS = [
       { id: "al", img: "img/al.webp",    h: "עַל",  t: "al",    en: "on, upon", pic: "⬆️", audio: "al", quiz: false },
       { id: "tachat", img: "img/tachat.webp", h: "תַּחַת", t: "tachat", en: "under",  pic: "⬇️", audio: "tachat", quiz: false },
       { id: "s-hadag-bamayim", img: "img/s-hadag-bamayim.webp",  kind: "sentence", h: "הַדָּג בַּמַּיִם",      t: "hadag bamayim",      en: "The fish is in the water.",   pic: "🐟💧", audio: "s-hadag-bamayim" },
-      { id: "s-haish-babayit", img: "img/s-haish-babayit.webp",  kind: "sentence", h: "הָאִישׁ בַּבַּיִת",     t: "haish babayit",      en: "The man is in the house.",    pic: "🧔🏠", audio: "s-haish-babayit" },
-      { id: "s-tsippor-al-ets", img: "img/s-tsippor-al-ets.webp", kind: "sentence", h: "הַצִּפּוֹר עַל הָעֵץ",   t: "hatsippor al haets", en: "The bird is on the tree.",    pic: "🐦🌳", audio: "s-tsippor-al-ets" },
-      { id: "s-kelev-tachat-ets", img: "img/s-kelev-tachat-ets.webp", kind: "sentence", h: "הַכֶּלֶב תַּחַת הָעֵץ", t: "hakelev tachat haets", en: "The dog is under the tree.", pic: "🐕🌳", audio: "s-kelev-tachat-ets" },
-      { id: "s-lechem-laish", img: "img/s-lechem-laish.webp",   kind: "sentence", h: "הַלֶּחֶם לָאִישׁ",      t: "halechem laish",     en: "The bread is for the man.",   pic: "🍞🧔", audio: "s-lechem-laish" }
+      { id: "s-haish-babayit", img: "img/s-haish-babayit.webp",  kind: "sentence", h: "הָאִישׁ בַּבַּיִת",     t: "ha'ish babayit",      en: "The man is in the house.",    pic: "🧔🏠", audio: "s-haish-babayit" },
+      { id: "s-tsippor-al-ets", img: "img/s-tsippor-al-ets.webp", kind: "sentence", h: "הַצִּפּוֹר עַל הָעֵץ",   t: "hatsipor al ha'ets", en: "The bird is on the tree.",    pic: "🐦🌳", audio: "s-tsippor-al-ets" },
+      { id: "s-kelev-tachat-ets", img: "img/s-kelev-tachat-ets.webp", kind: "sentence", h: "הַכֶּלֶב תַּחַת הָעֵץ", t: "hakelev tachat ha'ets", en: "The dog is under the tree.", pic: "🐕🌳", audio: "s-kelev-tachat-ets" },
+      { id: "s-lechem-laish", img: "img/s-lechem-laish.webp",   kind: "sentence", h: "הַלֶּחֶם לָאִישׁ",      t: "halechem la'ish",     en: "The bread is for the man.",   pic: "🍞🧔", audio: "s-lechem-laish" }
     ]
   },
   {
@@ -115,7 +115,7 @@ window.DAVAR_LESSONS = [
     items: [
       { id: "gam", img: "img/s-gam-hi-yaldah.webp", h: "גַּם", t: "gam", en: "also, too", pic: "➕", audio: "gam", quiz: false },
       { id: "lo", img: "img/lo.webp",  h: "לֹא",  t: "lo",  en: "not, no",   pic: "🚫", audio: "lo", quiz: false },
-      { id: "s-ish-veishah", img: "img/s-ish-veishah.webp",   kind: "sentence", h: "אִישׁ וְאִשָּׁה",      t: "ish veishah",      en: "A man and a woman.",       pic: "🧔👩", audio: "s-ish-veishah" },
+      { id: "s-ish-veishah", img: "img/s-ish-veishah.webp",   kind: "sentence", h: "אִישׁ וְאִשָּׁה",      t: "ish ve'ishah",      en: "A man and a woman.",       pic: "🧔👩", audio: "s-ish-veishah" },
       { id: "s-sus-vegamal", img: "img/s-sus-vegamal.webp",   kind: "sentence", h: "סוּס וְגָמָל",       t: "sus vegamal",      en: "A horse and a camel.",     pic: "🐎🐪", audio: "s-sus-vegamal" },
       { id: "s-zeh-lo-kelev", img: "img/s-zeh-lo-kelev.webp",  kind: "sentence", h: "זֶה לֹא כֶּלֶב",      t: "zeh lo kelev",     en: "This is not a dog.",       pic: "👉🐈", audio: "s-zeh-lo-kelev" },
       { id: "s-lechem-lo-tov", img: "img/s-lechem-lo-tov.webp", kind: "sentence", h: "הַלֶּחֶם לֹא טוֹב",   t: "halechem lo tov",  en: "The bread is not good.",   pic: "🍞🚫", audio: "s-lechem-lo-tov" },
@@ -127,11 +127,11 @@ window.DAVAR_LESSONS = [
     tip: "Every word in this story is one you already know. Read each line, listen, and see if you understand it before you tap Show meaning.",
     items: [
       { id: "st-1", img: "img/st-1.webp", kind: "sentence", h: "זֶה אִישׁ וְזֹאת אִשָּׁה",          t: "zeh ish vezot ishah",            en: "This is a man and this is a woman.",       pic: "👉🧔👩", audio: "st-1" },
-      { id: "st-2", img: "img/st-2.webp", kind: "sentence", h: "הָאִישׁ אָב וְהָאִשָּׁה אֵם",        t: "haish av vehaishah em",          en: "The man is a father and the woman is a mother.", pic: "👨‍👩‍👧", audio: "st-2" },
+      { id: "st-2", img: "img/st-2.webp", kind: "sentence", h: "הָאִישׁ אָב וְהָאִשָּׁה אֵם",        t: "ha'ish av veha'ishah em",          en: "The man is a father and the woman is a mother.", pic: "👨‍👩‍👧", audio: "st-2" },
       { id: "st-3", img: "img/st-3.webp", kind: "sentence", h: "הַיֶּלֶד וְהַיַּלְדָּה בַּבַּיִת",      t: "hayeled vehayaldah babayit",     en: "The boy and the girl are in the house.",   pic: "👦👧🏠", audio: "st-3" },
-      { id: "st-4", img: "img/st-4.webp", kind: "sentence", h: "הַסּוּס תַּחַת הָעֵץ",              t: "hasus tachat haets",             en: "The horse is under the tree.",             pic: "🐎🌳", audio: "st-4" },
+      { id: "st-4", img: "img/st-4.webp", kind: "sentence", h: "הַסּוּס תַּחַת הָעֵץ",              t: "hasus tachat ha'ets",             en: "The horse is under the tree.",             pic: "🐎🌳", audio: "st-4" },
       { id: "st-5", img: "img/st-5.webp", kind: "sentence", h: "הַסּוּס גָּדוֹל וְהַכֶּלֶב קָטֹן",     t: "hasus gadol vehakelev katon",    en: "The horse is big and the dog is small.",   pic: "🐎🐕", audio: "st-5" },
-      { id: "st-6", img: "img/st-6.webp", kind: "sentence", h: "הַצִּפּוֹר עַל הַבַּיִת",             t: "hatsippor al habayit",           en: "The bird is on the house.",                pic: "🐦🏠", audio: "st-6" },
+      { id: "st-6", img: "img/st-6.webp", kind: "sentence", h: "הַצִּפּוֹר עַל הַבַּיִת",             t: "hatsipor al habayit",           en: "The bird is on the house.",                pic: "🐦🏠", audio: "st-6" },
       { id: "st-7", img: "img/st-7.webp", kind: "sentence", h: "הַנָּחָשׁ לֹא בַּבַּיִת",             t: "hanachash lo babayit",           en: "The serpent is not in the house.",         pic: "🐍🚫🏠", audio: "st-7" }
     ]
   },
@@ -143,10 +143,10 @@ window.DAVAR_LESSONS = [
       { id: "yashav", img: "img/yashav.webp", h: "יָשַׁב", t: "yashav", en: "he sat", pic: "🪑", audio: "yashav" },
       { id: "akhal", img: "img/akhal.webp",  h: "אָכַל", t: "akhal",  en: "he ate", pic: "🍞", audio: "akhal" },
       { id: "raah", img: "img/raah.webp",   h: "רָאָה", t: "ra'ah",  en: "he saw", pic: "👀", audio: "raah" },
-      { id: "s3-ish-halakh", img: "img/s3-ish-halakh.webp",   kind: "sentence", h: "הָאִישׁ הָלַךְ",            t: "haish halakh",              en: "The man walked.",             pic: "🧔🚶", audio: "s3-ish-halakh" },
-      { id: "s3-yeled-yashav", img: "img/s3-yeled-yashav.webp", kind: "sentence", h: "הַיֶּלֶד יָשַׁב תַּחַת הָעֵץ", t: "hayeled yashav tachat haets", en: "The boy sat under the tree.", pic: "👦🌳", audio: "s3-yeled-yashav" },
+      { id: "s3-ish-halakh", img: "img/s3-ish-halakh.webp",   kind: "sentence", h: "הָאִישׁ הָלַךְ",            t: "ha'ish halakh",              en: "The man walked.",             pic: "🧔🚶", audio: "s3-ish-halakh" },
+      { id: "s3-yeled-yashav", img: "img/s3-yeled-yashav.webp", kind: "sentence", h: "הַיֶּלֶד יָשַׁב תַּחַת הָעֵץ", t: "hayeled yashav tachat ha'ets", en: "The boy sat under the tree.", pic: "👦🌳", audio: "s3-yeled-yashav" },
       { id: "s3-kelev-akhal", img: "img/s3-kelev-akhal.webp",  kind: "sentence", h: "הַכֶּלֶב אָכַל לֶחֶם",        t: "hakelev akhal lechem",      en: "The dog ate bread.",          pic: "🐕🍞", audio: "s3-kelev-akhal" },
-      { id: "s3-ish-raah", img: "img/s3-ish-raah.webp",     kind: "sentence", h: "הָאִישׁ רָאָה נָחָשׁ",        t: "haish ra'ah nachash",       en: "The man saw a serpent.",      pic: "🧔👀🐍", audio: "s3-ish-raah" }
+      { id: "s3-ish-raah", img: "img/s3-ish-raah.webp",     kind: "sentence", h: "הָאִישׁ רָאָה נָחָשׁ",        t: "ha'ish ra'ah nachash",       en: "The man saw a serpent.",      pic: "🧔👀🐍", audio: "s3-ish-raah" }
     ]
   },
   {
@@ -154,11 +154,11 @@ window.DAVAR_LESSONS = [
     tip: "In these lessons a colon starts what someone said: הָאִישׁ אָמַר: טוֹב, “The man said, ‘Good.’” קָרָא can mean “call” or “read.”",
     items: [
       { id: "amar", img: "img/amar.webp",  h: "אָמַר", t: "amar",  en: "he said", pic: "🗣️", audio: "amar" },
-      { id: "qara", img: "img/qara.webp",  h: "קָרָא", t: "qara",  en: "he called, read", pic: "📣", audio: "qara" },
+      { id: "qara", img: "img/qara.webp",  h: "קָרָא", t: "kara",  en: "he called, read", pic: "📣", audio: "qara" },
       { id: "shama", img: "img/shama.webp", h: "שָׁמַע", t: "shama", en: "he heard", pic: "👂", audio: "shama" },
-      { id: "s3-ish-amar-tov", img: "img/s3-ish-amar-tov.webp", kind: "sentence", h: "הָאִישׁ אָמַר: טוֹב",   t: "haish amar: tov",     en: "The man said, “Good.”",          pic: "🧔🗣️👍", audio: "s3-ish-amar-tov" },
-      { id: "s3-yeled-shama", img: "img/s3-yeled-shama.webp",  kind: "sentence", h: "הַיֶּלֶד שָׁמַע צִפּוֹר", t: "hayeled shama tsippor", en: "The boy heard a bird.",        pic: "👦👂🐦", audio: "s3-yeled-shama" },
-      { id: "s3-av-qara", img: "img/s3-av-qara.webp",      kind: "sentence", h: "הָאָב קָרָא לַיֶּלֶד",    t: "haav qara layeled",   en: "The father called to the boy.", pic: "👨📣👦", audio: "s3-av-qara" },
+      { id: "s3-ish-amar-tov", img: "img/s3-ish-amar-tov.webp", kind: "sentence", h: "הָאִישׁ אָמַר: טוֹב",   t: "ha'ish amar: tov",     en: "The man said, “Good.”",          pic: "🧔🗣️👍", audio: "s3-ish-amar-tov" },
+      { id: "s3-yeled-shama", img: "img/s3-yeled-shama.webp",  kind: "sentence", h: "הַיֶּלֶד שָׁמַע צִפּוֹר", t: "hayeled shama tsipor", en: "The boy heard a bird.",        pic: "👦👂🐦", audio: "s3-yeled-shama" },
+      { id: "s3-av-qara", img: "img/s3-av-qara.webp",      kind: "sentence", h: "הָאָב קָרָא לַיֶּלֶד",    t: "ha'av kara layeled",   en: "The father called to the boy.", pic: "👨📣👦", audio: "s3-av-qara" },
       { id: "s3-hu-amar-lo", img: "img/s3-hu-amar-lo.webp",   kind: "sentence", h: "הוּא אָמַר: לֹא",       t: "hu amar: lo",         en: "He said, “No.”",                pic: "🧔🚫", audio: "s3-hu-amar-lo" }
     ]
   },
@@ -170,7 +170,7 @@ window.DAVAR_LESSONS = [
       { id: "shamayim", img: "img/shamayim.webp", h: "שָׁמַיִם", t: "shamayim", en: "heavens, sky", pic: "☁️🌤️", audio: "shamayim" },
       { id: "or", img: "img/or.webp",       h: "אוֹר",    t: "or",       en: "light", pic: "🪔", audio: "or" },
       { id: "choshekh", img: "img/choshekh.webp", h: "חֹשֶׁךְ",  t: "choshekh", en: "darkness", pic: "🌑", audio: "choshekh" },
-      { id: "s3-or-tov", img: "img/s3-or-tov.webp",             kind: "sentence", h: "הָאוֹר טוֹב",        t: "haor tov",            en: "The light is good.",           pic: "🪔👍", audio: "s3-or-tov" },
+      { id: "s3-or-tov", img: "img/s3-or-tov.webp",             kind: "sentence", h: "הָאוֹר טוֹב",        t: "ha'or tov",            en: "The light is good.",           pic: "🪔👍", audio: "s3-or-tov" },
       { id: "s3-shemesh-bashamayim", img: "img/s3-shemesh-bashamayim.webp", kind: "sentence", h: "הַשֶּׁמֶשׁ בַּשָּׁמַיִם", t: "hashemesh bashamayim", en: "The sun is in the sky.",       pic: "☀️☁️", audio: "s3-shemesh-bashamayim" },
       { id: "s3-yareach-bachoshekh", img: "img/s3-yareach-bachoshekh.webp", kind: "sentence", h: "הַיָּרֵחַ בַּחֹשֶׁךְ",   t: "hayareach bachoshekh", en: "The moon is in the darkness.", pic: "🌙🌑", audio: "s3-yareach-bachoshekh" },
       { id: "s3-elohim-amar", img: "img/elohim.webp",        kind: "sentence", h: "אֱלֹהִים אָמַר",      t: "elohim amar",         en: "God said.",                    pic: "☁️🗣️", audio: "s3-elohim-amar" }
@@ -185,21 +185,21 @@ window.DAVAR_LESSONS = [
       { id: "hayah", img: "img/s3-yeled-hayah-babayit.webp",  h: "הָיָה",    t: "hayah",  en: "he was, it was", pic: "⏳", audio: "hayah", quiz: false },
       { id: "reshit", img: "img/reshit.webp", h: "רֵאשִׁית", t: "reshit", en: "beginning", pic: "🌅", audio: "reshit", quiz: false },
       { id: "et", img: "img/s3-yeled-raah-et-sus.webp",     h: "אֵת",     t: "et",     en: "(marks the object)", pic: "🎯", audio: "w-et", quiz: false },
-      { id: "s3-ish-asah-lechem", img: "img/s3-ish-asah-lechem.webp",     kind: "sentence", h: "הָאִישׁ עָשָׂה לֶחֶם",       t: "haish asah lechem",        en: "The man made bread.",         pic: "🧔🍞", audio: "s3-ish-asah-lechem" },
+      { id: "s3-ish-asah-lechem", img: "img/s3-ish-asah-lechem.webp",     kind: "sentence", h: "הָאִישׁ עָשָׂה לֶחֶם",       t: "ha'ish asah lechem",        en: "The man made bread.",         pic: "🧔🍞", audio: "s3-ish-asah-lechem" },
       { id: "s3-yeled-raah-et-sus", img: "img/s3-yeled-raah-et-sus.webp",   kind: "sentence", h: "הַיֶּלֶד רָאָה אֶת הַסּוּס",   t: "hayeled ra'ah et hasus",   en: "The boy saw the horse.",      pic: "👦👀🐎", audio: "s3-yeled-raah-et-sus" },
       { id: "s3-yeled-hayah-babayit", img: "img/s3-yeled-hayah-babayit.webp", kind: "sentence", h: "הַיֶּלֶד הָיָה בַּבַּיִת",    t: "hayeled hayah babayit",    en: "The boy was in the house.",   pic: "👦🏠", audio: "s3-yeled-hayah-babayit" },
-      { id: "s3-elohim-bara", img: "img/bara.webp",         kind: "sentence", h: "אֱלֹהִים בָּרָא אֶת הָאָרֶץ", t: "elohim bara et haarets",   en: "God created the earth.",      pic: "🌍✨☁️", audio: "s3-elohim-bara" }
+      { id: "s3-elohim-bara", img: "img/bara.webp",         kind: "sentence", h: "אֱלֹהִים בָּרָא אֶת הָאָרֶץ", t: "elohim bara et ha'arets",   en: "God created the earth.",      pic: "🌍✨☁️", audio: "s3-elohim-bara" }
     ]
   },
   {
     id: 15, unit: 3, title: "The dog and the bread", heb: "הַכֶּלֶב וְהַלֶּחֶם",
     tip: "A short story using only words you know. Read each line and see if you understand it before you tap Show meaning.",
     items: [
-      { id: "st3-1", img: "img/st3-1.webp", kind: "sentence", h: "הָאִישׁ יָשַׁב בַּבַּיִת",            t: "haish yashav babayit",            en: "The man sat in the house.",        pic: "🧔🏠", audio: "st3-1" },
+      { id: "st3-1", img: "img/st3-1.webp", kind: "sentence", h: "הָאִישׁ יָשַׁב בַּבַּיִת",            t: "ha'ish yashav babayit",            en: "The man sat in the house.",        pic: "🧔🏠", audio: "st3-1" },
       { id: "st3-2", img: "img/st3-2.webp", kind: "sentence", h: "הוּא שָׁמַע כֶּלֶב",                t: "hu shama kelev",                  en: "He heard a dog.",                  pic: "👂🐕", audio: "st3-2" },
-      { id: "st3-3", img: "img/st3-3.webp", kind: "sentence", h: "הוּא רָאָה אֶת הַכֶּלֶב תַּחַת הָעֵץ", t: "hu ra'ah et hakelev tachat haets", en: "He saw the dog under the tree.",   pic: "👀🐕🌳", audio: "st3-3" },
+      { id: "st3-3", img: "img/st3-3.webp", kind: "sentence", h: "הוּא רָאָה אֶת הַכֶּלֶב תַּחַת הָעֵץ", t: "hu ra'ah et hakelev tachat ha'ets", en: "He saw the dog under the tree.",   pic: "👀🐕🌳", audio: "st3-3" },
       { id: "st3-4", img: "img/st3-4.webp", kind: "sentence", h: "הַכֶּלֶב אָכַל אֶת הַלֶּחֶם",         t: "hakelev akhal et halechem",       en: "The dog ate the bread.",           pic: "🐕🍞😋", audio: "st3-4" },
-      { id: "st3-5", img: "img/st3-5.webp", kind: "sentence", h: "הָאִישׁ אָמַר: לֹא טוֹב",           t: "haish amar: lo tov",              en: "The man said, “Not good!”",        pic: "🧔👎", audio: "st3-5" },
+      { id: "st3-5", img: "img/st3-5.webp", kind: "sentence", h: "הָאִישׁ אָמַר: לֹא טוֹב",           t: "ha'ish amar: lo tov",              en: "The man said, “Not good!”",        pic: "🧔👎", audio: "st3-5" },
       { id: "st3-6", img: "img/st3-6.webp", kind: "sentence", h: "הַיֶּלֶד עָשָׂה לֶחֶם",              t: "hayeled asah lechem",             en: "The boy made bread.",              pic: "👦🍞", audio: "st3-6" },
       { id: "st3-7", img: "img/st3-7.webp", kind: "sentence", h: "וְהַלֶּחֶם הָיָה טוֹב",              t: "vehalechem hayah tov",            en: "And the bread was good.",          pic: "🍞👍", audio: "st3-7" }
     ]
@@ -216,7 +216,7 @@ window.DAVAR_LESSONS = [
       { id: "s4-yom-echad", img: "img/yom.webp", kind: "sentence", h: "יוֹם אֶחָד", t: "yom echad", en: "One day.", pic: "☀️1️⃣", audio: "s4-yom-echad" },
       { id: "s4-yareach-balaylah", img: "img/s4-yareach-balaylah.webp", kind: "sentence", h: "הַיָּרֵחַ בַּלַּיְלָה", t: "hayareach balaylah", en: "The moon is in the night.", pic: "🌙🌌", audio: "s4-yareach-balaylah" },
       { id: "s4-boker-yeled-akhal", img: "img/s4-boker-yeled-akhal.webp", kind: "sentence", h: "בַּבֹּקֶר הַיֶּלֶד אָכַל לֶחֶם", t: "baboker hayeled akhal lechem", en: "In the morning the boy ate bread.", pic: "🌄👦🍞", audio: "s4-boker-yeled-akhal" },
-      { id: "s4-erev-ish-yashav", img: "img/s4-erev-ish-yashav.webp", kind: "sentence", h: "בָּעֶרֶב הָאִישׁ יָשַׁב בַּבַּיִת", t: "ba'erev haish yashav babayit", en: "In the evening the man sat in the house.", pic: "🌇🧔🏠", audio: "s4-erev-ish-yashav" }
+      { id: "s4-erev-ish-yashav", img: "img/s4-erev-ish-yashav.webp", kind: "sentence", h: "בָּעֶרֶב הָאִישׁ יָשַׁב בַּבַּיִת", t: "ba'erev ha'ish yashav babayit", en: "In the evening the man sat in the house.", pic: "🌇🧔🏠", audio: "s4-erev-ish-yashav" }
     ]
   },
   {
@@ -228,7 +228,7 @@ window.DAVAR_LESSONS = [
       { id: "vayehi", img: "img/or.webp", h: "וַיְהִי", t: "vayhi", en: "and there was", pic: "🌟", audio: "vayehi" },
       { id: "vayar", img: "img/raah.webp", h: "וַיַּרְא", t: "vayar", en: "and he saw", pic: "👀", audio: "vayar" },
       { id: "ki", img: "img/tov.webp", h: "כִּי", t: "ki", en: "that, because", pic: "➡️", audio: "ki", quiz: false },
-      { id: "s4-vayomer-ish-tov", img: "img/s3-ish-amar-tov.webp", kind: "sentence", h: "וַיֹּאמֶר הָאִישׁ: טוֹב", t: "vayomer haish: tov", en: "And the man said, “Good.”", pic: "🧔👍", audio: "s4-vayomer-ish-tov" },
+      { id: "s4-vayomer-ish-tov", img: "img/s3-ish-amar-tov.webp", kind: "sentence", h: "וַיֹּאמֶר הָאִישׁ: טוֹב", t: "vayomer ha'ish: tov", en: "And the man said, “Good.”", pic: "🧔👍", audio: "s4-vayomer-ish-tov" },
       { id: "s4-vayar-yeled-kelev", img: "img/s4-vayar-yeled-kelev.webp", kind: "sentence", h: "וַיַּרְא הַיֶּלֶד אֶת הַכֶּלֶב", t: "vayar hayeled et hakelev", en: "And the boy saw the dog.", pic: "👦👀🐕", audio: "s4-vayar-yeled-kelev" },
       { id: "s4-yehi-or", img: "img/s4-yehi-or.webp", kind: "sentence", h: "יְהִי אוֹר", t: "yehi or", en: "Let there be light.", pic: "✨💡", audio: "s4-yehi-or" },
       { id: "s4-vayar-ki-tov", img: "img/s4-vayar-ki-tov.webp", kind: "sentence", h: "וַיַּרְא כִּי טוֹב", t: "vayar ki tov", en: "And he saw that it was good.", pic: "👀👍", audio: "s4-vayar-ki-tov" },
@@ -245,9 +245,9 @@ window.DAVAR_LESSONS = [
       { id: "merachefet", img: "img/merachefet.webp", h: "מְרַחֶפֶת", t: "merachefet", en: "hovering", pic: "🕊️", audio: "merachefet" },
       { id: "penei", img: "img/tehom.webp", h: "פְּנֵי", t: "penei", en: "the face of, the surface of", pic: "🌊", audio: "penei", quiz: false },
       { id: "hayetah", img: "img/tohu.webp", h: "הָיְתָה", t: "hayetah", en: "she was, it was (feminine)", pic: "⏳", audio: "hayetah", quiz: false },
-      { id: "s4-arets-tohu", img: "img/tohu.webp", kind: "sentence", h: "הָאָרֶץ הָיְתָה תֹהוּ וָבֹהוּ", t: "haarets hayetah tohu vavohu", en: "The earth was without form and void.", pic: "🌍🌫️", audio: "s4-arets-tohu", quiz: false },
-      { id: "gen1-1", img: "img/gen1-1.webp", kind: "sentence", h: "בְּרֵאשִׁית בָּרָא אֱלֹהִים אֵת הַשָּׁמַיִם וְאֵת הָאָרֶץ", t: "bereshit bara elohim et hashamayim ve'et haarets", en: "In the beginning, God created the heavens and the earth. (Genesis 1:1)", pic: "🌍✨", audio: "gen1-1" },
-      { id: "gen1-2", img: "img/gen1-2.webp", kind: "sentence", h: "וְהָאָרֶץ הָיְתָה תֹהוּ וָבֹהוּ וְחֹשֶׁךְ עַל־פְּנֵי תְהוֹם וְרוּחַ אֱלֹהִים מְרַחֶפֶת עַל־פְּנֵי הַמָּיִם", t: "vehaarets hayetah tohu vavohu, vechoshekh al-penei tehom, veruach elohim merachefet al-penei hamayim", en: "The earth was without form and void, and darkness was over the face of the deep. And the Spirit of God was hovering over the face of the waters. (Genesis 1:2)", pic: "🌊🌬️", audio: "gen1-2" }
+      { id: "s4-arets-tohu", img: "img/tohu.webp", kind: "sentence", h: "הָאָרֶץ הָיְתָה תֹהוּ וָבֹהוּ", t: "ha'arets hayetah tohu vavohu", en: "The earth was without form and void.", pic: "🌍🌫️", audio: "s4-arets-tohu", quiz: false },
+      { id: "gen1-1", img: "img/gen1-1.webp", kind: "sentence", h: "בְּרֵאשִׁית בָּרָא אֱלֹהִים אֵת הַשָּׁמַיִם וְאֵת הָאָרֶץ", t: "bereshit bara elohim et hashamayim ve'et ha'arets", en: "In the beginning, God created the heavens and the earth. (Genesis 1:1)", pic: "🌍✨", audio: "gen1-1" },
+      { id: "gen1-2", img: "img/gen1-2.webp", kind: "sentence", h: "וְהָאָרֶץ הָיְתָה תֹהוּ וָבֹהוּ וְחֹשֶׁךְ עַל־פְּנֵי תְהוֹם וְרוּחַ אֱלֹהִים מְרַחֶפֶת עַל־פְּנֵי הַמָּיִם", t: "veha'arets hayetah tohu vavohu, vechoshekh al-penei tehom, veruach elohim merachefet al-penei hamayim", en: "The earth was without form and void, and darkness was over the face of the deep. And the Spirit of God was hovering over the face of the waters. (Genesis 1:2)", pic: "🌊🌬️", audio: "gen1-2" }
     ]
   },
   {
@@ -257,10 +257,10 @@ window.DAVAR_LESSONS = [
       { id: "vayavdel", img: "img/vayavdel.webp", h: "וַיַּבְדֵּל", t: "vayavdel", en: "and he separated", pic: "◐", audio: "vayavdel" },
       { id: "bein", img: "img/vayavdel.webp", h: "בֵּין", t: "bein", en: "between", pic: "↔️", audio: "bein", quiz: false },
       { id: "vayikra", img: "img/qara.webp", h: "וַיִּקְרָא", t: "vayikra", en: "and he called", pic: "📣", audio: "vayikra" },
-      { id: "s4-bein-or-choshekh", img: "img/vayavdel.webp", kind: "sentence", h: "בֵּין הָאוֹר וּבֵין הַחֹשֶׁךְ", t: "bein haor uvein hachoshekh", en: "Between the light and the darkness.", pic: "◐", audio: "s4-bein-or-choshekh", quiz: false },
+      { id: "s4-bein-or-choshekh", img: "img/vayavdel.webp", kind: "sentence", h: "בֵּין הָאוֹר וּבֵין הַחֹשֶׁךְ", t: "bein ha'or uvein hachoshekh", en: "Between the light and the darkness.", pic: "◐", audio: "s4-bein-or-choshekh", quiz: false },
       { id: "gen1-3", img: "img/s4-yehi-or.webp", kind: "sentence", h: "וַיֹּאמֶר אֱלֹהִים יְהִי אוֹר וַיְהִי־אוֹר", t: "vayomer elohim yehi or, vayhi or", en: "And God said, “Let there be light,” and there was light. (Genesis 1:3)", pic: "✨💡", audio: "gen1-3" },
-      { id: "gen1-4", img: "img/vayavdel.webp", kind: "sentence", h: "וַיַּרְא אֱלֹהִים אֶת־הָאוֹר כִּי־טוֹב וַיַּבְדֵּל אֱלֹהִים בֵּין הָאוֹר וּבֵין הַחֹשֶׁךְ", t: "vayar elohim et-haor ki-tov, vayavdel elohim bein haor uvein hachoshekh", en: "And God saw that the light was good. And God separated the light from the darkness. (Genesis 1:4)", pic: "◐👍", audio: "gen1-4" },
-      { id: "gen1-5", img: "img/gen1-5.webp", kind: "sentence", h: "וַיִּקְרָא אֱלֹהִים לָאוֹר יוֹם וְלַחֹשֶׁךְ קָרָא לָיְלָה וַיְהִי־עֶרֶב וַיְהִי־בֹקֶר יוֹם אֶחָד", t: "vayikra elohim laor yom, velachoshekh kara laylah. vayhi erev, vayhi voker, yom echad", en: "God called the light Day, and the darkness he called Night. And there was evening and there was morning, the first day. (Genesis 1:5)", pic: "🌇🌄", audio: "gen1-5" }
+      { id: "gen1-4", img: "img/vayavdel.webp", kind: "sentence", h: "וַיַּרְא אֱלֹהִים אֶת־הָאוֹר כִּי־טוֹב וַיַּבְדֵּל אֱלֹהִים בֵּין הָאוֹר וּבֵין הַחֹשֶׁךְ", t: "vayar elohim et-ha'or ki-tov, vayavdel elohim bein ha'or uvein hachoshekh", en: "And God saw that the light was good. And God separated the light from the darkness. (Genesis 1:4)", pic: "◐👍", audio: "gen1-4" },
+      { id: "gen1-5", img: "img/gen1-5.webp", kind: "sentence", h: "וַיִּקְרָא אֱלֹהִים לָאוֹר יוֹם וְלַחֹשֶׁךְ קָרָא לָיְלָה וַיְהִי־עֶרֶב וַיְהִי־בֹקֶר יוֹם אֶחָד", t: "vayikra elohim la'or yom, velachoshekh kara laylah. vayhi erev, vayhi voker, yom echad", en: "God called the light Day, and the darkness he called Night. And there was evening and there was morning, the first day. (Genesis 1:5)", pic: "🌇🌄", audio: "gen1-5" }
     ]
   },
   {
@@ -279,9 +279,9 @@ window.DAVAR_LESSONS = [
       { id: "mitachat", img: "img/tachat.webp", h: "מִתַּחַת", t: "mitachat", en: "below, under", pic: "⬇️", audio: "mitachat" },
       { id: "makom", img: "img/makom.webp", h: "מָקוֹם", t: "makom", en: "place", pic: "📍", audio: "makom" },
       { id: "asher", img: "img/point.webp", h: "אֲשֶׁר", t: "asher", en: "which, who, that", pic: "👉", audio: "asher", quiz: false },
-      { id: "s5-tsippor-meal-bayit", img: "img/meal.webp", kind: "sentence", h: "הַצִּפּוֹר מֵעַל הַבַּיִת", t: "hatsippor me'al habayit", en: "The bird is above the house.", pic: "🐦⬆️🏠", audio: "s5-tsippor-meal-bayit" },
+      { id: "s5-tsippor-meal-bayit", img: "img/meal.webp", kind: "sentence", h: "הַצִּפּוֹר מֵעַל הַבַּיִת", t: "hatsipor me'al habayit", en: "The bird is above the house.", pic: "🐦⬆️🏠", audio: "s5-tsippor-meal-bayit" },
       { id: "s5-dag-betokh-mayim", img: "img/s-hadag-bamayim.webp", kind: "sentence", h: "הַדָּג בְּתוֹךְ הַמַּיִם", t: "hadag betokh hamayim", en: "The fish is in the middle of the water.", pic: "🐟💧", audio: "s5-dag-betokh-mayim" },
-      { id: "s5-ish-asher-raah", img: "img/s3-yeled-raah-et-sus.webp", kind: "sentence", h: "הָאִישׁ אֲשֶׁר רָאָה אֶת הַסּוּס", t: "haish asher ra'ah et hasus", en: "The man who saw the horse.", pic: "🧔👀🐎", audio: "s5-ish-asher-raah" }
+      { id: "s5-ish-asher-raah", img: "img/s3-yeled-raah-et-sus.webp", kind: "sentence", h: "הָאִישׁ אֲשֶׁר רָאָה אֶת הַסּוּס", t: "ha'ish asher ra'ah et hasus", en: "The man who saw the horse.", pic: "🧔👀🐎", audio: "s5-ish-asher-raah" }
     ]
   },
   {
@@ -292,9 +292,9 @@ window.DAVAR_LESSONS = [
       { id: "ken", img: "img/tov.webp", h: "כֵּן", t: "ken", en: "so, thus", pic: "✔️", audio: "ken", quiz: false },
       { id: "sheni", img: "img/sheni.webp", h: "שֵׁנִי", t: "sheni", en: "second", pic: "2️⃣", audio: "sheni" },
       { id: "s5-vayehi-khen", img: "img/or.webp", kind: "sentence", h: "וַיְהִי־כֵן", t: "vayhi khen", en: "And it was so.", pic: "✔️", audio: "s5-vayehi-khen" },
-      { id: "s5-vayaas-ish-lechem", img: "img/s3-ish-asah-lechem.webp", kind: "sentence", h: "וַיַּעַשׂ הָאִישׁ לֶחֶם", t: "vaya'as haish lechem", en: "And the man made bread.", pic: "🧔🍞", audio: "s5-vayaas-ish-lechem" },
+      { id: "s5-vayaas-ish-lechem", img: "img/s3-ish-asah-lechem.webp", kind: "sentence", h: "וַיַּעַשׂ הָאִישׁ לֶחֶם", t: "vaya'as ha'ish lechem", en: "And the man made bread.", pic: "🧔🍞", audio: "s5-vayaas-ish-lechem" },
       { id: "s5-yom-sheni", img: "img/sheni.webp", kind: "sentence", h: "יוֹם שֵׁנִי", t: "yom sheni", en: "A second day.", pic: "☀️2️⃣", audio: "s5-yom-sheni" },
-      { id: "s5-vayikra-av-layeled", img: "img/s3-av-qara.webp", kind: "sentence", h: "וַיִּקְרָא הָאָב לַיֶּלֶד", t: "vayikra haav layeled", en: "And the father called to the boy.", pic: "👨📣👦", audio: "s5-vayikra-av-layeled" }
+      { id: "s5-vayikra-av-layeled", img: "img/s3-av-qara.webp", kind: "sentence", h: "וַיִּקְרָא הָאָב לַיֶּלֶד", t: "vayikra ha'av layeled", en: "And the father called to the boy.", pic: "👨📣👦", audio: "s5-vayikra-av-layeled" }
     ]
   },
   {
@@ -353,7 +353,7 @@ window.DAVAR_LESSONS = [
       { id: "oseh", img: "img/asah.webp", h: "עֹשֶׂה", t: "oseh", en: "making, doing", pic: "🛠️", audio: "oseh" },
       { id: "s6-ets-oseh-peri", img: "img/ets-peri.webp", kind: "sentence", h: "עֵץ עֹשֶׂה פְּרִי", t: "ets oseh peri", en: "A tree making fruit.", pic: "🌳🍎", audio: "s6-ets-oseh-peri" },
       { id: "s6-zaro-bo", img: "img/zera.webp", kind: "sentence", h: "זַרְעוֹ בּוֹ", t: "zar'o bo", en: "Its seed is in it.", pic: "🍎🌰", audio: "s6-zaro-bo" },
-      { id: "s6-ish-oseh-lechem", img: "img/s3-ish-asah-lechem.webp", kind: "sentence", h: "הָאִישׁ עֹשֶׂה לֶחֶם", t: "haish oseh lechem", en: "The man is making bread.", pic: "🧔🍞", audio: "s6-ish-oseh-lechem" }
+      { id: "s6-ish-oseh-lechem", img: "img/s3-ish-asah-lechem.webp", kind: "sentence", h: "הָאִישׁ עֹשֶׂה לֶחֶם", t: "ha'ish oseh lechem", en: "The man is making bread.", pic: "🧔🍞", audio: "s6-ish-oseh-lechem" }
     ]
   },
   {
@@ -373,12 +373,12 @@ window.DAVAR_LESSONS = [
     id: 29, unit: 6, title: "The fruit tree", heb: "עֵץ הַפְּרִי",
     tip: "A short story using only words you know. Read each line and see if you understand it before you tap Show meaning.",
     items: [
-      { id: "st6-1", img: "img/st6-1.webp", kind: "sentence", h: "בַּבֹּקֶר הָאִישׁ הָלַךְ אֶל הָעֵץ", t: "baboker haish halakh el haets", en: "In the morning the man walked to the tree.", pic: "🌄🧔🌳", audio: "st6-1" },
-      { id: "st6-2", img: "img/ets-peri.webp", kind: "sentence", h: "הָעֵץ עֹשֶׂה פְּרִי", t: "haets oseh peri", en: "The tree makes fruit.", pic: "🌳🍎", audio: "st6-2" },
+      { id: "st6-1", img: "img/st6-1.webp", kind: "sentence", h: "בַּבֹּקֶר הָאִישׁ הָלַךְ אֶל הָעֵץ", t: "baboker ha'ish halakh el ha'ets", en: "In the morning the man walked to the tree.", pic: "🌄🧔🌳", audio: "st6-1" },
+      { id: "st6-2", img: "img/ets-peri.webp", kind: "sentence", h: "הָעֵץ עֹשֶׂה פְּרִי", t: "ha'ets oseh peri", en: "The tree makes fruit.", pic: "🌳🍎", audio: "st6-2" },
       { id: "st6-3", img: "img/peri.webp", kind: "sentence", h: "הַפְּרִי גָּדוֹל וְטוֹב", t: "haperi gadol vetov", en: "The fruit is big and good.", pic: "🍎👍", audio: "st6-3" },
-      { id: "st6-4", img: "img/st6-4.webp", kind: "sentence", h: "הָאִישׁ אָכַל אֶת הַפְּרִי", t: "haish akhal et haperi", en: "The man ate the fruit.", pic: "🧔🍎😋", audio: "st6-4" },
+      { id: "st6-4", img: "img/st6-4.webp", kind: "sentence", h: "הָאִישׁ אָכַל אֶת הַפְּרִי", t: "ha'ish akhal et haperi", en: "The man ate the fruit.", pic: "🧔🍎😋", audio: "st6-4" },
       { id: "st6-5", img: "img/st6-5.webp", kind: "sentence", h: "בְּתוֹךְ הַפְּרִי הָיָה זֶרַע", t: "betokh haperi hayah zera", en: "In the middle of the fruit was a seed.", pic: "🍎🌰", audio: "st6-5" },
-      { id: "st6-6", img: "img/st6-6.webp", kind: "sentence", h: "וְהָאִישׁ אָמַר: זַרְעוֹ בוֹ", t: "vehaish amar: zar'o vo", en: "And the man said, “Its seed is in it!”", pic: "🧔🗣️🌰", audio: "st6-6" },
+      { id: "st6-6", img: "img/st6-6.webp", kind: "sentence", h: "וְהָאִישׁ אָמַר: זַרְעוֹ בוֹ", t: "veha'ish amar: zar'o vo", en: "And the man said, “Its seed is in it!”", pic: "🧔🗣️🌰", audio: "st6-6" },
       { id: "st6-7", img: "img/gen1-5.webp", kind: "sentence", h: "וַיְהִי עֶרֶב וַיְהִי בֹקֶר", t: "vayhi erev, vayhi voker", en: "And there was evening and there was morning.", pic: "🌇🌄", audio: "st6-7" }
     ]
   },
@@ -427,9 +427,9 @@ window.DAVAR_LESSONS = [
       { id: "revii", img: "img/revii.webp", h: "רְבִיעִי", t: "revi'i", en: "fourth", pic: "4️⃣", audio: "revii" },
       { id: "s7-hamaor-hagadol-layom", img: "img/shemesh.webp", kind: "sentence", h: "הַמָּאוֹר הַגָּדוֹל לַיּוֹם", t: "hama'or hagadol layom", en: "The big light is for the day.", pic: "☀️", audio: "s7-hamaor-hagadol-layom" },
       { id: "s7-shnei-yeladim", img: "img/yeladim.webp", kind: "sentence", h: "שְׁנֵי יְלָדִים", t: "shnei yeladim", en: "Two boys.", pic: "👦👦", audio: "s7-shnei-yeladim" },
-      { id: "gen1-16", img: "img/gen1-16.webp", kind: "sentence", h: "וַיַּעַשׂ אֱלֹהִים אֶת־שְׁנֵי הַמְּאֹרֹת הַגְּדֹלִים אֶת־הַמָּאוֹר הַגָּדֹל לְמֶמְשֶׁלֶת הַיּוֹם וְאֶת־הַמָּאוֹר הַקָּטֹן לְמֶמְשֶׁלֶת הַלַּיְלָה וְאֵת הַכּוֹכָבִים", t: "vaya'as elohim et-shnei hame'orot hagedolim, et-hama'or hagadol lememshelet hayom, ve'et-hama'or hakaton lememshelet halaylah, ve'et hakochavim", en: "And God made the two great lights—the greater light to rule the day and the lesser light to rule the night—and the stars. (Genesis 1:16)", pic: "☀️🌙⭐", audio: "gen1-16" },
+      { id: "gen1-16", img: "img/gen1-16.webp", kind: "sentence", h: "וַיַּעַשׂ אֱלֹהִים אֶת־שְׁנֵי הַמְּאֹרֹת הַגְּדֹלִים אֶת־הַמָּאוֹר הַגָּדֹל לְמֶמְשֶׁלֶת הַיּוֹם וְאֶת־הַמָּאוֹר הַקָּטֹן לְמֶמְשֶׁלֶת הַלַּיְלָה וְאֵת הַכּוֹכָבִים", t: "vaya'as elohim et-shnei hame'orot hagedolim, et-hama'or hagadol lememshelet hayom, ve'et-hama'or hakaton lememshelet halaylah, ve'et hakokhavim", en: "And God made the two great lights—the greater light to rule the day and the lesser light to rule the night—and the stars. (Genesis 1:16)", pic: "☀️🌙⭐", audio: "gen1-16" },
       { id: "gen1-17", img: "img/vayiten.webp", kind: "sentence", h: "וַיִּתֵּן אֹתָם אֱלֹהִים בִּרְקִיעַ הַשָּׁמָיִם לְהָאִיר עַל־הָאָרֶץ", t: "vayiten otam elohim birkia hashamayim leha'ir al-ha'arets", en: "And God set them in the expanse of the heavens to give light on the earth, (Genesis 1:17)", pic: "🤲⭐🌍", audio: "gen1-17" },
-      { id: "gen1-18", img: "img/vayavdel.webp", kind: "sentence", h: "וְלִמְשֹׁל בַּיּוֹם וּבַלַּיְלָה וּלְהַבְדִּיל בֵּין הָאוֹר וּבֵין הַחֹשֶׁךְ וַיַּרְא אֱלֹהִים כִּי־טוֹב", t: "velimshol bayom uvalaylah, ulehavdil bein ha'or uvein hachoshekh. vayar elohim ki-tov", en: "to rule over the day and over the night, and to separate the light from the darkness. And God saw that it was good. (Genesis 1:18)", pic: "👑☀️🌙", audio: "gen1-18" },
+      { id: "gen1-18", img: "img/vayavdel.webp", kind: "sentence", h: "וְלִמְשֹׁל בַּיּוֹם וּבַלַּיְלָה וּלֲהַבְדִּיל בֵּין הָאוֹר וּבֵין הַחֹשֶׁךְ וַיַּרְא אֱלֹהִים כִּי־טוֹב", t: "velimshol bayom uvalaylah, ulehavdil bein ha'or uvein hachoshekh. vayar elohim ki-tov", en: "to rule over the day and over the night, and to separate the light from the darkness. And God saw that it was good. (Genesis 1:18)", pic: "👑☀️🌙", audio: "gen1-18" },
       { id: "gen1-19", img: "img/revii.webp", kind: "sentence", h: "וַיְהִי־עֶרֶב וַיְהִי־בֹקֶר יוֹם רְבִיעִי", t: "vayhi erev, vayhi voker, yom revi'i", en: "And there was evening and there was morning, the fourth day. (Genesis 1:19)", pic: "🌇🌄4️⃣", audio: "gen1-19" }
     ]
   },
@@ -440,7 +440,7 @@ window.DAVAR_LESSONS = [
       { id: "st7-1", img: "img/st7-1.webp", kind: "sentence", h: "בָּעֶרֶב הַיֶּלֶד יָשַׁב עַל הָאָרֶץ", t: "ba'erev hayeled yashav al ha'arets", en: "In the evening the boy sat on the ground.", pic: "🌇👦", audio: "st7-1" },
       { id: "st7-2", img: "img/st7-2.webp", kind: "sentence", h: "הַיֶּלֶד רָאָה אֶת הַיָּרֵחַ", t: "hayeled ra'ah et hayareach", en: "The boy saw the moon.", pic: "👦🌙", audio: "st7-2" },
       { id: "st7-3", img: "img/yareach.webp", kind: "sentence", h: "הַיָּרֵחַ מָאוֹר קָטֹן", t: "hayareach ma'or katon", en: "The moon is a small light.", pic: "🌙💡", audio: "st7-3" },
-      { id: "st7-4", img: "img/kochavim.webp", kind: "sentence", h: "וְהַיֶּלֶד רָאָה כּוֹכָבִים", t: "vehayeled ra'ah kochavim", en: "And the boy saw stars.", pic: "👦⭐⭐", audio: "st7-4" },
+      { id: "st7-4", img: "img/kochavim.webp", kind: "sentence", h: "וְהַיֶּלֶד רָאָה כּוֹכָבִים", t: "vehayeled ra'ah kokhavim", en: "And the boy saw stars.", pic: "👦⭐⭐", audio: "st7-4" },
       { id: "st7-5", img: "img/st7-5.webp", kind: "sentence", h: "הָאָב אָמַר: אֱלֹהִים עָשָׂה אֹתָם", t: "ha'av amar: elohim asah otam", en: "The father said, “God made them.”", pic: "🧔🗣️⭐", audio: "st7-5" },
       { id: "st7-6", img: "img/s3-shemesh-bashamayim.webp", kind: "sentence", h: "בַּבֹּקֶר הַשֶּׁמֶשׁ בַּשָּׁמַיִם", t: "baboker hashemesh bashamayim", en: "In the morning the sun is in the sky.", pic: "🌄☀️", audio: "st7-6" },
       { id: "st7-7", img: "img/st7-7.webp", kind: "sentence", h: "הַיֶּלֶד אָמַר: טוֹב", t: "hayeled amar: tov", en: "The boy said, “Good!”", pic: "👦😊", audio: "st7-7" }
@@ -500,11 +500,11 @@ window.DAVAR_LESSONS = [
     id: 39, unit: 8, title: "By the sea", heb: "אֶל הַיָּם",
     tip: "A short story using only words you know. Read each line and see if you understand it before you check.",
     items: [
-      { id: "st8-1", img: "img/st8-1.webp", kind: "sentence", h: "הָאִישׁ הָלַךְ אֶל הַיָּם", t: "haish halakh el hayam", en: "The man walked to the sea.", pic: "🧔🌊", audio: "st8-1" },
+      { id: "st8-1", img: "img/st8-1.webp", kind: "sentence", h: "הָאִישׁ הָלַךְ אֶל הַיָּם", t: "ha'ish halakh el hayam", en: "The man walked to the sea.", pic: "🧔🌊", audio: "st8-1" },
       { id: "st8-2", img: "img/st8-2.webp", kind: "sentence", h: "הוּא רָאָה דָּג גָּדוֹל", t: "hu ra'ah dag gadol", en: "He saw a big fish.", pic: "🧔🐟", audio: "st8-2" },
       { id: "st8-3", img: "img/of.webp", kind: "sentence", h: "וְהוּא רָאָה עוֹף עַל הַמַּיִם", t: "vehu ra'ah of al hamayim", en: "And he saw birds over the water.", pic: "🐦🌊", audio: "st8-3" },
       { id: "st8-4", img: "img/dag.webp", kind: "sentence", h: "הַיָּם טוֹב לַדָּג", t: "hayam tov ladag", en: "The sea is good for the fish.", pic: "🌊🐟👍", audio: "st8-4" },
-      { id: "st8-5", img: "img/s4-erev-ish-yashav.webp", kind: "sentence", h: "בָּעֶרֶב הָאִישׁ יָשַׁב בַּבַּיִת", t: "ba'erev haish yashav babayit", en: "In the evening the man sat in the house.", pic: "🌇🧔🏠", audio: "st8-5" },
+      { id: "st8-5", img: "img/s4-erev-ish-yashav.webp", kind: "sentence", h: "בָּעֶרֶב הָאִישׁ יָשַׁב בַּבַּיִת", t: "ba'erev ha'ish yashav babayit", en: "In the evening the man sat in the house.", pic: "🌇🧔🏠", audio: "st8-5" },
       { id: "st8-6", img: "img/nefesh.webp", kind: "sentence", h: "הוּא אָמַר: אֱלֹהִים בָּרָא כָּל נֶפֶשׁ חַיָּה", t: "hu amar: elohim bara kol nefesh chayah", en: "He said, “God created every living creature.”", pic: "🧔🗣️🐟🐦", audio: "st8-6" },
       { id: "st8-7", img: "img/gen1-5.webp", kind: "sentence", h: "וַיְהִי עֶרֶב וַיְהִי בֹקֶר", t: "vayhi erev, vayhi voker", en: "And there was evening and there was morning.", pic: "🌇🌄", audio: "st6-7" }
     ]
@@ -550,27 +550,27 @@ window.DAVAR_LESSONS = [
     id: 43, unit: 9, title: "Male and female", heb: "זָכָר וּנְקֵבָה",
     tip: "Small endings stand for people: אֹתוֹ “him,” אֹתָם “them,” לָהֶם “to them.” God blesses the man and woman with the same words he spoke to the fish and birds: פְּרוּ וּרְבוּ.",
     items: [
-      { id: "zachar", img: "img/ish.webp", h: "זָכָר", t: "zachar", en: "male", pic: "👨", audio: "zachar" },
+      { id: "zachar", img: "img/ish.webp", h: "זָכָר", t: "zakhar", en: "male", pic: "👨", audio: "zachar" },
       { id: "nekevah", img: "img/ishah.webp", h: "נְקֵבָה", t: "nekevah", en: "female", pic: "👩", audio: "nekevah" },
       { id: "oto", img: "img/s3-ish-raah.webp", h: "אֹתוֹ", t: "oto", en: "him", pic: "👉👨", audio: "oto" },
       { id: "lahem", img: "img/s3-hu-amar-lo.webp", h: "לָהֶם", t: "lahem", en: "to them", pic: "🗣️👥", audio: "lahem" },
       { id: "redu", img: "img/limshol.webp", h: "רְדוּ", t: "redu", en: "rule! (have dominion)", pic: "👑", audio: "redu" },
       { id: "vechivshuha", img: "img/adamah.webp", h: "וְכִבְשֻׁהָ", t: "vekhivshuha", en: "and subdue it", pic: "🌍", audio: "vechivshuha", quiz: false },
-      { id: "s9-ish-amar-lahem", img: "img/s3-hu-amar-lo.webp", kind: "sentence", h: "הָאִישׁ אָמַר לָהֶם", t: "haish amar lahem", en: "The man said to them.", pic: "🧔🗣️👥", audio: "s9-ish-amar-lahem" },
+      { id: "s9-ish-amar-lahem", img: "img/s3-hu-amar-lo.webp", kind: "sentence", h: "הָאִישׁ אָמַר לָהֶם", t: "ha'ish amar lahem", en: "The man said to them.", pic: "🧔🗣️👥", audio: "s9-ish-amar-lahem" },
       { id: "s9-av-raah-oto", img: "img/s3-ish-raah.webp", kind: "sentence", h: "הָאָב רָאָה אֹתוֹ", t: "ha'av ra'ah oto", en: "The father saw him.", pic: "🧔👀👦", audio: "s9-av-raah-oto" },
-      { id: "gen1-27", img: "img/gen1-27.webp", kind: "sentence", h: "וַיִּבְרָא אֱלֹהִים אֶת־הָאָדָם בְּצַלְמוֹ בְּצֶלֶם אֱלֹהִים בָּרָא אֹתוֹ זָכָר וּנְקֵבָה בָּרָא אֹתָם", t: "vayivra elohim et-ha'adam betsalmo, betselem elohim bara oto, zachar unekevah bara otam", en: "So God created man in his own image, in the image of God he created him; male and female he created them. (Genesis 1:27)", pic: "👨👩✨", audio: "gen1-27" },
+      { id: "gen1-27", img: "img/gen1-27.webp", kind: "sentence", h: "וַיִּבְרָא אֱלֹהִים אֶת־הָאָדָם בְּצַלְמוֹ בְּצֶלֶם אֱלֹהִים בָּרָא אֹתוֹ זָכָר וּנְקֵבָה בָּרָא אֹתָם", t: "vayivra elohim et-ha'adam betsalmo, betselem elohim bara oto, zakhar unekevah bara otam", en: "So God created man in his own image, in the image of God he created him; male and female he created them. (Genesis 1:27)", pic: "👨👩✨", audio: "gen1-27" },
       { id: "gen1-28", img: "img/gen1-26.webp", kind: "sentence", h: "וַיְבָרֶךְ אֹתָם אֱלֹהִים וַיֹּאמֶר לָהֶם אֱלֹהִים פְּרוּ וּרְבוּ וּמִלְאוּ אֶת־הָאָרֶץ וְכִבְשֻׁהָ וּרְדוּ בִּדְגַת הַיָּם וּבְעוֹף הַשָּׁמַיִם וּבְכָל־חַיָּה הָרֹמֶשֶׂת עַל־הָאָרֶץ", t: "vayvarekh otam elohim, vayomer lahem elohim: peru urevu umil'u et-ha'arets vekhivshuha, uredu bidgat hayam uve'of hashamayim uvekhol-chayah haromeset al-ha'arets", en: "And God blessed them. And God said to them, “Be fruitful and multiply and fill the earth and subdue it, and have dominion over the fish of the sea and over the birds of the heavens and over every living thing that moves on the earth.” (Genesis 1:28)", pic: "🙌👨👩🌍", audio: "gen1-28" }
     ]
   },
   {
-    id: 44, unit: 9, title: "In the field", heb: "בְּצֶלֶם אֱלֹהִים",
+    id: 44, unit: 9, title: "Out to the land", heb: "בְּצֶלֶם אֱלֹהִים",
     tip: "A short story using only words you know. Read each line and see if you understand it before you check.",
     items: [
-      { id: "st9-1", img: "img/st9-1.webp", kind: "sentence", h: "בַּבֹּקֶר הָאִישׁ הָלַךְ אֶל הָאֲדָמָה", t: "baboker haish halakh el ha'adamah", en: "In the morning the man walked to the field.", pic: "🌄🧔🟫", audio: "st9-1" },
+      { id: "st9-1", img: "img/st9-1.webp", kind: "sentence", h: "בַּבֹּקֶר הָאִישׁ הָלַךְ אֶל הָאֲדָמָה", t: "baboker ha'ish halakh el ha'adamah", en: "In the morning the man walked to the farmland.", pic: "🌄🧔🟫", audio: "st9-1" },
       { id: "st9-2", img: "img/behemah.webp", kind: "sentence", h: "הוּא רָאָה בְּהֵמָה וָרֶמֶשׂ", t: "hu ra'ah behemah varemes", en: "He saw animals and creeping things.", pic: "🐄🦎", audio: "st9-2" },
       { id: "st9-3", img: "img/ishah.webp", kind: "sentence", h: "הָאִשָּׁה בַּבַּיִת", t: "ha'ishah babayit", en: "The woman is in the house.", pic: "👩🏠", audio: "st9-3" },
       { id: "st9-4", img: "img/akhal.webp", kind: "sentence", h: "הַיֶּלֶד אָכַל לֶחֶם", t: "hayeled akhal lechem", en: "The boy ate bread.", pic: "👦🍞", audio: "st9-4" },
-      { id: "st9-5", img: "img/st9-5.webp", kind: "sentence", h: "בָּעֶרֶב הָאִישׁ אָמַר לָהֶם: אֱלֹהִים בָּרָא אֶת הָאָדָם", t: "ba'erev haish amar lahem: elohim bara et ha'adam", en: "In the evening the man said to them, “God created humankind.”", pic: "🧔🗣️👩👦", audio: "st9-5" },
+      { id: "st9-5", img: "img/st9-5.webp", kind: "sentence", h: "בָּעֶרֶב הָאִישׁ אָמַר לָהֶם: אֱלֹהִים בָּרָא אֶת הָאָדָם", t: "ba'erev ha'ish amar lahem: elohim bara et ha'adam", en: "In the evening the man said to them, “God created humankind.”", pic: "🧔🗣️👩👦", audio: "st9-5" },
       { id: "st9-6", img: "img/tselem.webp", kind: "sentence", h: "בְּצֶלֶם אֱלֹהִים בָּרָא אֹתָם", t: "betselem elohim bara otam", en: "In the image of God he created them.", pic: "✨🧑‍🤝‍🧑", audio: "st9-6" },
       { id: "st9-7", img: "img/s4-vayar-ki-tov.webp", kind: "sentence", h: "וַיַּרְא כִּי טוֹב", t: "vayar ki tov", en: "And he saw that it was good.", pic: "👀👍", audio: "s4-vayar-ki-tov" }
     ]
@@ -585,17 +585,17 @@ window.DAVAR_LESSONS = [
     id: 46, unit: 10, title: "Food to eat", heb: "הִנֵּה נָתַתִּי לָכֶם",
     tip: "God speaks to the people he made: הִנֵּה “look!” נָתַתִּי “I have given.” The ending ־תִּי means “I”: נָתַתִּי is “I gave,” where וַיִּתֵּן was “and he gave.” לָכֶם means “to you” (more than one person).",
     items: [
-      { id: "hinneh", img: "img/gen1-29.webp", h: "הִנֵּה", t: "hinneh", en: "behold, look", pic: "👀", audio: "hinneh" },
+      { id: "hinneh", img: "img/gen1-29.webp", h: "הִנֵּה", t: "hineh", en: "behold, look", pic: "👀", audio: "hinneh" },
       { id: "natati", img: "img/gen1-29.webp", h: "נָתַתִּי", t: "natati", en: "I have given", pic: "🤲", audio: "natati" },
       { id: "lakhem", img: "img/gen1-29.webp", h: "לָכֶם", t: "lakhem", en: "to you (plural)", pic: "👉👥", audio: "lakhem" },
       { id: "okhlah", img: "img/okhlah.webp", h: "אָכְלָה", t: "okhlah", en: "food", pic: "🍎🍞", audio: "okhlah" },
       { id: "yerek", img: "img/deshe.webp", h: "יֶרֶק", t: "yerek", en: "green plants, greenery", pic: "🥬", audio: "yerek" },
       { id: "zorea", img: "img/zera.webp", h: "זֹרֵעַ", t: "zorea", en: "yielding seed", pic: "🌱", audio: "zorea", quiz: false },
       { id: "yihyeh", img: "img/okhlah.webp", h: "יִהְיֶה", t: "yihyeh", en: "it will be", pic: "➡️", audio: "yihyeh", quiz: false },
-      { id: "s10-hinneh-lechem", img: "img/lechem.webp", kind: "sentence", h: "הִנֵּה לֶחֶם", t: "hinneh lechem", en: "Look, here is bread.", pic: "👀🍞", audio: "s10-hinneh-lechem" },
+      { id: "s10-hinneh-lechem", img: "img/lechem.webp", kind: "sentence", h: "הִנֵּה לֶחֶם", t: "hineh lechem", en: "Look, here is bread.", pic: "👀🍞", audio: "s10-hinneh-lechem" },
       { id: "s10-natati-lakhem-lechem", img: "img/st10-2.webp", kind: "sentence", h: "נָתַתִּי לָכֶם לֶחֶם", t: "natati lakhem lechem", en: "I have given you bread.", pic: "🤲🍞", audio: "s10-natati-lakhem-lechem" },
-      { id: "s10-hapri-leokhlah", img: "img/peri.webp", kind: "sentence", h: "הַפְּרִי לְאָכְלָה", t: "hapri le'okhlah", en: "The fruit is for food.", pic: "🍎", audio: "s10-hapri-leokhlah" },
-      { id: "gen1-29", img: "img/gen1-29.webp", kind: "sentence", h: "וַיֹּאמֶר אֱלֹהִים הִנֵּה נָתַתִּי לָכֶם אֶת־כָּל־עֵשֶׂב זֹרֵעַ זֶרַע אֲשֶׁר עַל־פְּנֵי כָל־הָאָרֶץ וְאֶת־כָּל־הָעֵץ אֲשֶׁר־בּוֹ פְרִי־עֵץ זֹרֵעַ זָרַע לָכֶם יִהְיֶה לְאָכְלָה", t: "vayomer elohim: hinneh natati lakhem et-kol-esev zorea zera asher al-penei khol-ha'arets, ve'et-kol-ha'ets asher-bo feri-ets zorea zara, lakhem yihyeh le'okhlah", en: "And God said, “Behold, I have given you every plant yielding seed that is on the face of all the earth, and every tree with seed in its fruit. You shall have them for food. (Genesis 1:29)", pic: "🧑‍🤝‍🧑🌾🍎", audio: "gen1-29" }
+      { id: "s10-hapri-leokhlah", img: "img/peri.webp", kind: "sentence", h: "הַפְּרִי לְאָכְלָה", t: "haperi le'okhlah", en: "The fruit is for food.", pic: "🍎", audio: "s10-hapri-leokhlah" },
+      { id: "gen1-29", img: "img/gen1-29.webp", kind: "sentence", h: "וַיֹּאמֶר אֱלֹהִים הִנֵּה נָתַתִּי לָכֶם אֶת־כָּל־עֵשֶׂב זֹרֵעַ זֶרַע אֲשֶׁר עַל־פְּנֵי כָל־הָאָרֶץ וְאֶת־כָּל־הָעֵץ אֲשֶׁר־בּוֹ פְרִי־עֵץ זֹרֵעַ זָרַע לָכֶם יִהְיֶה לְאָכְלָה", t: "vayomer elohim: hineh natati lakhem et-kol-esev zorea zera asher al-penei khol-ha'arets, ve'et-kol-ha'ets asher-bo feri-ets zorea zara, lakhem yihyeh le'okhlah", en: "And God said, “Behold, I have given you every plant yielding seed that is on the face of all the earth, and every tree with seed in its fruit. You shall have them for food. (Genesis 1:29)", pic: "🧑‍🤝‍🧑🌾🍎", audio: "gen1-29" }
     ]
   },
   {
@@ -604,18 +604,18 @@ window.DAVAR_LESSONS = [
     items: [
       { id: "meod", img: "img/gen1-31.webp", h: "מְאֹד", t: "me'od", en: "very", pic: "‼️", audio: "meod" },
       { id: "shishi", img: "img/gen1-31.webp", h: "שִׁשִּׁי", t: "shishi", en: "sixth", pic: "6️⃣", audio: "shishi" },
-      { id: "vehinneh", img: "img/gen1-31.webp", h: "וְהִנֵּה", t: "vehinneh", en: "and behold", pic: "👀", audio: "vehinneh", quiz: false },
+      { id: "vehinneh", img: "img/gen1-31.webp", h: "וְהִנֵּה", t: "vehineh", en: "and behold", pic: "👀", audio: "vehinneh", quiz: false },
       { id: "romes", img: "img/remes.webp", h: "רוֹמֵשׂ", t: "romes", en: "creeping, moving", pic: "🦎", audio: "romes", quiz: false },
       { id: "s10-tov-meod", img: "img/s4-vayar-ki-tov.webp", kind: "sentence", h: "טוֹב מְאֹד", t: "tov me'od", en: "Very good.", pic: "👍👍", audio: "s10-tov-meod" },
       { id: "s10-habayit-gadol-meod", img: "img/bayit.webp", kind: "sentence", h: "הַבַּיִת גָּדוֹל מְאֹד", t: "habayit gadol me'od", en: "The house is very big.", pic: "🏠⬆️", audio: "s10-habayit-gadol-meod" },
       { id: "s10-yom-hashishi", img: "img/gen1-31.webp", kind: "sentence", h: "יוֹם הַשִּׁשִּׁי", t: "yom hashishi", en: "the sixth day", pic: "6️⃣☀️", audio: "s10-yom-hashishi" },
       { id: "gen1-30", img: "img/gen1-30.webp", kind: "sentence", h: "וּלְכָל־חַיַּת הָאָרֶץ וּלְכָל־עוֹף הַשָּׁמַיִם וּלְכֹל רוֹמֵשׂ עַל־הָאָרֶץ אֲשֶׁר־בּוֹ נֶפֶשׁ חַיָּה אֶת־כָּל־יֶרֶק עֵשֶׂב לְאָכְלָה וַיְהִי־כֵן", t: "ulekhol-chayat ha'arets ulekhol-of hashamayim ulekhol romes al-ha'arets asher-bo nefesh chayah, et-kol-yerek esev le'okhlah. vayhi-khen", en: "And to every beast of the earth and to every bird of the heavens and to everything that creeps on the earth, everything that has the breath of life, I have given every green plant for food.” And it was so. (Genesis 1:30)", pic: "🦁🐦🌿", audio: "gen1-30" },
-      { id: "gen1-31", img: "img/gen1-31.webp", kind: "sentence", h: "וַיַּרְא אֱלֹהִים אֶת־כָּל־אֲשֶׁר עָשָׂה וְהִנֵּה־טוֹב מְאֹד וַיְהִי־עֶרֶב וַיְהִי־בֹקֶר יוֹם הַשִּׁשִּׁי", t: "vayar elohim et-kol-asher asah, vehinneh-tov me'od. vayhi-erev vayhi-voker yom hashishi", en: "And God saw everything that he had made, and behold, it was very good. And there was evening and there was morning, the sixth day. (Genesis 1:31)", pic: "🌍✨👍", audio: "gen1-31" }
+      { id: "gen1-31", img: "img/gen1-31.webp", kind: "sentence", h: "וַיַּרְא אֱלֹהִים אֶת־כָּל־אֲשֶׁר עָשָׂה וְהִנֵּה־טוֹב מְאֹד וַיְהִי־עֶרֶב וַיְהִי־בֹקֶר יוֹם הַשִּׁשִּׁי", t: "vayar elohim et-kol-asher asah, vehineh-tov me'od. vayhi-erev vayhi-voker yom hashishi", en: "And God saw everything that he had made, and behold, it was very good. And there was evening and there was morning, the sixth day. (Genesis 1:31)", pic: "🌍✨👍", audio: "gen1-31" }
     ]
   },
   {
     id: 48, unit: 10, title: "The seventh day", heb: "יוֹם הַשְּׁבִיעִי",
-    tip: "Chapter 2 begins. The heavens and the earth are finished, and on the seventh day God rests. שָׁבַת “he rested” is the root of שַׁבָּת, the Sabbath. וַיְקַדֵּשׁ means “and he made holy,” set apart as special.",
+    tip: "Chapter 2 begins. The heavens and the earth are finished, and on the seventh day God rests. שָׁבַת “he stopped, rested” comes from the same root as שַׁבָּת, the Sabbath. וַיְקַדֵּשׁ means “and he made holy,” set apart as special.",
     items: [
       { id: "vaykhulu", img: "img/gen2-1.webp", h: "וַיְכֻלּוּ", t: "vaykhulu", en: "and they were finished", pic: "✅", audio: "vaykhulu" },
       { id: "tsava", img: "img/gen2-1.webp", h: "צָבָא", t: "tsava", en: "host, army (everything in them)", pic: "✨✨✨", audio: "tsava" },
@@ -636,7 +636,7 @@ window.DAVAR_LESSONS = [
     tip: "A short story using only words you know. Read each line and see if you understand it before you look at the English.",
     items: [
       { id: "st10-1", img: "img/melakhah.webp", kind: "sentence", h: "בַּבֹּקֶר הָאִישׁ עָשָׂה מְלָאכָה", t: "baboker ha'ish asah melakhah", en: "In the morning the man did work.", pic: "🌅🧔🔨", audio: "st10-1" },
-      { id: "st10-2", img: "img/st10-2.webp", kind: "sentence", h: "הָאָב אָמַר לַיְלָדִים: הִנֵּה לֶחֶם", t: "ha'av amar layeladim: hinneh lechem", en: "The father said to the children, “Look, here is bread.”", pic: "👨🍞👦👧", audio: "st10-2" },
+      { id: "st10-2", img: "img/st10-2.webp", kind: "sentence", h: "הָאָב אָמַר לַיְלָדִים: הִנֵּה לֶחֶם", t: "ha'av amar layeladim: hineh lechem", en: "The father said to the children, “Look, here is bread.”", pic: "👨🍞👦👧", audio: "st10-2" },
       { id: "st10-3", img: "img/akhal.webp", kind: "sentence", h: "הַיֶּלֶד אָכַל פְּרִי", t: "hayeled akhal peri", en: "The boy ate fruit.", pic: "👦🍎", audio: "st10-3" },
       { id: "st10-4", img: "img/lechem.webp", kind: "sentence", h: "הַלֶּחֶם טוֹב מְאֹד", t: "halechem tov me'od", en: "The bread is very good.", pic: "🍞👍", audio: "st10-4" },
       { id: "st10-5", img: "img/shavat.webp", kind: "sentence", h: "בַּיּוֹם הַשְּׁבִיעִי הָאִישׁ לֹא עָשָׂה מְלָאכָה", t: "bayom hashevi'i ha'ish lo asah melakhah", en: "On the seventh day the man did not do work.", pic: "7️⃣🧔🚫🔨", audio: "st10-5" },
@@ -917,7 +917,7 @@ window.DAVAR_READINGS = [
     { h: "וְלִמְשֹׁל", en: "and to rule", n: "וְ (and) + לִמְשֹׁל", audio: "w-velimshol" },
     { h: "בַּיּוֹם", en: "over the day", n: "בַּ (in, over the) + יוֹם", audio: "w-bayom" },
     { h: "וּבַלַּיְלָה", en: "and over the night", n: "וּ + בַּ + לַיְלָה", audio: "w-uvalaylah" },
-    { h: "וּלְהַבְדִּיל", en: "and to separate", n: "", audio: "w-ulehavdil" },
+    { h: "וּלֲהַבְדִּיל", en: "and to separate", n: "וּ + לְ + הַבְדִּיל. The Leningrad Codex writes a short ‘a’ (ֲ) under ל here; many other manuscripts have the usual ְ", audio: "w-ulehavdil" },
     { h: "בֵּין", en: "between", n: "", audio: "bein" },
     { h: "הָאוֹר", en: "the light", n: "", audio: "w-haor" },
     { h: "וּבֵין", en: "and between", n: "", audio: "w-uvein" },
@@ -1154,6 +1154,6 @@ window.DAVAR_READINGS = [
     { h: "מִכָּל־מְלַאכְתּוֹ", en: "from all his work", n: "", audio: "w-mikol-melakhto" },
     { h: "אֲשֶׁר־בָּרָא", en: "that ... created", n: "", audio: "w-asher-bara" },
     { h: "אֱלֹהִים", en: "God", n: "", audio: "w-elohim" },
-    { h: "לַעֲשׂוֹת", en: "to make", n: "לְ + עָשָׂה (to make)", audio: "w-laasot" }
+    { h: "לַעֲשׂוֹת", en: "to make", n: "לְ + עֲשׂוֹת, the “to” form of עָשָׂה (he made)", audio: "w-laasot" }
   ]}
 ];
