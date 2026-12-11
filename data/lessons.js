@@ -266,7 +266,7 @@ window.DAVAR_LESSONS = [
   {
     id: 20, unit: 4, title: "Read it yourself", heb: "בְּרֵאשִׁית א",
     tip: "You know every word in Genesis 1:1–5 now. Read each verse on your own first. Tap a word if you get stuck, then check yourself with Show meaning.",
-    reading: "gen1",
+    reading: "gen1-1-5",
     items: []
   }
 ];
@@ -288,8 +288,17 @@ window.DAVAR_LETTERS = [
   ["ף","Final Pe","f (end of word)"],["ץ","Final Tsade","ts (end of word)"]
 ];
 
+// Each reading lesson (reading: "<passage id>") walks one passage; the Read tab lists every passage
+// whose lesson the learner has reached. "reads" is what the whole course reaches, used in the welcome,
+// About, and course-complete text: update it when a unit adds verses.
+window.DAVAR_COURSE = { reads: "Genesis 1:1–5" };
+window.DAVAR_PASSAGES = [
+  { id: "gen1-1-5", ref: "Genesis 1:1–5", title: "The first day", lesson: 20, heb: "בְּרֵאשִׁית בָּרָא אֱלֹהִים",
+    done: "You just read the first five verses of the Bible in Hebrew. Come back to them in the Read tab any time." }
+];
+
 window.DAVAR_READINGS = [
-  { id: "gen1-1", ref: "Genesis 1:1", audio: "gen1-1", en: "In the beginning, God created the heavens and the earth.", words: [
+  { id: "gen1-1", passage: "gen1-1-5", ref: "Genesis 1:1", audio: "gen1-1", en: "In the beginning, God created the heavens and the earth.", words: [
     { h: "בְּרֵאשִׁית", en: "In the beginning", n: "בְּ (in) + רֵאשִׁית (beginning)", audio: "w-bereshit" },
     { h: "בָּרָא", en: "he created", n: "Verb, completed action", audio: "w-bara" },
     { h: "אֱלֹהִים", en: "God", n: "Plural form, used with a singular verb", audio: "w-elohim" },
@@ -298,7 +307,7 @@ window.DAVAR_READINGS = [
     { h: "וְאֵת", en: "and (object marker)", n: "וְ (and) + אֵת", audio: "w-veet" },
     { h: "הָאָרֶץ", en: "the earth", n: "הָ (the) + אֶרֶץ (earth)", audio: "w-haarets" }
   ]},
-  { id: "gen1-2", ref: "Genesis 1:2", audio: "gen1-2", en: "The earth was without form and void, and darkness was over the face of the deep. And the Spirit of God was hovering over the face of the waters.", words: [
+  { id: "gen1-2", passage: "gen1-1-5", ref: "Genesis 1:2", audio: "gen1-2", en: "The earth was without form and void, and darkness was over the face of the deep. And the Spirit of God was hovering over the face of the waters.", words: [
     { h: "וְהָאָרֶץ", en: "And the earth", n: "וְ (and) + הָ (the) + אֶרֶץ (earth)", audio: "w-vehaarets" },
     { h: "הָיְתָה", en: "was", n: "הָיָה (was) in its feminine form, because אֶרֶץ is feminine", audio: "hayetah" },
     { h: "תֹהוּ", en: "without form", n: "Empty, shapeless", audio: "w-tohu" },
@@ -312,14 +321,14 @@ window.DAVAR_READINGS = [
     { h: "עַל־פְּנֵי", en: "over the face of", n: "Same as earlier in the verse", audio: "w-al-penei" },
     { h: "הַמָּיִם", en: "the waters", n: "הַ (the) + מַיִם (water)", audio: "w-hamayim" }
   ]},
-  { id: "gen1-3", ref: "Genesis 1:3", audio: "gen1-3", en: "And God said, “Let there be light,” and there was light.", words: [
+  { id: "gen1-3", passage: "gen1-1-5", ref: "Genesis 1:3", audio: "gen1-3", en: "And God said, “Let there be light,” and there was light.", words: [
     { h: "וַיֹּאמֶר", en: "And he said", n: "The storytelling form of אָמַר (he said)", audio: "vayomer" },
     { h: "אֱלֹהִים", en: "God", n: "The one doing the saying", audio: "w-elohim" },
     { h: "יְהִי", en: "Let there be", n: "A wish or command form of הָיָה (to be)", audio: "yehi" },
     { h: "אוֹר", en: "light", n: "", audio: "or" },
     { h: "וַיְהִי־אוֹר", en: "and there was light", n: "וַיְהִי (and there was) + אוֹר (light)", audio: "w-vayehi-or" }
   ]},
-  { id: "gen1-4", ref: "Genesis 1:4", audio: "gen1-4", en: "And God saw that the light was good. And God separated the light from the darkness.", words: [
+  { id: "gen1-4", passage: "gen1-1-5", ref: "Genesis 1:4", audio: "gen1-4", en: "And God saw that the light was good. And God separated the light from the darkness.", words: [
     { h: "וַיַּרְא", en: "And he saw", n: "The storytelling form of רָאָה (he saw)", audio: "vayar" },
     { h: "אֱלֹהִים", en: "God", n: "", audio: "w-elohim" },
     { h: "אֶת־הָאוֹר", en: "the light", n: "אֶת (object marker) + הָ (the) + אוֹר (light)", audio: "w-et-haor" },
@@ -331,7 +340,7 @@ window.DAVAR_READINGS = [
     { h: "וּבֵין", en: "and between", n: "וּ (and) + בֵּין (between). וְ becomes וּ before בּ", audio: "w-uvein" },
     { h: "הַחֹשֶׁךְ", en: "the darkness", n: "הַ (the) + חֹשֶׁךְ (darkness)", audio: "w-hachoshekh" }
   ]},
-  { id: "gen1-5", ref: "Genesis 1:5", audio: "gen1-5", en: "God called the light Day, and the darkness he called Night. And there was evening and there was morning, the first day.", words: [
+  { id: "gen1-5", passage: "gen1-1-5", ref: "Genesis 1:5", audio: "gen1-5", en: "God called the light Day, and the darkness he called Night. And there was evening and there was morning, the first day.", words: [
     { h: "וַיִּקְרָא", en: "And he called", n: "The storytelling form of קָרָא (he called)", audio: "vayikra" },
     { h: "אֱלֹהִים", en: "God", n: "", audio: "w-elohim" },
     { h: "לָאוֹר", en: "the light", n: "לָ (to) + אוֹר (light): he called “to the light”", audio: "w-laor" },
