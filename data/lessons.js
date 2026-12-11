@@ -353,10 +353,10 @@ window.DAVAR_LETTERS = [
 // About, and course-complete text: update it when a unit adds verses.
 window.DAVAR_COURSE = { reads: "Genesis 1:1–10" };
 window.DAVAR_PASSAGES = [
-  { id: "gen1-1-5", ref: "Genesis 1:1–5", title: "The first day", lesson: 20, heb: "בְּרֵאשִׁית בָּרָא אֱלֹהִים",
+  { id: "gen1-1-5", ref: "Genesis 1:1–5", title: "Verses 1–5", lesson: 20, heb: "בְּרֵאשִׁית בָּרָא אֱלֹהִים",
     done: "You just read the first five verses of the Bible in Hebrew. Come back to them in the Read tab any time." },
-  { id: "gen1-6-10", ref: "Genesis 1:6–10", title: "The second day", lesson: 25, heb: "וַיְהִי־כֵן",
-    done: "You just read the second day of creation in Hebrew. Come back to it in the Read tab any time." }
+  { id: "gen1-6-10", ref: "Genesis 1:6–10", title: "Verses 6–10", lesson: 25, heb: "וַיְהִי־כֵן",
+    done: "You just read the second day of creation, and the seas and dry land of the third, in Hebrew. Come back to them in the Read tab any time." }
 ];
 
 window.DAVAR_READINGS = [
