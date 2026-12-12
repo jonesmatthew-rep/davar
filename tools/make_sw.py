@@ -48,6 +48,10 @@ self.addEventListener("fetch", e => {{
   const url = new URL(e.request.url);
   // Drive-mode tracks (drive/*.mp3) are streamed, or saved by the app into the davar-drive cache.
   if (url.origin === location.origin && url.pathname.includes("/drive/")) return;
+  // The visit counter is never cached; offline it simply does not load.
+  if (url.hostname === "static.cloudflareinsights.com") return;
+  // The tour video streams from wordandlamp.app and is never cached.
+  if (url.hostname === "wordandlamp.app") return;
   e.respondWith(caches.match(e.request, {{ ignoreSearch: true }}).then(hit => hit || fetch(e.request).then(res => {{
     // fill in anything that didn't download during install, and keep Google Fonts for offline
     if (res.ok && (/fonts\\.(googleapis|gstatic)\\.com/.test(e.request.url) || (url.origin === location.origin && /\\/(audio|img)\\//.test(url.pathname)))) {{
