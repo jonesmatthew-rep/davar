@@ -105,8 +105,15 @@
   const seg = window.Intl && Intl.Segmenter ? new Intl.Segmenter() : null;
   const glyphs = str => seg ? [...seg.segment(str)].length : Math.ceil([...str].length / 2);
   const picHTML = (it, extra = "") => it.img
-    ? `<div class="pic img ${extra}" aria-hidden="true"><img src="${it.img}" alt="" decoding="async"></div>`
+    ? `<div class="pic img ${extra}" aria-hidden="true" data-pic="${esc(it.pic || "")}" data-multi="${glyphs(it.pic || "") >= 3 ? 1 : ""}"><img src="${it.img}" alt="" decoding="async"></div>`
     : `<div class="pic ${it.size || ""} ${glyphs(it.pic) >= 3 ? "multi" : ""} ${extra}" aria-hidden="true">${it.pic}</div>`;
+  // A picture that fails to load (not drawn yet, or offline before it was cached) falls back to its emoji.
+  document.addEventListener("error", e => {
+    const box = e.target.tagName === "IMG" && e.target.parentElement;
+    if (!box || !box.classList.contains("img") || !box.dataset.pic) return;
+    box.classList.remove("img"); if (box.dataset.multi) box.classList.add("multi");
+    box.textContent = box.dataset.pic;
+  }, true);
   const isDone = id => progress.done.includes(id);
   const unlocked = id => id === 1 || isDone(id - 1) || isDone(id);
   const quizzable = it => it.quiz !== false;
