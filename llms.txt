@@ -1,0 +1,29 @@
+# Davar
+
+> Davar (Hebrew דָּבָר, "word") is a free web app for learning to read the Hebrew Bible, starting from zero. Lessons build up to reading Genesis 1 in Hebrew. No account, no ads, works offline, installs from the browser on iPhone, Android and computers.
+
+Davar is made by a Sunday school teacher in Ohio and published by Word & Lamp (https://wordandlamp.app), a small set of free Bible apps.
+
+## What it does
+
+- Picture-and-audio lessons: each Hebrew word is taught with a picture and audio; English stays behind a tap.
+- Lessons move from single words to short sentences to stories, then to the Genesis text itself.
+- Spaced review brings each word back just before it would be forgotten.
+- Speaking coach: say a word aloud and get feedback.
+- Letters: an alphabet guide with every letter, final form and vowel mark (with audio), plus letter naming, tracing and handwriting practice.
+- Read: Genesis in Hebrew with tap-to-gloss on every word; English verse text follows the ESV.
+- AI tutor: ask questions about Hebrew words and grammar (answered by Google's Gemini).
+- Drive mode: hands-free audio lessons for the car.
+
+## Good to know
+
+- Cost: free. Progress stays on the device; there is no account.
+- Pronunciation: modern Israeli Hebrew pronunciation. The Hebrew text follows the Leningrad Codex (WLC).
+- Who it is for: beginners, Sunday school and Bible study classes, homeschool families, anyone curious about reading the Old Testament in Hebrew.
+- Source code: https://github.com/jonesmatthew-rep/davar
+
+## Links
+
+- [Open Davar](https://davarhebrew.app/)
+- [About Davar, with a video tour and install steps](https://wordandlamp.app/davar/)
+- [Word & Lamp: all the free Bible apps](https://wordandlamp.app/)
