@@ -15,13 +15,20 @@ No accounts or server; progress stays on each device.
 - `sw.js` — offline support (generated; see below)
 - `worker/` — the AI tutor relay (Cloudflare Worker); setup steps in `worker/README.md`
 - `manifest.webmanifest`, `icons/` — install-to-home-screen setup
-- `CURRICULUM.md` — the plan for lessons 1–20
+- `CURRICULUM.md` — the scope and sequence
 
 ## Adding a lesson
 
 1. Add the lesson object to `data/lessons.js`.
 2. Put its audio clips in `audio/` and its pictures in `img/` (set each item's `img`).
 3. Run `python tools/make_sw.py` so the new files work offline.
+4. Add its Drive track to `drive/` and its length to `DRIVE_LEN` in `app.js` (see Drive mode below).
+
+A "Read it yourself" lesson has `reading: "<passage id>"` and no items. Add the passage to `DAVAR_PASSAGES`
+(its `ref`, a short `title` for the Read tab, the capstone `lesson` id, and the `heb`/`done` text for the completion card),
+and its verses to `DAVAR_READINGS` with `passage` set to that id. When a unit reaches new verses, update `DAVAR_COURSE.reads`;
+the welcome, About, Home and course-complete text use it. The Read tab shows the first passage to everyone and each later
+passage once its lesson is unlocked; `#read-<passage id>` opens one directly.
 
 ## Trying it on your computer
 
